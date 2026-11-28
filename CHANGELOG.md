@@ -1,3 +1,8 @@
+### 2026-11-29
+
+### 内容
+- **今日开源热点与福利 | 2026-11-29** — 榜单换血：firecrawl/firecrawl（TypeScript，+717）回到榜首，XiaoYouChR/Ghost-Downloader-3（Python，+664）退居第二，HKUDS/CLI-Anything（Python，+561）第三，mvanhorn/last30days-skill（Python，+519）第四，zhouxiaoka/autoclip（Python，+517）第五，jingyaogong/minimind（Python，+391）第六，google-labs-code/stitch-skills（TypeScript，+293）与 Tracer-Cloud/opensre（Python，+270）分列七八，cursor/plugins（TypeScript，+214）、nginx/nginx（C，+131）、openvinotoolkit/openvino（C++，+111）在榜；5 个 sponsors 赞助位（elementalsouls／obra／cathrynlavery／mjmirza／toeverything）已按往期口径剔除、未计入排名。读榜结论：前八七席为 Python／TypeScript，全部集中在「Agent 摸得到数据、接得上工具、验得了结果」，模型本体连续多期缺席前十。社区侧 V2EX `/api/v2/topics/hot.json` 直连返 HTML，改旧版 `/api/topics/hot.json` 取到 10 条，主线是订阅与账号：「Antigravity 被封号了」「买了 gemini pro 年会员，我后悔了」「谷歌订阅 AI PRO 黑五提前买歪打正着」三条同现，构成低价订阅收益／风险不对称的完整样本；另有闪极充电头充坏 MacBook Pro、NVIDIA 迭代速度与算力折旧两难、JetBrains 全家桶续费意愿、普通程序员职业焦虑、译哥 Poly 送 10 个买断码等。Linux.do `/latest.json` 返 Cloudflare 人机校验页，缺数据未臆测。福利侧 ds-search.sh 本次执行为零输出（exit 0、无内容），按规程改走一次 web_search 兜底并标注：译哥 Poly 作者直发 10 个买断码（V2EX 帖内，先到先得）；智谱 ZCode 周末 3 亿 GLM-5.3-Flash 额度窗口至 11-30 09:00 CST（需客户端 v4.0+、每账号每设备限一次，社区反馈速度慢质量一般）；黑五尾声 Google AI Pro 年付 5 折 $99.99 主窗口已于 11-26 结束，今日仍存「提前买歪打正着」与「新账号看不到优惠」两种反馈并存，提示资格判定仍在灰度、购买前须自行核验账号内实际价格；Epic 本周免单承前条目（《火之石 – 放置点击英雄RPG》《Bread and Fred》，窗口至 12-04 00:00 CST），本期未重拉接口、明示需客户端内确认。核实说明：GitHub 仅用页面「今日新增 star」不混用总星；ZCode／Google AI Pro 两条为聚合口径未逐项实测；配图 cover/19.webp（第 333 天 % 21 + 1）。
+
 ### 2026-11-28
 
 ### 内容
