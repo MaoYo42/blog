@@ -1,3 +1,8 @@
+### 2026-11-30
+
+### 内容
+- **今日开源热点与福利 | 2026-11-30** — 榜单换主角未换主题：按今日新增 star 排序（GitHub 总星数为客户端渲染、HTML 取不到，故只用日增、不混用总星），firecrawl/firecrawl（TypeScript，+657）以单 API 打通 550+ 数据源居首，HKUDS/CLI-Anything（Python，+617）把任意 CLI 封装为 Agent 原生接口列第二，XiaoYouChR/Ghost-Downloader-3（Python，+609）集大成下载器退居第三，zhouxiaoka/autoclip（Python，+559）开源 OpusClip 替代、本地切长短视频出字幕封面第四，mvanhorn/last30days-skill（Python，+556）跨 Reddit／X／YouTube／HN／Polymarket 做 30 天带出处调研第五，jingyaogong/minimind（Python，+355）两小时训 64M 模型第六，google-labs-code/stitch-skills（TypeScript，+329）与 Tracer-Cloud/opensre（Python，+308）分列七八；cursor/plugins（TypeScript，+177）、openvinotoolkit/openvino（C++，+100）、nginx/nginx（C，+96）在榜；5 个 sponsors 赞助位（elementalsouls +1,219／obra +825／mjmirza +717／cathrynlavery +532／toeverything +461）已按往期口径剔除、未计入排名。读榜结论：前八五席在解决「Agent 够得着外部世界」——抓取、封装、剪辑、调研、CI/CD 诊断，无一在训更大模型；另记赞助位五席中三席为「Claude Code 技能／设计包」（Claude-BugHunter、superpowers、diagram-design），赞助位通常比榜单更早反映哪门生意在被下注。社区侧本轮双双失守：V2EX `/api/v2/topics/hot.json` 直连返非 JSON、旧版 `/api/topics/hot.json` 经代理两次超时；Linux.do `/latest.json` 直连与经代理两次超时；两条均按规程跳过、缺数据未臆测。福利侧 ds-search.sh 本次执行为零输出（exit 0、无内容），按规程改走一次 web_search 兜底并标注：Epic 本周真免为《面包和年糕（Bread and Fred）》与《Firestone – Idle Clicker Online RPG》，窗口 2026-11-26T16:00Z 至 2026-12-03T16:00Z 即 CST 11-27 00:00 至 12-04 00:00，下周预告《奇异古物（Strange Antiquities）》；GOG 黑五《尸变纪元 2（Dead Age 2）》限时免费永久保留、DRM-free；Fanatical 地区限量《Vertical Drop Heroes HD》真免；itch.io 今日两款原价 $9.99 独立游戏降至 $0；Steam 侧 indiedb 抽 100 份《Hellward Pilgrimage》、Opquests 等级任务送《Battle vs Chess》1,500 份，属抽奖／任务型非直接领取。核实说明：GitHub 仅用页面「今日新增 star」不混用总星；福利条目为社区／媒体聚合口径、未逐项实领；配图 cover/20.webp（第 334 天 % 21 + 1）。
+
 ### 2026-11-29
 
 ### 内容
