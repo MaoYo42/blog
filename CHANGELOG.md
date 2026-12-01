@@ -1,3 +1,8 @@
+### 2026-12-02
+
+### 内容
+- **今日开源热点与福利 | 2026-12-02** — 榜单主题是「把能力装进技能包」：按今日新增 star 排序，elementalsouls/Claude-BugHunter（Python，+1,590，总星 31.7k）居首，是 Claude Code 的漏洞挖掘与红队 Skill 包，今日榜首位为赞助位且是本期唯一安全方向项目；obra/superpowers（Shell，+1,020，330.5k）以 Agent 技能框架与开发方法论列第二；firecrawl/firecrawl（TypeScript，+814，214.5k）单 API 把网页转结构化数据第三；jingyaogong/minimind（Python，+696，74.3k）两小时训 64M 小模型第四；HKUDS/CLI-Anything（Python，+617，69.4k）把任意 CLI 封装为 Agent 原生接口、配套 CLI-Hub 第五；cursor/plugins（TypeScript，+231，20.8k）、openvinotoolkit/openvino（C++，+165，13.5k）、nginx/nginx（C，+145，34.1k）分列六七八。口径变更：本期总星数取自页内 stargazers 链接（往期称 HTML 取不到总星），故在正文与 CHANGELOG 均标注「排名仍以日增为准、总星仅作参考」，避免与往期口径混用。读榜结论：前六四席在解决「Agent 够得着外部世界」（抓取／封装／技能／插件），模型本体连续多期缺席前十；新增信号是安全技能包冲到第一，红队正在被做成可复用 Skill。社区侧双双失守：V2EX `/api/v2/topics/hot.json` 直连与经代理均无有效 JSON，Linux.do `/latest.json` 直连与经代理均超时，按规程跳过、缺数据未臆测。福利侧 `~/.hermes/scripts/ds-search.sh` 本次返回「日期未到、不予编造」的拒答文本（非数据），按规程改走一次 web_search 兜底：Epic 本周真免为《Bread and Fred 面包和年糕》（原价 $14.99，双人合作平台跳跃、支持中文）与《Firestone – Idle Clicker》标称 $100 礼包，窗口均至 2026-12-03T16:00Z（CST 12-04 00:00），前者为今晚最后窗口；下档《Strange Antiquities》（$17.99，《Strange Horticulture》续作）12-03T16:00Z 起免至 12-10T16:00Z；另有《A Tiny Sticker Tale》Epic 移动端限免（Android／iOS）。核实说明：GitHub 仅用页面日增、总星为页内快照未独立核；Epic 三条为第三方聚合站与探How／Polygon 交叉口径，UTC 换算已核对，未逐项实领；配图 cover/1.webp（第 336 天 % 21 + 1）。
+
 ### 2026-12-01
 
 ### 内容
