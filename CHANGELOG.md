@@ -1,3 +1,8 @@
+### 2026-12-03
+
+### 内容
+- **今日开源热点与福利 | 2026-12-03** — 榜单主题是「胶水比模型更值钱」：按今日新增 star 排序，firecrawl/firecrawl（TypeScript，+842，页内快照 215.4k）以单 API 把网页转结构化数据居首；mvanhorn/last30days-skill（Python，+691，79.5k）跨 Reddit／X／YouTube／HN 做 30 天带出处调研第二；HKUDS/CLI-Anything（Python，+578，69.9k）把任意 CLI 封装为 Agent 原生接口第三；jingyaogong/minimind（Python，+557，74.8k）两小时训 64M 小模型第四；cursor/plugins（TypeScript，+232，21.1k）Cursor 官方插件规范与插件集第五；openvinotoolkit/openvino（C++，+157，13.6k）、nginx/nginx（C，+130，34.3k）分列六七。三个赞助位已按往期口径剔除排名、单列说明：elementalsouls/Claude-BugHunter（Python，+1,593，33.1k，Claude Code 漏洞挖掘／红队技能包）、obra/superpowers（Shell，+975，331.4k，Agent 技能框架与开发方法论）、cathrynlavery/diagram-design（HTML，+807，77.9k，面向 Claude Code／Codex／Copilot 的编辑级图表设计），三席同为「给编码 Agent 加装能力」形态，且已连续多期占据赞助位。读榜结论：前八五席 Python，六席在给 Agent 装手装脚（抓取／封装／调研／插件），模型本体连续多期缺席前十。社区侧 V2EX 旧版 `/api/topics/hot.json` 经代理取到 8 条，最实两条是「全开源纯 Go 渲染的轻量代码编辑器 Huncrow，三端、毫秒级启动、带 LSP 与 Git，抽 50 名送 50 $V2EX」与「[送码] emby／NAS 播放器 Vidzer v1.2.2，送码至 12-04 12:00」，其余为「AI 带来平权还是极权」「资产太分散自写本地资产管理工具」「国模 DeepSeek 能否胜 Grok」「回到刚毕业那年」「晒右下角托盘软件」「Codex 额度要重置」；Linux.do `/latest.json` 直连与经代理均超时，按规程跳过、缺数据未臆测。福利侧 ds-search.sh 本次返回空（exit 0、无内容），按规程改走一次 web_search 兜底，并以 Epic 官方 `freeGamesPromotions`（zh-CN／CN）接口实测核对：《面包和年糕 Bread and Fred》（¥47，双人合作平台跳跃、支持中文）与《火之石 – 放置点击英雄RPG》免费窗口 2026-11-26T16:00Z → 2026-12-03T16:00Z，即今晚 24:00 CST 截止、领取后永久保留；长窗口《TerraScape》（¥53）免费至 2026-12-21T16:00Z；下档《奇异古物 Strange Antiquities》12-04 起免至 12-10。核实说明：GitHub 排名仅用页面「今日新增 star」，总星为页内快照未独立核；Epic 两条为官方接口实测按 UTC 换算；V2EX 送码为站方自述未实领。配图 cover/2.webp（第 337 天 % 21 + 1）。
+
 ### 2026-12-02
 
 ### 内容
