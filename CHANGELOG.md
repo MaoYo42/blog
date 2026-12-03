@@ -1,3 +1,8 @@
+### 2026-12-04
+
+### 内容
+- **今日开源热点与福利 | 2026-12-04** — 榜单延续「给 Agent 装手装脚」的形态：HKUDS/CLI-Anything（Python）把任意软件封装成 CLI、jingyaogong/minimind（Python）两小时训 64M 小模型、obra/superpowers（Shell）Agent 技能框架、cursor/plugins（TypeScript）官方插件规范、firecrawl/firecrawl（TypeScript）网页转结构化数据、elementalsouls/Claude-BugHunter（Python）安全向技能包，另有 openvinotoolkit/openvino（C++）、nginx/nginx（C）两张基础设施老面孔。本期 GitHub Trending 页解析仅取到仓库名／语言／描述，star 字段正则未命中，故正文不列星数、不做排名断言（往期以「今日新增 star」排序，本期缺此数据）。社区侧 V2EX 旧版 `/api/topics/hot.json` 经代理取到 8 条（直连与 `/api/v2` 均超时）：公务员接私活边界、失业抱团接中大型项目、二手童装卫生、uu 远程内网穿透平替、谷歌老号退登风险、亲戚借款尾款 500 元；Linux.do `/latest.json` 直连与经代理均被 Cloudflare 挑战页（Just a moment...）拦截，按规程跳过、缺数据未臆测。福利侧 `~/.hermes/scripts/ds-search.sh` 返回空（exit 0 无内容），本期无新增可核实羊毛，正文改为提示年底学生包／云试用续期窗口并给出防诈骗提醒，不编造具体活动。**核实说明**：GitHub 项目名与语言为本次页面实测；因 star 未取到，未引用任何增星／总星数字；V2EX 标题为接口原文；Linux.do 为反爬拦截非空结果。配图 cover/3.webp（第 338 天 % 21 + 1）。
+
 ### 2026-12-03
 
 ### 内容
