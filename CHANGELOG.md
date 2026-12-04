@@ -1,3 +1,8 @@
+### 2026-12-05
+
+### 内容
+- **今日开源热点与福利 | 2026-12-05** — 榜单延续「给编码 Agent 加装配件」的形态：按今日新增 star 排序，mattpocock/skills（Shell，+743，总 339.5k）居首、andrewyng/openworker（Python，+291，总 20.4k）次之、cursor/plugins（TypeScript，+279，总 21.6k）第三、thesysdev/openui（TypeScript，+222，总 17.1k）第四、TauricResearch/TradingAgents（TypeScript，+212，总 125.1k）第五、ChromeDevTools/chrome-devtools-mcp（TypeScript，+156，总 60.6k）第六、ravindu644/Droidspaces-OSS（Kotlin，+134，总 3.1k）第七、Infisical/infisical（TypeScript，+102，总 31.3k）第八；另列 Universidade-Livre/ciencia-da-computacao（+58，总 21.3k）、bitcoin/bitcoin（C++，+47，总 91.0k）。前八五席 TypeScript、四席直接服务编码 Agent（技能库／插件规范／生成式 UI／DevTools MCP），模型本体连续缺席。社区侧 V2EX 旧版 `/api/topics/hot.json` 直连超时、经代理取到 9 条：首套房交作业、Token 滞销领福利、周末安排、workbuddy 中转产品优势、反重力登录身份验证、老友疏远、程序员签团播协议每天直播写代码 8 小时是否合法、路上小事、米家空气净化器是否智商税；`/api/v2` 直连亦超时。Linux.do `/latest.json` 直连与经代理均返回非 JSON（Cloudflare 挑战页），按规程跳过、缺数据未臆测。福利侧 `ds-search.sh` 本次返回空（exit 0 无内容），按规程走一次 web_search 兜底后以 Epic 官方 `freeGamesPromotions`（zh-CN／CN）接口实测核对：《Strange Antiquities》奇异古物（原价 ¥56）免费窗口 2026-12-03T16:00Z → 2026-12-10T16:00Z，即 12-11 00:00 CST 截止；《TerraScape》（¥53）免至 2026-12-21T16:00Z；12-10T16:00Z 起下档为《幽灵行者 2》（¥169）、《LISA: Definitive Edition》（¥108）、纪念碑谷（¥33）、Eternal Threads（¥62），本次一并写明预告。另据 web_search 转述双 12 与国补窗口（家电 1500 元／数码 500 元上限、按实付 15% 核算、政策至 2026-12-31）。**核实说明**：GitHub 项目名、语言、今日新增 star 为本次页面实测，总星经 GitHub API 核对（mattpocock/skills 339,487、openworker 20,385 与其页面一致）；andrewyng/openworker 在 GitHub API 上 description 为 null，正文不为其编造简介；V2EX 标题为接口原文；Linux.do 为反爬拦截非空结果；Epic 两条为官方接口实测按 UTC→CST 换算；双 12 时间与国补金额为媒体转述、未见平台公告原文，故正文以「年底大促」概述并未列口令。配图 cover/4.webp（第 339 天 %21+1）。
+
 ### 2026-12-04
 
 ### 内容
