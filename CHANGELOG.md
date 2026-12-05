@@ -1,3 +1,8 @@
+### 2026-12-06
+
+### 内容
+- **今日开源热点与福利 | 2026-12-06** — 榜单分裂为两条线：一条继续给编码 Agent 加装配件，一条回到加密与本地推理底座。按今日新增 star 排序（trending 页面实测）：mattpocock/skills（Shell，+1,117）连续多日居首、Niko1221/Strata（C++，+787）第二、Infisical/infisical（TypeScript，+513）第三、bitcoin/bitcoin（C++，+309）第四、cursor/plugins（TypeScript，+276）第五、unslothai/unsloth（Python，+175）第六、ggml-org/llama.cpp（C++，+169）第七、jundot/omlx（Python，+75）第八；八席中四席 TypeScript／Python 服务 Agent 工作流，C++ 三席全是推理与账本基础设施，模型本体仍缺席。前八之外 thesysdev/openui（生成式 UI 开放标准）与 ChromeDevTools/chrome-devtools-mcp（DevTools 接给编码 Agent）值得留意。社区侧本次双侧拦截：V2EX `/api/v2/topics/hot.json` 返回 HTML 风控页、Linux.do `/latest.json` 返回 Cloudflare 挑战页（Just a moment...），均非 JSON，按规程跳过、缺数据未臆测。福利侧 `ds-search.sh` 本次返回空（exit 0 无内容），按规程走一次 web_search 兜底，转述 12-05 至 12-06 的中文限免聚合：Epic《Strange Antiquities》奇异古物原价 ¥56、截止 2026-12-11 00:00 CST、永久入库不绑卡；Epic《MAFIA HOTEL》（¥6）截止 12-07；GOG《Overclocked: A History of Violence》DRM-free 免费；Steam 免费周末《Fallout 76》至 12-09 15:00、《Starship Troopers: Extermination》至 12-07 15:00（限时畅玩、不入库）；WinXDVD 圣诞 22 款软件限免两轮至 12-28、VideoProc 圣诞倒数日历限量 200–1500 份约至 12-27；packet.ai Token Factory 三款模型 API 免费至 12-16。正文另写明锁版本授权风险与勿绑主力支付的提醒。**核实说明**：项目名、语言、今日新增 star 为本次页面实测，未调 GitHub API 交叉核对总星，故正文不给总星与绝对排名断言；V2EX／Linux.do 为反爬拦截非空结果；福利条目为媒体与聚合站转述、截止时间按各站页面口径记录，未见官方活动页原文，正文已注明以官方商店页为准。配图 cover/5.webp（第 340 天 % 21 + 1）。
+
 ### 2026-12-05
 
 ### 内容
