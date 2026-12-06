@@ -1,3 +1,8 @@
+### 2026-12-07
+
+### 内容
+- **今日开源热点与福利 | 2026-12-07** — 榜单回到「本地优先」：按今日新增 star 排序（trending 页面实测），RinDig/icm-architect（Python，+2,810）居首、Niko1221/Strata（C++，+1,171）第二、debpalash/VoiceStudio（Python，+736）第三、Infisical/infisical（TypeScript，+702）第四、andrewyng/openworker（Python，+498）第五、unslothai/unsloth（Python，+476）第六、ChromeDevTools/chrome-devtools-mcp（TypeScript，+405）第七、jundot/omlx（Python，+307）第八、jesdga95/basalt（C++，+304）第九、bitcoin/bitcoin（C++，+276）第十；十席中四席为本地推理栈（Strata／omlx／basalt／unsloth），icm-architect 以「文件夹结构即 Agent 架构」单日 +2,810。社区侧 V2EX 旧版 `/api/topics/hot.json` 直连失败、经代理 127.0.0.1:7890 取到 10 条标题（NAS 与互联网趋势、京东弃坑、程序员教孩子编程、游戏阳痿、二手苹果电脑、AI 时代独立开发者找方向、Apple 礼品卡暂停发卡、Typora V2、土区 Google AI Ultra 被封、腾讯内斗）；Linux.do `/latest.json` 直连与经代理均返回反爬挑战页（非 JSON），按规程跳过、缺数据未臆测。福利侧 `ds-search.sh` 返回空（exit 0 无内容），改以 Epic 官方 `freeGamesPromotions`（zh-CN／CN）接口实测：《Strange Antiquities》奇异古物原价约 ¥56、折扣价为 0、当前免费窗口内可领，按往期节奏约 12-11 00:00 CST 截止。**核实说明**：项目名、语言、今日新增 star 为本次页面实测，未调 GitHub API 交叉核对总星，故正文不给总星断言；andrewyng/openworker 在 trending 页面描述为空，正文不为其编造简介；V2EX 标题为接口原文；Linux.do 为反爬拦截非空结果；Epic 条目为官方接口实测，截止时间按往期节奏推断、正文已提示以商店页为准。配图 cover/6.webp（第 341 天 % 21 + 1）。
+
 ### 2026-12-06
 
 ### 内容
