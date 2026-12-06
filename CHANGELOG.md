@@ -1,6 +1,11 @@
 ### 2026-12-07
 
 ### 内容
+- **每日科技速递 | 2026-12-07 — AI · 科技 · 经济** — 主线是「密码学闸门两侧同时被拧动」。监管侧：路透社 12-06 报道 NSA 拟对 AI 企业密码学研究推出大范围限制——从业者须持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅，谷歌／OpenAI／Anthropic 已暂停相关研究；这与前几日两家公司联合声明「测试中发现互联网部分密码学弱点」、NSA 12-02 要求国安系统加速后量子迁移构成同一条线索。研究侧：François Chollet 转引该联合声明后称 ECC 已被破解或削弱，256 bit 及以下应视为不安全、有限算力即可破解且具现实操作性（个人判断，官方原文仅称对公众无即时威胁、不影响 NIST PQC）。平台侧：YouTube CEO Neal Mohan 宣布不再为 100% AI 生成曲目支付音乐订阅分成，收益回流真人创作者，并上线模仿嗓音歌曲的下架申请通道、推荐中优先真人音乐（判定细则未公布）。行业侧：Hugging Face CEO Clément Delangue 转发 CBS《Face the Nation》采访，所引内容称公司「正处于被 Nvidia 收购的过程中」——单条转述、无双方公告，按未证实处理。工具侧 Anthropic 开发者关系 Ado Kukic 连发三项：Claude Code 的 /goal 底层为会话级 Stop prompt hook（目标未达成即拒绝退出并附引导理由，把停止条件外置为可审计检查点）、Artifacts 可直接调用 Claude（无需 API key 与自托管，代价是零可移植性）、聊天内交互式可视化为现场生成 HTML 而非模板（可点击触发下一步、可上传 CSV）。国内侧本轮窗口无新增一手发布，正文如实说明并仅回溯 MiniMax M4／Qwen4-35B-A3B／混元 Hy4，不编造当日国内新闻。**数据源**：AIHOT aihot.news/api/v1 items?limit=50 与 dailies/latest（日报 date 2026-12-06、窗口 12-05T00:00Z–12-06T00:00Z），经代理 127.0.0.1:7890 实测 50 条，最新条目 12-06T22:56Z；接口强制压缩，须加 --compressed。**核实说明**：NSA 限制与三家暂停为路透社报道经 IT 之家转述、未见官方文件；Chollet 结论为个人判断且无技术细节；YouTube 规则为 CEO 公告经 Suleyman 转述；HF 被收购仅见单条转述；工具演示为员工自述自测。配图 cover/6.webp（第 341 天 % 21 + 1）。
+
+### 2026-12-07
+
+### 内容
 - **今日开源热点与福利 | 2026-12-07** — 榜单回到「本地优先」：按今日新增 star 排序（trending 页面实测），RinDig/icm-architect（Python，+2,810）居首、Niko1221/Strata（C++，+1,171）第二、debpalash/VoiceStudio（Python，+736）第三、Infisical/infisical（TypeScript，+702）第四、andrewyng/openworker（Python，+498）第五、unslothai/unsloth（Python，+476）第六、ChromeDevTools/chrome-devtools-mcp（TypeScript，+405）第七、jundot/omlx（Python，+307）第八、jesdga95/basalt（C++，+304）第九、bitcoin/bitcoin（C++，+276）第十；十席中四席为本地推理栈（Strata／omlx／basalt／unsloth），icm-architect 以「文件夹结构即 Agent 架构」单日 +2,810。社区侧 V2EX 旧版 `/api/topics/hot.json` 直连失败、经代理 127.0.0.1:7890 取到 10 条标题（NAS 与互联网趋势、京东弃坑、程序员教孩子编程、游戏阳痿、二手苹果电脑、AI 时代独立开发者找方向、Apple 礼品卡暂停发卡、Typora V2、土区 Google AI Ultra 被封、腾讯内斗）；Linux.do `/latest.json` 直连与经代理均返回反爬挑战页（非 JSON），按规程跳过、缺数据未臆测。福利侧 `ds-search.sh` 返回空（exit 0 无内容），改以 Epic 官方 `freeGamesPromotions`（zh-CN／CN）接口实测：《Strange Antiquities》奇异古物原价约 ¥56、折扣价为 0、当前免费窗口内可领，按往期节奏约 12-11 00:00 CST 截止。**核实说明**：项目名、语言、今日新增 star 为本次页面实测，未调 GitHub API 交叉核对总星，故正文不给总星断言；andrewyng/openworker 在 trending 页面描述为空，正文不为其编造简介；V2EX 标题为接口原文；Linux.do 为反爬拦截非空结果；Epic 条目为官方接口实测，截止时间按往期节奏推断、正文已提示以商店页为准。配图 cover/6.webp（第 341 天 % 21 + 1）。
 
 ### 2026-12-06
