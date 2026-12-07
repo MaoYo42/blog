@@ -1,3 +1,8 @@
+### 2026-12-08
+
+### 内容
+- **今日开源热点与福利 | 2026-12-08** — 榜单主线是「本地跑大模型」：前十里五席为推理引擎或本地推理栈，且分化为三条技术路线。按今日新增 star 排序（trending 页面实测）：Niko1221/Strata（C++，+2,847）居首、thesysdev/openui（TypeScript，+1,306）第二、RinDig/icm-architect（Python，+1,292）第三、lukasz-madon/awesome-remote-job（+1,076）第四、magnitudedev/magnitude（Rust，+1,026）第五、jesdga95/basalt（C++，+622）第六、Infisical/infisical（TypeScript，+582）第七、bitcoin/bitcoin（C++，+573）第八；另列 unslothai/unsloth（Python，+483）、jundot/omlx（Python，+305）。三条路线为一键安装的通用封装（Strata）、GPU+RAM+SSD 三级溢出的日常机推理（magnitude）、Apple Silicon 统一内存专用（omlx），同一瓶颈三种解法。社区侧 V2EX `/api/v2` 与旧版 `/api/topics/hot.json` 直连均失败、经代理 127.0.0.1:7890 取到 10 条标题（agent 开发到底在做什么／为啥用 CLI／券商免 5 定投抽奖／公司降薪 2k／丁克出路／离婚想法／国内旅游 TOP 城市／HyperAPI 中转站送 $15 额度等）；Linux.do `/latest.json` 直连与经代理均返回反爬挑战页（非 JSON），按规程跳过、缺数据未臆测。福利侧 `ds-search.sh` 返回空（exit 0 无内容），按规程走一次 web_search 兜底：GOG《Overclocked: A History of Violence》限时免费（据 linux.do 白嫖标签帖，社区称限时 3 天）、Epic 12 月年末喜加一档期（历年节奏，正文提示每日自查、错过不补）、Steam 冬促免费特辑与免费周末（聚合号整理）；另转述 V2EX 帖中 HyperAPI 中转站 $15 体验额度，并提示第三方中转涉 API Key 风险。**核实说明**：项目名、语言、今日新增 star 为本次页面实测，未调 GitHub API 交叉核对总星，故正文不给总星断言；awesome-remote-job 在 trending 页面无语言标注，正文未为其补语言；V2EX 标题为接口原文；Linux.do 为反爬拦截非空结果；福利条目均为聚合站与社区帖转述、未见官方活动页原文，正文已注明以商店页为准。配图 cover/7.webp（第 342 天 % 21 + 1）。
+
 ### 2026-12-07
 
 ### 内容
