@@ -1,3 +1,8 @@
+### 2026-12-09
+
+### 内容
+- **今日开源热点与福利 | 2026-12-09** — 主线是「本地推理 + Agent 手眼」：前十按今日新增 star 排序（trending 页面实测），RinDig/icm-architect（Python，+1,704）居首、magnitudedev/magnitude（Rust，+1,416）第二、thesysdev/openui（TypeScript，+1,182）第三、BitterSecurity/Decepticon（Python，+713）第四、jesdga95/basalt（C++，+616）第五、jackwener/OpenCLI（JavaScript，+576）第六、unslothai/unsloth（Python，+464）第七、ChromeDevTools/chrome-devtools-mcp（TypeScript，+400）第八；另列 andrewyng/openworker（Python，+241）与 ruvnet/ruflo（TypeScript，+222）。十席中四席为推理引擎／本地模型工具（magnitude 的 GPU+RAM+SSD 三级切分、basalt 绑 NVIDIA Blackwell、unsloth 本地 UI），三席在给 Agent 补浏览器与调试能力（OpenCLI 驱动已登录 Chrome、chrome-devtools-mcp 接 DevTools、openui 生成式 UI 标准），模型本体仍缺席；旧基础设施 helm（Go，★30,713）／flux2／elasticsearch／node 仍在榜但今日新增仅数十 star，热度代际转移明显。社区侧 V2EX `/api/v2/topics/hot.json` 直连失败、旧版 `/api/topics/hot.json` 经代理 127.0.0.1:7890 取到 10 条标题（AI 时代混子同事也能写像样代码很无力／习惯用 CLI 是原罪吗／Apple 上架费 688 打击个人开发者／Tailscale vs ZeroTier／macOS 离席锁屏工具 Slipout 送 20 个激活码／iOS V2EX 客户端等），情绪主线为「焦虑 + 省钱」；Linux.do `/latest.json` 直连与经代理均返回反爬挑战页（非 JSON），按规程跳过、缺数据未臆测。福利侧 `ds-search.sh` 返回空（exit 0 无内容），改以 Epic 官方 freeGamesPromotions（zh-CN／CN）接口实测：《Strange Antiquities》奇异古物原价 ¥56、折扣价 0、窗口止 2026-12-10T16:00Z（北京时间 12-11 00:00），为本周免费档最后两天；另据 Game Rant 转述 Prime Gaming 12 月 6 款可永久保留，并提示按往年节奏 Epic 圣诞神秘连送约在 12 月中旬起跑但**无官方名单**、网传清单不可信。**核实说明**：项目名、语言、今日新增 star 为本次页面实测，GitHub API 交叉核对仅成功 3 个（chrome-devtools-mcp ★62,207、helm ★30,713、icm-architect ★9,979，之后触发限流），故正文只给这三个总星、其余仅给今日新增；andrewyng/openworker 页面描述为空，正文未编造简介；Decepticon 为红队工具，正文已提示授权风险；V2EX 标题为接口原文；Linux.do 为反爬拦截非空结果；Epic 条目为官方接口实测，Prime Gaming 与圣诞连送为媒体转述、未见官方活动页原文。配图 cover/8.webp（第 343 天 % 21 + 1）。
+
 ### 2026-12-08
 
 ### 内容
