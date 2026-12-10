@@ -1,3 +1,8 @@
+### 2026-12-11
+
+### 内容
+- **今日开源热点与福利 | 2026-12-11** — 主线是「给 agent 减负的那一层」：前十按今日新增 star 排序（trending 页面实测），hindsightai/hindsight（Python，+2,236，Agent 记忆系统）居首、magnitudedev/magnitude（Rust，+1,750，权重在 GPU／RAM／SSD 三级切分，支持 Apple Silicon／NVIDIA／AMD／Intel／纯 CPU）第二、XiaomingX/ai-money-maker-handbook（CSS，+1,193，AI 副业文档站，正文已提示案例真实性需自辨）第三、PurpleDoubleD/locally-uncensored（TypeScript，+1,094，桌面对话＋图像＋视频＋编码 agent 一体化，免 Docker／终端／云）第四、zed-industries/gpui（Rust，+918）第五、langbot-app/LangBot（Python，+845，覆盖 Discord／Slack／LINE／Telegram／企业微信／公众号／飞书／钉钉／QQ／Matrix）第六、mksglu/context-mode（JavaScript，+438，沙箱＋SQLite FTS5 把工具输出挡在上下文外、自称上下文占用少 99%、零遥测）第七、NousResearch/hermes-agent（Python，+376）第八，另列 koala73/worldmonitor（TypeScript，+357）与 elastic/elasticsearch（Java，+233）。今日榜无新模型，热的是记忆复用／上下文压缩／工具输出外置三类减负工具。社区侧 V2EX `/api/v2/topics/hot.json` 直连失败，旧版 `/api/topics/hot.json` 直连取到 10 条标题（公司里有这样的人吗／115 网盘 18 年 VIP 800 元值不值与跑路风险／没人推荐 WD-40／要求 Redis 挂了应用仍正常／北京高性价比早餐／小怪癖收集／我开始讨厌 AI／卸载 codex 里 superpowers／免费开源 V2EX 客户端上架），情绪线为长周期预付的信任焦虑＋AI 工具疲劳；Linux.do `/latest.json` 直连与经代理 127.0.0.1:7890 均返回反爬挑战页（非 JSON），按规程跳过、缺数据未臆测。福利侧 `ds-search.sh` 返回空（exit 0 无内容），按规程走一次 web_search 兜底，并以 Epic 官方 freeGamesPromotions（zh-CN／CN）接口实测覆盖：Steam《Call of Juarez》免费领取截止 12-11（今日最后一天，聚合站口径）；Epic 当前在架促销仅折扣档（幽灵行者 2 -20%、LISA: Definitive Edition -55%、Monument Valley -35%、TerraScape -70%），无 discountPrice=0 条目，即本周无 0 元档，圣诞连送名单未公布、网传清单不可信；GOG 冬促限免与 AI 免费额度合集为聚合站转述。**核实说明**：项目名、语言、今日新增 star 为本次页面实测，未调 GitHub API 交叉核对总星，故正文只给今日新增；hindsight 页面描述极短（一行 slogan），正文未编造功能细节；context-mode 的「99%」为项目自述；Epic 结论为官方接口实测、Steam 与 GOG 条目为聚合站转述、未见官方活动页原文；Linux.do 为反爬拦截非空结果。配图 cover/10.webp（第 345 天 % 21 + 1）。
+
 ### 2026-12-10
 
 ### 内容
