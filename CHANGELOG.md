@@ -1,3 +1,8 @@
+### 2026-12-12
+
+### 内容
+- **今日开源热点与福利 | 2026-12-12** — 主线是「给 agent 加技能、减上下文」：按今日新增 star 排序（trending 页面本次实测），langbot-app/LangBot（Python，+1,555，多 IM 入口的 agent 编排）居首、XiaomingX/ai-money-maker-handbook（CSS，+1,312，AI 副业文档站，正文已提示案例真实性需自辨）第二、hindsightai/hindsight（Python，+1,288，Agent Memory That Learns，连续三天在榜）第三、zed-industries/gpui（Rust，+1,078）第四、koala73/worldmonitor（TypeScript，+673，全球情报看板＋REST／MCP server）第五、mksglu/context-mode（JavaScript，+469，把工具输出挡在 coding agent 上下文外的免费本地插件）第六、cloudflare/security-audit-skill（JavaScript，+453，多阶段安全审计 skill，把编排从提示词挪进代码 harness）第七、MiniMax-AI/minimax-code（TypeScript，+413）第八，另列 forcedotcom/sf-skills（Python，+213）、KKKKhazix/khazix-skills（Python，+175）、xtool-org/xtool（Swift，+531）、weave-os/router（Go，+93）。trending 页面出现 3 个 sponsors/ 赞助位（mksglu、DietrichGebert、zed-industries），正文按真实仓库名书写并已标注。社区侧 V2EX `/api/v2/topics/hot.json` 直连与经代理均失败，旧版 `/api/topics/hot.json` 经代理 127.0.0.1:7890 取到 8 条标题与回复数（老公被裁后在家炒股一年 209 回复／第一个代码编辑器／Windows 快速复制绝对路径／海归入职地方国企／家里人在赌博／18 禁网站的核心挑战／轻量开源原生 App Cove／不降薪找不到工作了吗），情绪线为就业与现金流焦虑占近半；Linux.do `/latest.json` 直连与经代理均返回反爬挑战页（非 JSON），按规程跳过、缺数据未臆测。福利侧 `ds-search.sh` 返回空（exit 0 无内容），按规程走一次 web_search 兜底：Epic 圣诞「每日免费领」已于北京时间 12-11 00:00 开跑，首款《碧海黑帆》豪华版 12-18 00:00 前领取永久保留（据 iphoneplay 与 9game 报道，未见 Epic 官方活动页原文）；Epic 假日特卖 12-10 至 2027-01-08，期间可逐游戏页领「Epic 加码好礼」（Epic 官方指南口径）；网传 15 款 3A 名单无官方版本，正文已明确不可作依据。**核实说明**：项目名、语言、今日新增 star 为本次页面实测，未调 GitHub API 交叉核对总星，故正文只给今日新增；gpui 的描述据本博客 2026-12-10 条目（Zed 以 Apache 2.0 独立开源）回溯，未核仓库 README；context-mode／ponytail 所在行为赞助位，非自然热度；ai-money-maker-handbook、xtool、router 页面描述缺失，正文未编造简介；V2EX 标题为接口原文；Linux.do 为反爬拦截非空结果；Epic 各条目为媒体报道与官方特卖页口径，今日第二款游戏未确认故未断言。配图 cover/11.webp（第 346 天 % 21 + 1）。
+
 ### 2026-12-11
 
 ### 内容
