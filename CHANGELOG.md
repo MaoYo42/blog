@@ -1,3 +1,8 @@
+### 2026-12-14
+
+### 内容
+- **今日开源热点与福利 | 2026-12-14** — 主线是「给 Agent 立规矩、写代码先砍需求」。前十按今日新增 star 排序（trending 页面实测）：DietrichGebert/ponytail（JavaScript，+1,323，让 Agent 像最懒的资深工程师一样思考、反过度工程）居首、mksglu/context-mode（JavaScript，+1,067，本地插件把工具输出挡在上下文外、沙箱＋SQLite FTS5、自称占用少约 99%）第二、cloudflare/security-audit-skill（JavaScript，+835，多阶段安全审计技能、产出可独立验证的机器可读结论）第三、koala73/worldmonitor（TypeScript，+606，实时全球情报面板＋REST／MCP）第四、NousResearch/hermes-agent（Python，+579）第五、abhinavxd/libredesk（Go，+247，单二进制自托管客服工单）第六、AlexsJones/llmfit（Rust，+193，按硬件反查可跑模型）第七、KeygraphHQ/shannon（TypeScript，+78，AI 渗透测试器，正文已标仅限授权目标）第八，另列 shiyu-coder/Kronos（Python，+65，金融市场时序基础模型）与 antoniaci/blackbird（Python，+61，OSINT 用户名／邮箱检索）。页面共 12 条，其中 4 席为 sponsors／赞助位（ponytail、context-mode、libredesk、llmfit），正文已标注其新增 star 含曝光成分；榜单另含一个成人内容聚合客户端，按其性质未展开。社区侧 V2EX `/api/v2/topics/hot.json` 返回 HTML（非 JSON），改用 `?tab=hot` 页面实测取 12 条标题（GPT-6.3 Astra 调用量与 0.013x 倍率／实时换脸播放器送 20 码／嘲笑用 AI 剪辑的人／首选密码管理器／Arklet 0.5.0 送 Pro 买断码／6.3 ultra 跑一天未果换 Gemini 一小时解决／免费 Jellyfin-Emby 播放器／Mirror Hub 送码／为何只讨论 GPT 不讨论 Claude），情绪线为「模型很强」与「模型救不了我的项目」并存；Linux.do `/latest.json` 与 `/top.json?period=daily` 直连及经代理 127.0.0.1:7890 均返回 Cloudflare 挑战页，按规程跳过、缺数据未臆测。福利侧 `ds-search.sh` 两次调用均 exit 0 无输出，改以 Epic 官方 freeGamesPromotions（zh-CN／CN）接口实测：当前无进行中 0 元档，已挂 `Mystery Game 2 - Holiday Sale 2026`、窗口自 2026-12-17T16:00Z（北京时间 12-18 00:00）起、游戏名未公布；另汇总 V2EX 当日三个送码帖与免费播放器推荐。**核实说明**：项目名、语言、今日新增 star 为本次页面实测，未调 GitHub API 交叉核对总星，故正文只作「页面显示值」引用；context-mode 的「99%」为项目自述；ponytail／libredesk／llmfit／context-mode 为赞助位；V2EX 标题为页面原文；Linux.do 为反爬拦截非空结果；Epic 条目为官方接口实测但游戏名未公布；送码帖数量与内容为发帖原文、未验证兑换码有效性。配图 cover/13.webp（第 348 天 % 21 + 1）。
+
 ### 2026-12-13
 
 ### 内容
