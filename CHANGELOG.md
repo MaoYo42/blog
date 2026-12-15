@@ -1,3 +1,8 @@
+### 2026-12-16
+
+### 内容
+- **今日开源热点与福利 | 2026-12-16** — 主线是「AI 视频编辑器继续领跑，红队 Agent 冲进前列」。前十按今日新增 star 排序（trending 页面实测）：heygen-com/hyperframes（TypeScript，+3,188，开源 AI 视频编辑器、写 HTML 渲染成片、可用 Claude Code／Codex 或免费 Studio App）连续第二天居首、BitterSecurity/Decepticon（Python，+1,689，面向红队的自主黑客 Agent，正文已标仅限授权目标）第二、horizon-rust/horizon（Rust，+1,215，Rust 重写 Minecraft 26.3）第三、mksglu/context-mode（JavaScript，+970，免费本地插件把工具输出挡在上下文外、沙箱＋SQLite FTS5、自称占用少约 99%）第四、mattpocock/skills（Shell，+904，作者 .agents 目录导出的 Skills）第五、NousResearch/hermes-agent（Python，+671）第六、danieldaeschle/rusty-teams（Rust，+616，原生 Teams 客户端）第七、obra/superpowers（Shell，+589，Agent 技能框架＋方法论）第八，另列 openai/plugins（JavaScript，+232）与 shiyu-coder/Kronos（Python，+109，金融市场时序基础模型）。页面共 11 条，其中 3 席为 sponsors／赞助位（context-mode、mattpocock/skills、obra/superpowers），正文已标注其新增 star 含曝光成分；榜单今日新增第二为成人内容聚合客户端（twobirdsfly/Hentai-Park，TypeScript，+2,655），按其性质未展开。社区侧 V2EX `/api/v2/topics/hot.json` 直连与经代理 127.0.0.1:7890 均超时，改用旧版 `/api/topics/hot.json` 经代理取到 9 条标题（买烘干机生气／定投纳指与红利低波抽鼠标／AI 时代人人都觉得自己行了／杭州 32 家店／deepseek-v4.1-flash-1214 上架送 ¥10 测试／是否还有人关注软件质量／年末试用期被约谈求助／骑车被开门杀／人生没什么新鲜事物），情绪线为「AI 质量滑坡感＋年末焦虑」；Linux.do `/latest.json` 直连与经代理均未返回 JSON（超时／反爬），按规程跳过、缺数据未臆测。福利侧 `ds-search.sh` 返回空（exit 0 无内容），按规程走一次 web_search 兜底但结果多为无日期聚合页未采用；以 Epic 官方 freeGamesPromotions（zh-CN／CN）接口实测，当前**无进行中的 0 元档**，仅 `Mystery Game 2 - Holiday Sale 2026` 即将开始、窗口自 2026-12-17T16:00Z（北京时间 12-18 00:00）起、游戏名未公布；另汇总 V2EX 的 DeepSeek 送 ¥10 测试帖（发帖原文口径、未核官方活动页）与榜单中的免费开源替代工具。**核实说明**：项目名、语言、今日新增 star 与排名为本次页面实测，未调 GitHub API 交叉核对总星；context-mode 的「99%」为项目自述；Decepticon 为红队工具，正文已标授权风险；V2EX 标题为接口原文；Linux.do 为超时／反爬非空结果；Epic 条目为官方接口实测但游戏名未公布。配图 cover/15.webp（第 350 天 % 21 + 1）。
+
 ### 2026-12-15
 
 ### 内容
