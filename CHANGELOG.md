@@ -1,3 +1,8 @@
+### 2026-12-17
+
+### 内容
+- **今日开源热点与福利 | 2026-12-17** — 主线是「红队 Agent 与 AI 视频编辑器领跑」。前十按今日新增 star 排序（GitHub Trending 页面实测）：BitterSecurity/Decepticon（Python，+2,615，面向红队的自主黑客 Agent，正文已标仅限授权目标）居首、heygen-com/hyperframes（TypeScript，+2,126，开源 AI 视频编辑器）第二、mattpocock/skills（Shell，+1,313，作者 .agents 目录导出的 Skills，赞助位）第三、horizon-rust/horizon（Rust，+1,040，Rust 重写 Minecraft 26.3）第四、shanraisshan/claude-code-best-practice（HTML，+899，vibe coding 到 agentic engineering）第五、danieldaeschle/rusty-teams（Rust，+830，原生 Teams 客户端）第六、openai/plugins（JavaScript，+621）第七、Zaneris/passenger（C#，+521，Avalonia 写的 .NET IDE）第八，另列 jamwithai/production-agentic-rag-course（Python，+170，页面无简介）与 vllm-project/vllm-ascend（Python，+6）。**社区**：V2EX `/api/v2/topics/hot.json` 直连与经代理 127.0.0.1:7890 均返回非 JSON（超时/被拦），Linux.do `/latest.json` 直连与经代理均未返回 JSON，两者均按规程跳过、缺数据未臆测。**福利**：`ds-search.sh` 两次调用返回空（exit 0 无内容），按规程走一次 web_search 兜底并使用其结果——Epic《Skull and Bones》豪华版（碧海黑帆）限免至北京时间 12-18 00:00 今日为最后一天（需 Epic 账号并启用 2FA，国区可能锁区，以商店页为准）；12-18 00:00 起 Epic 第二款神秘游戏仅 24 小时；《Courier of the Dead》免费至 1 月初；Lenovo Gaming Community 今日 01:00 起限量 10,000 Key 送《慢慢滑鸭滑》，需 Lenovo Gaming 与 Gamesplanet 账号。**核实说明**：项目名、语言、今日新增 star 为本次页面实测，未调 GitHub API 交叉核对总星；项目描述取自页面原文，course 仓库无简介未编造；mattpocock/skills 为赞助位，新增 star 含曝光成分；Decepticon 为红队工具，正文已标授权风险；V2EX／Linux.do 为超时或反爬拦截非空结果；福利条目据 web_search 结果（干货网、巴哈姆特、让卡优选、领了么、hao we go 等聚合站转述），未见 Epic 官方活动页原文，截止时间与锁区以商店页为准。
+
 ### 2026-12-16
 
 ### 内容
