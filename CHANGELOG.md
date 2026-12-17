@@ -1,3 +1,8 @@
+### 2026-12-18
+
+### 内容
+- **今日开源热点与福利 | 2026-12-18** — 主线是「Agent Skills 霸榜、红队工具登顶」。前十按今日新增 star 排序（GitHub Trending 页面实测）：BitterSecurity/Decepticon（Python，+1,432，面向红队的自主黑客 Agent，正文已标仅限授权目标）居首、mattpocock/skills（Shell，+1,341，赞助位，作者 .agents 目录导出的 Skills）第二、shanraisshan/claude-code-best-practice（HTML，+1,270，vibe coding 到 agentic engineering）第三、openai/plugins（JavaScript，+1,238）第四、danieldaeschle/rusty-teams（Rust，+669，赞助位，原生 Teams 客户端）第五、Zaneris/passenger（C#，+388，免费 .NET IDE）第六、gofiber/fiber（Go，+388，赞助位）第七、aquasecurity/trivy（Go，+366）第八，另列 commaai/openpilot（Python，+264）与 google-gemini/gemini-skills（Python，+242）。**社区**：V2EX 新版 `/api/v2/topics/hot.json` 直连与经代理均超时，改用旧版 `/api/topics/hot.json` 经代理取到 10 条标题（古法编程／复联五／牙刷／ChatGPT Plus 今早重置／程序员晒工资／周末计划／全民 AI 时代大厂裁员少了／Rust+GPUI 写 B 站客户端／GPT6.3 prompt 焚决／失业程序员转行），情绪线为「AI 时代岗位焦虑＋周末闲聊」；Linux.do `/latest.json` 经代理返回 Cloudflare 挑战页，无数据跳过。**福利**：Epic 官方 freeGamesPromotions 接口（zh-CN／CN）实测神秘游戏《My Time at Sandrock》正在 0 元档，窗口 2026-12-17T16:00Z–2026-12-18T16:00Z 即北京时间 12-19 00:00 截止；appcompare 限免页 12-18 显示今日暂无限免；腾讯新闻 12-16 汇总帖提到 BLG 夺冠庆典全福利截止 12-20（转述，未核活动页）。`ds-search.sh` 本次未实际联网（返回空，exit 0），按规程走一次 web_search 兜底。**核实说明**：项目名、语言、今日新增 star 与排名为本次页面实测，未调 GitHub API 交叉核对总星；3 席为赞助位新增 star 含曝光成分；Decepticon 为红队工具已标授权风险；V2EX 标题为旧版接口原文；Linux.do 为 Cloudflare 挑战页非空结果；Epic 条目为官方接口实测、国区以商店页为准。配图 cover/17.webp（第 352 天 % 21 + 1）。
+
 ### 2026-12-17
 
 ### 内容
