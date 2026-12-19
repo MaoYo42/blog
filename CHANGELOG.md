@@ -1,3 +1,8 @@
+### 2026-12-20
+
+### 内容
+- **今日开源热点与福利 | 2026-12-20** — 主线是「用代码拍片 + Skills 再分发」。前十按今日新增 star 排序（GitHub Trending 页面实测，14 条候选中取 10）：Leonxlnx/cinetic（TypeScript，+1,319，赞助位，用代码生成电影级发布片，由 coding agent 执导）居首、mattpocock/skills（Shell，+1,170，赞助位，.agents 目录原样导出）第二、fastrepl/anarlog（Rust，+598，赞助位，本地优先 AI 会议记事本，无机器人入会／SQLite／BYOK／GPUI 原生）第三、google-gemini/gemini-skills（Python，+464）、commaai/openpilot（Python，+383）、0x4m4/hexstrike-ai（Python，+334，MCP 服务端调 150+ 安全工具，正文标授权风险）、google/GNM（Python，+329，参数化人体模型与感知栈，首组件 GNM Head）、NVIDIA/physicsnemo（Python，+305）、HKUDS/Vibe-Trading（Python，+241）、immich-app/immich（TypeScript，+197）。**社区**：V2EX 新版 `/api/v2/topics/hot.json` 直连与经代理均超时，改用旧版 `/api/topics/hot.json` 经代理取到 10 条标题（保底 Offer 还是继续等机会／NativeWarden 跨平台 Bitwarden 原生客户端／工作困境二／@88.com 完美邮箱将停运／尊界 V800 S800 召回／iOS 液态玻璃／大家跑本地模型吗／Claude 日常够用吗／用苹果 ID 付 Claude 订阅怎么充值／AlDente 在 2026 是否还有价值），情绪线为「求职二选一 + 订阅成本 + 本地模型」；Linux.do `/latest.json` 直连与经代理均超时，无数据跳过。**福利**：`ds-search.sh` 本次返回空（exit 0），按规程走一次 web_search 兜底——Epic 今日《1000xRESIST》限免截至 12-21 00:00（IT之家 12-20 口径，昨日为《PlateUp!》，圣诞每日神秘游戏 24 小时一轮）；阿里云年末大促 12-01 至 12-30，轻量新客 38 元/年、ECS 经济型 99 元/年续费同价（搜索聚合口径，未核活动页原文）。**核实说明**：项目名、语言、今日新增 star 与排名为本次页面实测，未调 GitHub API 交叉核对总星；3 席为赞助位，新增 star 含曝光成分；hexstrike-ai 为安全进攻工具已标授权风险；V2EX 标题为旧版接口原文；Linux.do 为超时非空结果；Epic 与阿里云条目据 IT之家／搜索聚合转述，截止时间与锁区以官方页面为准。配图 cover/19.webp（第 354 天 % 21 + 1）。
+
 ### 2026-12-18
 
 ### 内容
