@@ -1,3 +1,8 @@
+### 2026-12-21
+
+### 内容
+- **今日开源热点与福利 | 2026-12-21** — 主线是「用代码拍片 + 本地化开源替代」。前十按今日新增 star 排序（GitHub Trending 页面实测，14 条候选中取 10）：Leonxlnx/cinetic（TypeScript，+1,368，赞助位）居首、google/GNM（Python，+1,241，参数化人体模型与感知栈）第二、immich-app/immich（TypeScript，+684）、debpalash/VoiceStudio（Python，+656，赞助位，声称完全本地的 ElevenLabs 替代）、sickn33/agentic-awesome-skills（Python，+613，赞助位，3,823+ 技能包）、fastrepl/anarlog（Rust，+532，赞助位，本地优先 AI 会议记事本）、openhackai/OpenHack（TypeScript，+512，开源渗透测试 harness，已标授权风险）、google-research/harness2（Python，+357，页面无简介）、HiveForensics-AI/knolo-core（JavaScript，+326，赞助位）、antirez/ds4（C，+202，DeepSeek 4 Flash/PRO 本地推理引擎，支持 Metal/CUDA/ROCm）。**社区**：V2EX 新版 `/api/v2/topics/hot.json` 直连与经代理均超时，改用旧版 `/api/topics/hot.json` 经代理取到 9 条标题（Anthropic 一出事站里静悄悄／还有人用 vim 吗／90 年生程序员经济下行如何自处／招商业务换号骚扰／Codex 重置后 GPT-6.3 Astra 被降智／自研浏览器联机搜打撤求测／用 Gemini Ultra 订阅 + Google Drive 给电脑扩容 30T／FDE 精力消耗过大／产品想法求建议），情绪线为「职业焦虑 + 订阅算力榨干 + 模型降智体感」；Linux.do `/latest.json` 直连与经代理均超时，无数据跳过。**福利**：`ds-search.sh` 本次返回空（exit 0），按规程走一次 web_search 兜底但为无日期聚合页未采用；Epic 官方 freeGamesPromotions（zh-CN／CN）接口实测《Graveyard Keeper》（守墓人）在 0 元档，窗口 2026-12-20T16:00Z–2026-12-21T16:00Z 即北京时间 12-22 00:00 截止，同日另有 `Mystery Game 6 - Holiday Sale 2026` 即将开始（12-22 00:00 起、24 小时一轮、游戏名未公布）。**核实说明**：项目名、语言与今日新增 star 为本次页面实测，未调 GitHub API 交叉核对总星；4 席赞助位新增 star 含曝光成分；OpenHack 为安全进攻工具已标授权风险；harness2 页面无简介未编造；V2EX 标题为旧版接口原文；Linux.do 为超时非空结果；Epic 为官方接口实测、锁区与截止以商店页为准；VoiceStudio「完全本地」为项目自述。配图 cover/20.webp（第 355 天 % 21 + 1）。
+
 ### 2026-12-20
 
 ### 内容
