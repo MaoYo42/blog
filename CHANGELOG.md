@@ -1,3 +1,8 @@
+### 2026-12-22
+
+### 内容
+- **今日开源热点与福利 | 2026-12-22** — 主线是「用代码拍片 + 本地化 AI 工具」。前十按今日新增 star 排序（GitHub Trending 页面实测，14 条候选中取 10）：Leonxlnx/cinetic（TypeScript，+1,919，赞助位，用代码生成发布片与动效）居首、google/GNM（Python，+1,826，参数化人体模型与感知栈，首组件 GNM Head）第二、debpalash/VoiceStudio（Python，+1,738，赞助位，自称完全本地的 ElevenLabs 替代，语音克隆/声音设计/视频配音）第三、openhackai/OpenHack（TypeScript，+1,189，自称 #1 开源渗透测试 harness，已标授权风险）、fastrepl/anarlog（Rust，+791，赞助位，本地优先 AI 会议记事本）、NVIDIA/garak（Python，+647，LLM 漏洞扫描器）、affaan-m/ECC（JavaScript，+605，赞助位，agent harness 性能优化系统）、HiveForensics-AI/knolo-core（JavaScript，+471，赞助位，agent 知识共享框架）、1jehuang/jcode（Rust，+454，赞助位，高性能 coding agent harness）、HKUDS/Vibe-Trading（Python，+302，个人交易智能体）。前十中 6 席为赞助位。**社区**：V2EX 新版 `/api/v2/topics/hot.json` 直连与经代理均超时，改用旧版 `/api/topics/hot.json` 经代理取到 8 条标题（坐在工位上眼泪止不住／2027 是否仍是未来十年最好的一年／铁人三项路上也要开心+第二个游戏上线前 100 给铜／免费开源 Typora 平替 Windows 安装包 3.33 MB 补 Mermaid／银河定投纳指和红利低波 ETF 免 5／Skydive 是否只是炫头／考研失败了怎么办／2026 最值得购买电子产品 OPPO Pad Mini），情绪线为「年末低落 + 独立开发 + 定投理财」；Linux.do `/latest.json` 直连与经代理均超时，无数据跳过。**福利**：`ds-search.sh` 本次返回空（exit 0），福利以 Epic 官方 freeGamesPromotions（zh-CN／CN）接口实测为主——《Demonic Mahjong》在 0 元档，截止 2026-12-22T16:00Z（北京时间 12-23 00:00），随后的 Mystery Game 7 - Holiday Sale 2026 将于 2026-12-22T16:00Z（12-23 00:00）开送、至 12-23T16:00Z，游戏名未公布；另取 V2EX 当日免费开源 Typora 平替帖与昨日 DeepSeek ¥10 测试帖（论坛口径，未核官方活动页）。**核实说明**：项目名、语言与今日新增 star 为本次页面实测，未调 GitHub API 交叉核对总星；6 席赞助位新增 star 含曝光成分；OpenHack 为安全进攻工具已标授权风险；VoiceStudio「完全本地」为项目自述；V2EX 标题为旧版接口原文（个别标点已规整）；Linux.do 为超时非空结果；Epic 为官方接口实测，锁区与截止以商店页为准。配图 cover/21.webp（第 356 天 % 21 + 1）。
+
 ### 2026-12-21
 
 ### 内容
