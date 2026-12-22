@@ -1,3 +1,8 @@
+### 2026-12-23
+
+### 内容
+- **今日开源热点与福利 | 2026-12-23** — 主线是「电脑操作 Agent 与人体建模」。前十按今日新增 star 排序（GitHub Trending 页面实测，12 条候选中取 8）：NVIDIA/NOCA（Python，+2,494，NVIDIA Open Computer Agent，桌面/浏览器/终端 computer-use agent 与 CLI）居首、google/GNM（Python，+2,300，参数化人体模型与感知栈，首组件 GNM Head）第二、openhackai/OpenHack（TypeScript，+1,088，自称 #1 开源渗透测试 harness，已标授权风险）、NVIDIA/garak（Python，+1,024，LLM 漏洞扫描器）、MengTo/Skills（HTML，+918，设计师与开发者的 Agent Skills 合集）、HKUDS/Vibe-Trading（Python，+829，个人交易智能体）、deepseek-ai/3FS（C++，+568，AI 训练用分布式文件系统）、google-research/harness2（Python，+516，页面无简介未编造）；另记赞助位 1jehuang/jcode（Rust，+336）。**社区**：V2EX 新版 `/api/v2/topics/hot.json` 直连与经代理均超时（返回 HTML），改用旧版 `/api/topics/hot.json` 直连取到 10 条标题（年底最让人感动的 prompt／AI 时代智能代理软件／为什么非要用顶级模型／饺子馅讨论／年底过得快是年龄还是社交与 AI／健身第十三个月／商 K 脱敏帖），情绪线为「代理工具自研 + 顶级模型必要性反思 + 年末生活感」；Linux.do `/latest.json` 被 Cloudflare 验证页拦截（Just a moment...），无数据跳过。**福利**：`ds-search.sh` 返回拒答文本（exit 0，无内容），按规程走一次 web_search 兜底，以 Epic 官方 free games 列表核实——Epic 假日神秘游戏 12-24 00:00（12-23 10:00 AM CT）解锁、24 小时一轮至 1 月 7 日；《Dungeon Clawler》免费至 12-24 00:00 北京时间；《Bunnyhop》（$4.99，至 12-31）、《Courier of the Dead》（$6.99，至 1-3）、《Wondering Heart》（$4.99，至 1-8）免费中；Epic Extras 假日大促（至 1-07）含 Discord Nitro 一个月、Arknights: Endfield 礼包、Fall Guys 冰淇淋装扮；昨日 0 元档《我在地府打麻将》已于 12-23 00:00 截止。**核实说明**：项目名、语言与今日新增 star 为本次页面实测（"stars today" 字段），未调 GitHub API 交叉核对总星；赞助位新增 star 含曝光成分；OpenHack 为安全进攻工具已标授权风险；harness2 页面无简介未编造；V2EX 标题为旧版接口原文（个别标点已规整）；Linux.do 为 Cloudflare 拦截非空结果；Epic 条据官方 free games 页与第三方聚合（freegg.gg）转述，截止时间与锁区以商店页为准。配图 cover/1.webp（第 357 天 % 21 + 1）。
+
 ### 2026-12-22
 
 ### 内容
