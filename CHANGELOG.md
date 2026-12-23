@@ -1,3 +1,8 @@
+### 2026-12-24
+
+### 内容
+- **今日开源热点与福利 | 2026-12-24** — 主线是「厂商级电脑操作 Agent 与 Agent Skills 生态」。前十按今日新增 star 排序（GitHub Trending 页面实测，21 条候选中取 8）：NVIDIA/NOCA（Python，+2,976，NVIDIA Open Computer Agent，桌面/浏览器/终端 computer-use agent 与 CLI）登顶、Leonxlnx/cinetic（TypeScript，+1,287，赞助位，用代码生成电影级发布片与动效）第二、nextlevelbuilder/ui-ux-pro-max-skill（Python，+1,255，给构建流程补设计智能的 AI skill）、google/GNM（Python，+1,059，参数化人体模型与感知栈，首组件 GNM Head）、kalil0321/reverse-api-engineer（Python，+851，把任意网站逆向为带类型 API 客户端）、google-research/harness2（Python，+839，页面无简介未编造）、openhackai/OpenHack（TypeScript，+821，自称首个开源渗透测试 harness，已标授权风险）、HKUDS/Vibe-Trading（Python，+744，个人交易智能体）；另记 transitions.dev（HTML，+495）、NVIDIA/garak（+508）、deepseek-ai/3FS（+494）、google/skills（+430）、alibaba/open-code-review（Go，+419）。赞助位当日达 9 席，新增 star 含曝光成分。**社区**：V2EX 新版 `/api/v2/topics/hot.json` 直连与经代理均超时，改用旧版 `/api/topics/hot.json` 经代理取到 8 条标题（分得清 ai 强弱吗／A6API 每天领 1000 万 token／老婆给换了辆 SU7／相亲对象说我不会来事／今年换手机了吗／换发型换五官 app 曝光 0／HyperAPI 评论送 $15 额度／再一次被学历卡了），情绪线为模型强弱判断疲劳＋独立开发冷启动＋年底生活感；Linux.do `/latest.json` 直连与经代理均返回非 JSON（Cloudflare 拦截），无数据跳过。**福利**：`ds-search.sh` 返回空文本（exit 0），按规程一次 web_search 兜底，取 Epic 假期神秘游戏连环送（北京时间每日 0 点解锁、24 小时限领，至 1 月初、假日特卖到 2027-01-07；Fortune Seller 窗口 12-24 收尾），以及 V2EX 帖内两条中转站羊毛（A6API 每日 1000 万 token、HyperAPI $15 体验额度，论坛自述口径未核官方页）。**核实说明**：项目名、语言与今日新增 star 为本次页面实测，未调 GitHub API 交叉核对总星；harness2 无简介未编造；OpenHack 为进攻性安全工具已标风险；V2EX 标题为旧版接口原文（个别空格已规整）；Linux.do 为拦截非空结果；Epic 与中转站福利为第三方聚合与论坛自述，锁区与截止以官方页为准。配图 cover/1.webp。
+
 ### 2026-12-23
 
 ### 内容
