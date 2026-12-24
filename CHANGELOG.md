@@ -1,3 +1,8 @@
+### 2026-12-25
+
+### 内容
+- **今日开源热点与福利 | 2026-12-25** — 主线是「订阅额度当燃料的多智能体舰队」。前十按今日新增 star 排序（GitHub Trending 页面实测，18 条候选中取 8）：stablyai/orca（TypeScript，+3,015，用你自己的订阅跑 Claude Code／Grok／Agy／Codex 等 bot 舰队，桌面／移动／远程运行时）登顶、NVIDIA/NOCA（Python，+1,654，NVIDIA Open Computer Agent，隔离目标机上的桌面／浏览器／终端 computer-use agent 与 CLI）、kalil0321/reverse-api-engineer（Python，+1,391，把任意网站逆向为带类型 API 客户端，适配 Claude Code／Codex／Cursor／OpenCode）、nextlevelbuilder/ui-ux-pro-max-skill（Python，+1,267，给构建流程补设计智能的 AI skill）、pingdotgg/t3code（TypeScript，+1,050，任何电脑或手机操控 Claude Code／Codex）、google-gemini/demolab（JavaScript，+550，Gemini demo 的 skills／prompt／脚本）、hacksider/Deep-Live-Cam（Python，+447，赞助位，单图实时换脸与一键视频深度伪造，已标法律与平台风险）、alibaba/open-code-review（Go，+440，确定性流水线＋LLM Agent 混合架构的行级代码审查）；另记 anthropics/sandbox-runtime（+429，OS 层文件与网络限制沙箱、无需容器）、earendil-works/pi（+424，统一 LLM API＋agent loop＋TUI＋编码 CLI）、anthropics/skills（+417）、fastrepl/anarlog（Rust，+378，赞助位，本地优先 AI 会议记事本）、Thysrael/Horizon（+360，AI 新闻雷达）、google/skills（+265）、f/prompts.chat（MDX，+146，赞助位）、pydantic/monty（+124，赞助位）、BerriAI/litellm（+80，赞助位）、x119/OpenIHU（+37，控车）。18 条候选中赞助位 6 席；Agent Skills 类占四席，护栏线（sandbox-runtime、open-code-review）同日上榜。**社区**：V2EX `/api/v2/topics/hot.json` 直连与经代理均超时，Linux.do `/latest.json` 直连与经代理均返回空响应，双双无数据跳过（属采集失败非「无热议」）。**福利**：`ds-search.sh` 返回空文本（exit 0），按规程一次 web_search 兜底：Epic 冬季假日免费游戏活动延续（北京时间每日 0 点解锁、24 小时限领，至 1 月初，假日特卖至 2027-01-07）；第三方核实清单（12-24 更新）记 WorkBuddy 的 Kimi 免费通道至 12-26、七牛与 SCNet 每日免费 Token 至 12-31；PS+ 一档 2026 年 12 月会免已开放领取。**核实说明**：项目名、语言与今日新增 star 为本次页面实测（"stars today" 字段），未调 GitHub API 交叉核对总星；赞助位新增 star 含曝光成分；Deep-Live-Cam 属人脸伪造工具已标风险；V2EX／Linux.do 为超时与空响应；Epic、限免清单与 PS+ 会免为第三方聚合与清单自述，截止时间与锁区以官方页为准。配图 cover/1.webp。
+
 ### 2026-12-24
 
 ### 内容
