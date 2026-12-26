@@ -1,3 +1,8 @@
+### 2026-12-27
+
+### 内容
+- **今日开源热点与福利 | 2026-12-27** — 主线是「Agent 技能与设计自动化继续霸榜」。GitHub Trending 实测（15 条候选中取 8，星数为页面总星）：nextlevelbuilder/ui-ux-pro-max-skill（Python，★172,933，给构建流程补设计智能的 AI skill）、alibaba/open-code-review（Go，★61,861，阿里实战的确定性流水线＋LLM Agent 混合架构行级代码审查）、thesysdev/openui（TypeScript，★26,752，Generative UI 开放标准）、Thysrael/Horizon（Python，★19,529，自建中英双语 AI 新闻雷达）、google/or-tools（C++，★15,273，Google 开源运筹优化工具箱）、kalil0321/reverse-api-engineer（Python，★12,812，网站逆向为带类型 API 客户端，适配 Claude Code／Codex／Cursor／OpenCode）、anthropics/claude-code-action（TypeScript，★11,000，Claude Code 官方 GitHub Action）、0x0funky/agent-sprite-forge（Python，★7,999，一句话生成 2D 游戏美术与整款小游戏）。**社区**：V2EX `/api/v2/topics/hot.json` 直连与经代理均超时，Linux.do `/latest.json` 经代理返回空响应，双双无数据跳过（属采集失败非「无热议」）。**福利**：`ds-search.sh` 返回空文本（exit 0），按规程一次 web_search 兜底——Epic 冬季假日神秘免费游戏（12-10 至 2027-01-07，北京时间每日 0 点解锁、24 小时限领，首款《碧海黑帆》豪华版）；第三方聚合清单记当前约 27 款 Steam／GOG／IndieGala 限免进行中，最早截止 12-28 00:00（北京时间）。**核实说明**：项目名、语言、总星数与描述为本次页面实测，未调 GitHub API 交叉核对，未采集「stars today」字段故未按今日新增排序；V2EX／Linux.do 为超时与空响应；Epic 与限免清单为第三方聚合自述，锁区、截止时间与在领状态以官方页为准。配图 cover/1.webp。
+
 ### 2026-12-25
 
 ### 内容
