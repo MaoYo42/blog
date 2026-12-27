@@ -120,3 +120,35 @@ astro-robots-txt: `robots.txt` is created.
 00:06:03 [build] 572 page(s) built in 37.27s
 00:06:03 [build] Complete!
 ```
+
+---
+
+## 6. Round 2 修复（分支 `audit/2026-12`）
+
+本轮仅修复线上可见错误与文档结构问题，不升级依赖、不重装 pnpm、不修改 `astro.config.mjs`、不操作 `main` 分支、不删除任何文件。每项改动独立提交：
+
+1. **RSS 链接与样式表补全 `/blog` base 前缀**（commit `5f9e981`）
+   - 改动：`src/pages/rss.xml.ts:10,24,39` 改用站点 `localizedPath` 生成 `stylesheet`（`/blog/rss/feed.xsl`）和 `postLink`（`/blog/post/<slug>`）。
+   - 验证（`scratch/verify_round2.mjs`）：`dist/rss.xml` 20/20 条 `<item><link>` 全部以 `https://maoyo42.github.io/blog/post/` 开头，`<?xml-stylesheet href="/blog/rss/feed.xsl"?>` 正确，异常链接 **0**。
+2. **`bangumi` 重定向与 canonical 补全 `/blog` base 前缀**（commit `96d9303`）
+   - 改动：`src/pages/bangumi.astro:10,12` 将 `Astro.redirect('/404')` 改为 `Astro.redirect(localizedPath('/404'))`。
+   - 验证（`scratch/verify_round2.mjs`）：`dist/bangumi/index.html` 的 `<link rel="canonical">` 为 `https://maoyo42.github.io/blog/404`。
+3. **清理日报正文泄露的私网代理地址 `127.0.0.1:7890`**（commit `20a1951`）
+   - 改动：`src/content/blog/` 下 36 篇日报（如 `daily-news-2026-10-26.md:127`、`daily-news-2026-11-04.md:83`、`daily-trending-2026-06-24.md:23`、`daily-trending-2026-12-16.md:66` 等共 36 行）移除 `127.0.0.1:7890`，保留自然语义。
+   - 验证：`grep -rn "127.0.0.1" src/content/` 输出 **0 处**。
+4. **转义非数学段落中的货币 `$` 以消除 KaTeX 误解析**（commit `8aa6921`）
+   - 改动：全站无 `math: true` 文章且无 `$$` 块公式；对 51 篇文章 84 行非代码段落中 206 处成对货币 `$`（如 `daily-news-2026-06-12.md:43,45,46,85`、`daily-trending-2026-07-28.md:71`）转义为 `\$`，跳过代码块与行内代码。
+   - 验证：KaTeX `unicodeTextInMathMode` 警告数从 **56** 降至 **0**（`-100%`）。
+5. **合并 `CHANGELOG.md` 17 组重复日期节并按严格时间倒序重排**（commit `b950027`）
+   - 改动：`CHANGELOG.md` 合并全部 17 组重复日期标题（并归正第 776 行 `# 2026-07-16` 与历史 `##` 标题为统一 `### YYYY-MM-DD`），共形成 **167** 个唯一日期节（`2026-12-27` → `2026-05-31`），`## [Unreleased]` 置于 `# Changelog` 下。
+   - 验证（`scratch/merge_changelog.mjs` + `scratch/audit_changelog.mjs`）：重复日期标题 **0**、严格倒序 `true`；合并前后顶层条目 **316 → 316**、缩进子条目 **13 → 13**（多重集完全一致），289 篇已发布文章 100% 对应。
+
+### Round 2 复验构建输出
+
+命令：`./node_modules/.bin/astro build`（exit code：`0`）
+
+```text
+astro-robots-txt: `robots.txt` is created.
+00:25:45 [build] 572 page(s) built in 21.01s
+00:25:45 [build] Complete!
+```
