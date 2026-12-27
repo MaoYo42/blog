@@ -1,0 +1,57 @@
+{
+  "branch": "deps/2026-12-sec",
+  "base_branch": "audit/2026-12",
+  "base_commit": "8d9dd3d",
+  "main_commit": "791a5c2",
+  "status": "STOP_CONDITIONS_MET",
+  "current_round": "3.4",
+  "scores": {
+    "online_correctness": 5,
+    "build_health": 5,
+    "dependency_security": 5,
+    "config_compliance": 4,
+    "merge_readiness": 5
+  },
+  "metrics": {
+    "audit_baseline": { "critical": 6, "high": 106, "total_high_crit": 112 },
+    "audit_final": { "critical": 0, "high": 1, "total_high_crit": 1 },
+    "warm_build_exit": 0,
+    "warm_build_duration_s": 10.04,
+    "cold_build_exit": 0,
+    "cold_build_duration_s": 6.99,
+    "pages_built": 572,
+    "katex_warnings": 0,
+    "astro_config_gfm_deprecated_warnings": 0,
+    "rss_base_ok": "20/20",
+    "rss_stylesheet": "/blog/rss/feed.xsl",
+    "bangumi_canonical": "https://maoyo42.github.io/blog/404",
+    "loopback_leaks_in_content": 0,
+    "changelog_dup_date_headings": 0
+  },
+  "rounds": [
+    {
+      "round": "3.1",
+      "goal": "pnpm 11 non-interactive sync + patch independent critical/high CVEs via pnpm-workspace.yaml overrides",
+      "commit": "436e62d",
+      "result": "critical 6->1, high 106->4, warm pnpm build exit 0 (572 pages in 18.17s)"
+    },
+    {
+      "round": "3.2",
+      "goal": "Fix cold-cache build crash (reachable-url@1.8.3 / got@11.8.6 / p-cancelable@2.1.1)",
+      "commit": "fcd037e",
+      "result": "Replaced favicon probe with native fetch + AbortController; true cold-cache build (no .cache/og-data.json, no .astro/data-store.json) exit 0 (572 pages in 19.68s)"
+    },
+    {
+      "round": "3.3",
+      "goal": "Migrate deprecated markdown.gfm/remarkPlugins/rehypePlugins in astro.config.mjs to unified() processor",
+      "commit": "df20df2",
+      "result": "markdown.gfm deprecation eliminated; remaining 1 notice traced to astro-mermaid@2.0.2 internal hook; build exit 0 (20.29s)"
+    },
+    {
+      "round": "3.4",
+      "goal": "Evaluate and upgrade Astro 6.4.6 -> 7.5.3 + official integrations without modifying theme code",
+      "commit": "fa2c793",
+      "result": "Upgraded astro 7.5.3, @astrojs/node 11.2.2, @astrojs/react 7.1.11, @astrojs/rss 4.0.20, @astrojs/sitemap 3.7.8, astro-icon 1.2.0, vite 8.4.2 (kept astro-pagefind 1.8.6); critical 1->0, high 4->1; cold build exit 0 in 6.99s"
+    }
+  ]
+}

@@ -152,3 +152,32 @@ astro-robots-txt: `robots.txt` is created.
 00:25:45 [build] 572 page(s) built in 21.01s
 00:25:45 [build] Complete!
 ```
+
+---
+
+## 7. Round 3 修复（独立分支 `deps/2026-12-sec`，自循环收尾）
+
+在独立分支 `deps/2026-12-sec`（基于 `audit/2026-12` `8d9dd3d`）完成 4 轮自循环，所有改动按主题独立 commit，未改 `main`、未 push、未删项目文件、未提交 `dist/`：
+
+1. **Round 3.1 — pnpm 11 非交互同步 + 安全 overrides**（commit `436e62d`）
+   - 改动：`package.json` 升级 `@waline/client@^3.16.4`、`vite@^7.3.8`；`pnpm-workspace.yaml` 顶层 `overrides` 覆盖 `tar`、`cross-spawn`、`piscina`、`undici`、`brace-expansion`、`fast-uri`、`js-yaml`、`adm-zip`、`svgo`、`devalue`、`sharp`、`nanoid`、`browserslist`、`domutils`、`postcss`、`smol-toml`、`source-map-js`、`ws`、`dompurify`、`http-cache-semantics`、`parse5`、`es-toolkit`、`zod@^4`、`@tiptap/core`、`prosemirror-view`、`install-artifact-from-github`；执行 `CI=true pnpm install` 完成 pnpm 11.5.0 同步。
+   - 验证：`pnpm audit --json` Critical `6 → 1`，High `106 → 4`；`pnpm build` 非交互 `exit 0`（572 页 `18.17s`）。
+2. **Round 3.2 — 冷缓存构建崩溃根治**（commit `fcd037e`）
+   - 改动：`src/lib/markdown/remark-link-embed.ts:149-192` 为 `metascraperLogoFavicon` 注入原生 `fetch` + 3s `AbortController` 的 `resolveFaviconUrlWithFetch` 并设 `google: false`，绕开 `reachable-url@1.8.3` / `got@11.8.6` / `p-cancelable@2.1.1` 在 Node 26 下的 `Timeout.retry` 未捕获异常。
+   - 验证：移走 `.cache/og-data.json` 与 `.astro/data-store.json` 跑真冷缓存 `pnpm build`，`exit 0`（572 页 `19.68s`），0 错误。
+3. **Round 3.3 — `astro.config.mjs` 弃用项迁移**（commit `df20df2`）
+   - 改动：`package.json:37` 显式引入 `@astrojs/markdown-remark`；`astro.config.mjs:3,160-165` 迁移至 `markdown.processor: unified({ gfm: true, remarkPlugins, rehypePlugins })`。
+   - 验证：`markdown.gfm` 弃用警告归 0（剩余 1 条 `remarkPlugins/rehypePlugins` 提示来自第三方 `astro-mermaid@2.0.2` 内部 hook）；`pnpm build` `exit 0`（`20.29s`）。
+4. **Round 3.4 — Astro 6.4.6 → 7.5.3 跨代升级**（commit `fa2c793`）
+   - 改动：`package.json` 升级 `astro@^7.5.3`、`@astrojs/node@^11.2.2`、`@astrojs/react@^7.1.11`、`@astrojs/rss@^4.0.20`、`@astrojs/sitemap@^3.7.8`、`@astrojs/markdown-remark@^7.4.0`、`astro-icon@^1.2.0`、`vite@^8.4.2`（保持 `astro-pagefind@^1.8.6` 以兼容主题 `SearchPortal.astro`，0 改主题代码）；`pnpm-workspace.yaml` 更新 `vite: '>=8.4.2'`。
+   - 验证：`pnpm audit --json` **Critical `0`**（原 6）、**High `1`**（原 106，唯一残留 `astro-robots-txt@1.0.0 → zod@3.25.76` `GHSA-mrhx-c7xc-m3w5`，原因与暴露面见 `docs/merge_ready_20261228.md`）；`verify_round2.mjs` 与 `audit_dist.mjs` 全绿无回退。
+
+### Round 3 冷缓存复验构建输出
+
+命令：`pnpm build`（移走 `.cache/og-data.json` 与 `.astro/data-store.json`，exit code：`0`）
+
+```text
+astro-robots-txt: `robots.txt` is created.
+00:57:38 [build] 572 page(s) built in 6.99s
+00:57:38 [build] Complete!
+```
