@@ -13,7 +13,7 @@ allowBuilds:
   re2: true
 
 overrides:
-  vite: '>=7.3.8'
+  vite: '>=8.4.2'
   tar: '>=8.0.2'
   cross-spawn: '>=7.1.1'
   piscina: '>=4.9.4'
