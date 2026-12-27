@@ -5,6 +5,11 @@
 ### Fixed
 - 替换 logo 为真透明版（来自原始 LOGO透明底.png）
 
+### 2026-12-28
+
+### 内容
+- **今日开源热点与福利 | 2026-12-28** — 主线是「AI 自己看世界、自己干活」。GitHub Trending 页面实测取前 8（星数因 GitHub API 限流/超时未取到，未编造）：Thysrael/Horizon（Python，AI 新闻雷达，生成中英双语每日简报）、0x0funky/agent-sprite-forge（Python，一句话生成 2D 游戏美术与整款浏览器可玩小游戏）、Panniantong/Agent-Reach（Python，一个 CLI 零 API 费用读/搜 Twitter/Reddit/YouTube/GitHub/B 站/小红书）、sergebulaev/linkedin-skills（Python，12 个 Claude Code/Codex 技能写「人味」LinkedIn 帖与评论）、google/or-tools（C++，Google 开源运筹优化工具箱）、opendatalab/MinerU（Python，PDF/Office 复杂文档转 LLM 友好 markdown/JSON）、google-gemini/demolab（JavaScript，Gemini demo 的 skills/prompt/脚本合集）、openai/whisper（Python，大规模弱监督语音识别，常青回归）。**社区**：V2EX `/api/v2/topics/hot.json` 与 Linux.do `/latest.json` 均被 Cloudflare 验证页拦截（返回 HTML 而非 JSON），双双无数据跳过（属采集失败非「无热议」）。**福利**：`ds-search.sh` 返回空文本（exit 0，zle 报错），web_search 兜底一次亦失败（DuckDuckGo 无结果），未能核实今日新福利；提示 Epic 假日折扣季（至 2027-01-07，每日 0 点解锁神秘免费游戏、24 小时限领）收尾阶段与各平台年末会员促销。**核实说明**：项目名、语言与描述为本次 Trending 页面实测，未取到星数故不列；V2EX/Linux.do 为 Cloudflare 拦截非空结果；Epic 活动为往年延续口径，锁区与截止以官方页为准。配图 cover/1.webp。
+
 ### 2026-12-27
 
 ### 内容
