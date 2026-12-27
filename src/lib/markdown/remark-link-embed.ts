@@ -146,6 +146,41 @@ interface RemarkLinkEmbedOptions {
   previewCacheTime?: number;
 }
 
+// Custom fetch-based favicon resolver to avoid reachable-url@1.8.3 / got@11.8.6
+// p-cancelable uncaught Timeout.retry crash under Node 26 during cold-cache builds.
+async function resolveFaviconUrlWithFetch(
+  faviconUrl: string,
+  contentTypes?: string[] | [string, string[]],
+): Promise<{ url: string } | undefined> {
+  const controller = new AbortController();
+  const timeoutId = setTimeout(() => controller.abort(), 3000);
+  try {
+    const response = await fetch(faviconUrl, {
+      redirect: 'follow',
+      signal: controller.signal,
+    });
+    if (!response.ok) return undefined;
+    const allowed: string[] | undefined =
+      Array.isArray(contentTypes) && Array.isArray(contentTypes[1])
+        ? (contentTypes[1] as string[])
+        : (contentTypes as string[] | undefined);
+    const contentType = response.headers.get('content-type')?.split(';')[0]?.toLowerCase() ?? '';
+    if (allowed && allowed.length > 0 && !allowed.some((ct) => typeof ct === 'string' && contentType.includes(ct))) {
+      return undefined;
+    }
+    if (allowed && allowed.length > 0) {
+      const buf = new Uint8Array(await response.arrayBuffer());
+      // 60 is ASCII '<' (reject HTML error pages served with 200)
+      if (buf.length === 0 || buf[0] === 60) return undefined;
+    }
+    return { url: response.url || faviconUrl };
+  } catch {
+    return undefined;
+  } finally {
+    clearTimeout(timeoutId);
+  }
+}
+
 // Initialize metascraper with plugins
 const scraper = metascraper([
   metascraperDescription(),
@@ -153,7 +188,10 @@ const scraper = metascraper([
   metascraperLogo(),
   metascraperTitle(),
   metascraperUrl(),
-  metascraperLogoFavicon(),
+  metascraperLogoFavicon({
+    resolveFaviconUrl: resolveFaviconUrlWithFetch,
+    google: false,
+  }),
 ]);
 
 /**
