@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-12-15 — AI · 科技 · 经济"
 description: "OpenAI 发布 Skydive：在 macOS 上用语音直接操控电脑，官方称比现有 computer use 快 10 倍以上，同时把 Chat 与 Work 合并、与 Codex 共用额度；Google 把 Gemini 推进 agent 形态并在 70+ 语言免费开放；Apple 因隐私争议推迟 Apple Watch 的 Live Rewind 与 Siri Recap；同日 Microsoft Research 论文指出，仅改 0.04–0.39% 权重即可移除开放模型的拒绝行为。"
 date: 2026-12-15T07:20:00+08:00
 categories:
-  - 科技
+  - 资讯
 tags:
   - AI
   - 科技

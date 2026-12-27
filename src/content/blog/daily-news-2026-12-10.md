@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-12-10 — AI · 科技 · 经济"
 description: "Google 把 Gemini 智能体以 business 名义全球铺开并接入 Gmail／Docs／Sheets，管理员还能挂 Claude 模型；同日美国首次起诉 25 亿美元英伟达芯片走私案，英伟达延迟季报把风险因素从 3 项加到 11 项、并披露 1180 亿美元租约担保；国内面壁 MiniCPM5 端侧模型拿下 CMO 2026 金牌，生数开源 1080p 实时视频模型 Vidu S3。"
 date: 2026-12-10T12:50:00+08:00
 categories:
-  - 科技
+  - 资讯
 tags:
   - AI
   - 科技

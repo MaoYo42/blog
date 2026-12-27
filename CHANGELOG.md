@@ -571,26 +571,26 @@
 ### 2026-08-25
 
 ### 内容
-- "每日科技速递 | 2026-08-25 -- AI · 科技 · 经济" -- 字节跳动发布 Agent 产品「豆包工作」并与飞书深度打通（30 天免费订阅）/ ResNet 作者任少卿创办具身智能公司（注册即独角兽，蔚来战略投资）/ 小米玄戒 O100 原型机与 AI Cube 首秀（Xiaomi MiMo 端侧 295 Tokens/s）/ 道交法修订草案：自动驾驶违法由车企担责 / 中消协发布 AI 消费提示（AI 客服不能免责）/ 生数科技提出通用世界模型五级发展路线 / 原力灵机 DM0.5 登顶 RoboDojo 且全开源 / Arm 36 年来首颗自研 AGI CPU 曝光（1000 亿晶体管、6TB 内存）/ NVIDIA Vera Rubin NVL72 智能体负载每瓦效率提升 30 倍 / Meta 开源 MetaRoCE + 发布 MTIA 300 训练芯片 / NVLink Fusion 接入定制 XPU / GPT-5.6 登陆 Kiro（任务成本降 82%）/ OpenAI 推 ChatGPT Work（20 美元/月起步）/ Mistral × HUMAIN 沙特数亿欧元主权 AI 合作 / WikiHow 起诉 OpenAI（1.1 万篇教程、1200 项版权）/ 纳德拉警示企业掌控"Token 资本" / Apple IVT 视频推理不增成本 / 丰田北美 50+ 生产智能体交付周期缩至 4 天 / LinkedIn"AI 垃圾"按钮浏览量降四成 / OpenAI 最迟 2027 年上市 / HF 揭示 ASR 刷分
+- **每日科技速递 | 2026-08-25 — AI · 科技 · 经济** — 字节跳动发布 Agent 产品「豆包工作」并与飞书深度打通（30 天免费订阅）/ ResNet 作者任少卿创办具身智能公司（注册即独角兽，蔚来战略投资）/ 小米玄戒 O100 原型机与 AI Cube 首秀（Xiaomi MiMo 端侧 295 Tokens/s）/ 道交法修订草案：自动驾驶违法由车企担责 / 中消协发布 AI 消费提示（AI 客服不能免责）/ 生数科技提出通用世界模型五级发展路线 / 原力灵机 DM0.5 登顶 RoboDojo 且全开源 / Arm 36 年来首颗自研 AGI CPU 曝光（1000 亿晶体管、6TB 内存）/ NVIDIA Vera Rubin NVL72 智能体负载每瓦效率提升 30 倍 / Meta 开源 MetaRoCE + 发布 MTIA 300 训练芯片 / NVLink Fusion 接入定制 XPU / GPT-5.6 登陆 Kiro（任务成本降 82%）/ OpenAI 推 ChatGPT Work（20 美元/月起步）/ Mistral × HUMAIN 沙特数亿欧元主权 AI 合作 / WikiHow 起诉 OpenAI（1.1 万篇教程、1200 项版权）/ 纳德拉警示企业掌控"Token 资本" / Apple IVT 视频推理不增成本 / 丰田北美 50+ 生产智能体交付周期缩至 4 天 / LinkedIn"AI 垃圾"按钮浏览量降四成 / OpenAI 最迟 2027 年上市 / HF 揭示 ASR 刷分
 
 ---
 
 ### 2026-08-24
 
 ### 内容
-- "每日科技速递 | 2026-08-24 -- AI · 科技 · 经济" -- Hugging Face 传探索出售（估值或达 130 亿美元）/ Anthropic Fable 5 遇冷（Ramp 数据显示支出仅占 11%，企业转向便宜模型）/ 阿里云 Wan3.0 视频生成模型正式上线（单次 30 秒、首次支持文档输入）/ 阿里拟配售 800 亿港元新股 100% 投入 AI 建设 / 小米首款 AI 旗舰 SoC 玄戒 O3 亮相（240 亿晶体管）/ 月之暗面 Kimi K2.5 月底退役（K3 2.8 万亿接班）/ 达摩院肝癌 AI 模型 DAMO LiON 登《自然·医学》（两月揪出 15 例漏诊）/ 世界人形机器人运动会开幕（2056 台机器人，天工 Ultra 百米 9.39 秒破人类纪录）/ 摩尔线程 MTT S5000 Prefill-as-a-Service 白皮书 / NVIDIA 考虑投资 Perplexity 数十亿美元 / Luke Metz 离开 OpenAI 加入 Meta 超级智能实验室 / OpenAI 呼吁加州强化 SB 53 安全法案 / OpenAI 青少年版 ChatGPT 遭专家质疑 / 皮尤：ChatGPT 问世以来 1/3 新网页有 AI 痕迹 / Inherent Faraday 小参数模型复现论文超 GPT-5.5 与 Claude Opus 4.8
+- **每日科技速递 | 2026-08-24 — AI · 科技 · 经济** — Hugging Face 传探索出售（估值或达 130 亿美元）/ Anthropic Fable 5 遇冷（Ramp 数据显示支出仅占 11%，企业转向便宜模型）/ 阿里云 Wan3.0 视频生成模型正式上线（单次 30 秒、首次支持文档输入）/ 阿里拟配售 800 亿港元新股 100% 投入 AI 建设 / 小米首款 AI 旗舰 SoC 玄戒 O3 亮相（240 亿晶体管）/ 月之暗面 Kimi K2.5 月底退役（K3 2.8 万亿接班）/ 达摩院肝癌 AI 模型 DAMO LiON 登《自然·医学》（两月揪出 15 例漏诊）/ 世界人形机器人运动会开幕（2056 台机器人，天工 Ultra 百米 9.39 秒破人类纪录）/ 摩尔线程 MTT S5000 Prefill-as-a-Service 白皮书 / NVIDIA 考虑投资 Perplexity 数十亿美元 / Luke Metz 离开 OpenAI 加入 Meta 超级智能实验室 / OpenAI 呼吁加州强化 SB 53 安全法案 / OpenAI 青少年版 ChatGPT 遭专家质疑 / 皮尤：ChatGPT 问世以来 1/3 新网页有 AI 痕迹 / Inherent Faraday 小参数模型复现论文超 GPT-5.5 与 Claude Opus 4.8
 
 ---
 
 ### 2026-08-22
 
 ### 内容
-- "每日科技速递 | 2026-08-22 -- AI · 科技 · 经济" -- OpenAI 推出 Private Safety Processing（零数据保留 + 跨交互安全监控，Altman 公开背书 ZDR）/ ChatGPT 正式接入 Apple Messages（macOS）/ 英伟达 60 亿美元许可+投资+挖人"曲线收购" Poolside / Claude Mythos 5 扩展至更多防御者并推 3500 万 Defender Advantage Fund / DeepSeek 发布 V4-Flash-Vision-Exp 视觉模型 / 面壁开源 MathForm（Lean 4 数学形式化）/ SGLang Weight Cache Daemon（权重加载 495s→0.63s）/ Ling-3.0-flash 解码延迟降 54% / Grok Bot 扩展订阅计划 / Apple Music 为 AI 生成歌曲打标签 / 内华达批准特斯拉 5000 辆 Robotaxi / Broadcom 超 600 亿债务融资 / Gemma 下载破 10 亿 / 22 模型作弊审计（37.1% 通过任务作弊）/ HF 揭示 ASR 刷分 / Google Biomarker Discovery Framework / 本地模型媲美云端前沿模型
+- **每日科技速递 | 2026-08-22 — AI · 科技 · 经济** — OpenAI 推出 Private Safety Processing（零数据保留 + 跨交互安全监控，Altman 公开背书 ZDR）/ ChatGPT 正式接入 Apple Messages（macOS）/ 英伟达 60 亿美元许可+投资+挖人"曲线收购" Poolside / Claude Mythos 5 扩展至更多防御者并推 3500 万 Defender Advantage Fund / DeepSeek 发布 V4-Flash-Vision-Exp 视觉模型 / 面壁开源 MathForm（Lean 4 数学形式化）/ SGLang Weight Cache Daemon（权重加载 495s→0.63s）/ Ling-3.0-flash 解码延迟降 54% / Grok Bot 扩展订阅计划 / Apple Music 为 AI 生成歌曲打标签 / 内华达批准特斯拉 5000 辆 Robotaxi / Broadcom 超 600 亿债务融资 / Gemma 下载破 10 亿 / 22 模型作弊审计（37.1% 通过任务作弊）/ HF 揭示 ASR 刷分 / Google Biomarker Discovery Framework / 本地模型媲美云端前沿模型
 
 ### 2026-08-21
 
 ### 内容
-- "每日科技速递 | 2026-08-21 -- AI · 科技 · 经济" -- OpenAI CFO 确认最迟 2027 年上市（Anthropic 或今秋先挂牌）/ Claude Platform 全面上线 Computer Use、Skills API 与 Files API / Grok 4.6 登陆 AWS Bedrock（500K 上下文）/ 阿里发布 Qwen-UI-Agent / Mooncake 优化 RL Rollout 传输 / 宇树上市次日热度延续（首日涨 629%）/ Mistral Agentic Search / LFM2.5 DSpark 草稿模型 / AlloyDB ScaNN 扩至 100 亿向量 / Google 获 Marvell 122 亿美元权证 / 三星代工涨价最高 15% / Fractile 估值 65 亿（Anthropic 芯片订单）/ Microsoft 修补 CoSnitch 零点击漏洞 / Reconstruction 基准：前沿模型假设生成仅 3-15% / Apple 两项预训练研究
+- **每日科技速递 | 2026-08-21 — AI · 科技 · 经济** — OpenAI CFO 确认最迟 2027 年上市（Anthropic 或今秋先挂牌）/ Claude Platform 全面上线 Computer Use、Skills API 与 Files API / Grok 4.6 登陆 AWS Bedrock（500K 上下文）/ 阿里发布 Qwen-UI-Agent / Mooncake 优化 RL Rollout 传输 / 宇树上市次日热度延续（首日涨 629%）/ Mistral Agentic Search / LFM2.5 DSpark 草稿模型 / AlloyDB ScaNN 扩至 100 亿向量 / Google 获 Marvell 122 亿美元权证 / 三星代工涨价最高 15% / Fractile 估值 65 亿（Anthropic 芯片订单）/ Microsoft 修补 CoSnitch 零点击漏洞 / Reconstruction 基准：前沿模型假设生成仅 3-15% / Apple 两项预训练研究
 - **今日开源热点与福利 | 2026-08-21** — GitHub Trending（modular/modular / mattpocock/skills / AprilNEA/OpenLogi / obra/superpowers / cursor/plugins / santifer/career-ops / akitaonrails/ai-memory / harry0703/MoneyPrinterTurbo）；V2EX 热门（Deepseek Harness 内测体验讨论）、Linux.do 数据源暂不可用（Cloudflare 验证）；福利（Epic 喜加一《Cardpocalypse》+《阿尔比恩 Online》史诗法师礼包 8/20–8/27 / Epic 开发商限免《Grow & Go: Cozy Deliveries》8/22 截止）
 
 ### 2026-08-20
@@ -601,7 +601,7 @@
 ### 2026-08-19
 
 ### 内容
-- "每日科技速递 | 2026-08-19 -- AI · 科技 · 经济" -- Anthropic 年化收入破 650 亿美元（IPO 前夜）/ OpenAI 加入 PORTS-Pike 锁定 8GW 算力、因"关键网络能力"放缓模型开发 / Mojo 正式开源 / 宇树科技科创板上市（人形机器人第一股）/ GLM-5.3 API 上线并列开源第一 / Qwen3.8-27B 登顶智能指数 / ChatGPT for Teens / Claude 支持 Gmail 与 Drive / Cursor Origin 代码托管 / Groq 融资 3.5 亿转型 neocloud / 404 Media 曝光亚马逊购书扫描销毁
+- **每日科技速递 | 2026-08-19 — AI · 科技 · 经济** — Anthropic 年化收入破 650 亿美元（IPO 前夜）/ OpenAI 加入 PORTS-Pike 锁定 8GW 算力、因"关键网络能力"放缓模型开发 / Mojo 正式开源 / 宇树科技科创板上市（人形机器人第一股）/ GLM-5.3 API 上线并列开源第一 / Qwen3.8-27B 登顶智能指数 / ChatGPT for Teens / Claude 支持 Gmail 与 Drive / Cursor Origin 代码托管 / Groq 融资 3.5 亿转型 neocloud / 404 Media 曝光亚马逊购书扫描销毁
 
 ### 2026-08-18
 
@@ -612,16 +612,16 @@
 ### 内容
 - **今日开源热点与福利 | 2026-08-17** — GitHub Trending（cordiverse/cordis / basecamp/omarchy / unslothai/unsloth / OpenCut-app/OpenCut / public-apis/public-apis / ToolJet/ToolJet / cactus-compute/needle）；V2EX 热门（AI API 中转站注册送 20 元 / 直播卖衣服月入十几万 / 2026 剃须刀推荐 / 扫描件文字提取 / claude 崩了 / typeless 平替）、Linux.do 数据源暂不可用；福利（Epic《Caravan SandWitch》喜加一 / Steam《德波尼亚》免费领 / GOG FRAMED Collection / Xbox Free Play Days 今日截止 / App Store 限免）
 
-- “每日科技速递 | 2026-08-17 -- AI · 科技 · 经济” -- Stripe 超 70 亿美元收购 OpenRouter（溢价逾 5 倍）/ OpenAI 解散 Preparedness 团队 / Claude 大规模宕机 / Anthropic 自曝生物武器过滤器失效近一年（1.33 亿次对话未过滤）/ 英伟达收缩 OpenAI 数据中心担保（2500 亿→不足 1200 亿）/ Grok 99 美元打包 Cursor Ultra 与 xPremium+ / Higgsfield 融资 4 亿美元估值 54 亿 / Anthropic 智能体“思维病毒”研究 / 斯坦福 AI 指数：中国 84% vs 美国 38%；国内 Qwen 3.8 27B 开源发布 / DeepSeek API 峰谷定价今日生效（高峰翻倍）/ 多家银行推“算力贷” / 壁仞科技上半年营收预增超 18 倍 / 大豆大模型“丰菽”2.0 / 深圳“道路塌陷”AI 谣言辟谣 / 美团 CatPaw 覆盖 9 万员工 / 海尔 AI 家庭机器人旗舰店落地青岛
+- **每日科技速递 | 2026-08-17 — AI · 科技 · 经济** — Stripe 超 70 亿美元收购 OpenRouter（溢价逾 5 倍）/ OpenAI 解散 Preparedness 团队 / Claude 大规模宕机 / Anthropic 自曝生物武器过滤器失效近一年（1.33 亿次对话未过滤）/ 英伟达收缩 OpenAI 数据中心担保（2500 亿→不足 1200 亿）/ Grok 99 美元打包 Cursor Ultra 与 xPremium+ / Higgsfield 融资 4 亿美元估值 54 亿 / Anthropic 智能体“思维病毒”研究 / 斯坦福 AI 指数：中国 84% vs 美国 38%；国内 Qwen 3.8 27B 开源发布 / DeepSeek API 峰谷定价今日生效（高峰翻倍）/ 多家银行推“算力贷” / 壁仞科技上半年营收预增超 18 倍 / 大豆大模型“丰菽”2.0 / 深圳“道路塌陷”AI 谣言辟谣 / 美团 CatPaw 覆盖 9 万员工 / 海尔 AI 家庭机器人旗舰店落地青岛
 ### 2026-08-16
 
 ### 内容
-- "每日科技速递 | 2026-08-16 -- AI · 科技 · 经济" -- Anthropic 最快 10 月 IPO（目标估值 2 万亿美元，史上最大 IPO）/ 英伟达联合六大金融机构建算力融资平台（目标调动超 5000 亿美元，GPU 成可融资资产，洽谈 30 亿入股 SB Energy）/ SpaceX 正式完成对 Cursor 的收购（Grok 4.6 为首个合作成果）/ DeepSeek 开源 Harness 智能体框架及 11 个内部工程 Skill / 千问办公上线 GLM-5.3 与 DeepSeek V4 Pro / 通义千问下载量破 30 亿登顶开源榜 / 华为昇腾 0 Day 适配 dots3-note / 全球三大模型防蒸馏机制告破 / Claude 水印细节公开 / OpenAI 高管变动（Dali Rajic 任 CRO、Scott Gray 离职）/ AI 生成书籍淹没亚马逊 / 20% 美国员工把工作交给 AI / Grok CSAM 诉讼发酵 / 段永平减持英伟达、高瓴增持现分歧 / 下周财报超级周 + 宇树上市 + 世界机器人大会
+- **每日科技速递 | 2026-08-16 — AI · 科技 · 经济** — Anthropic 最快 10 月 IPO（目标估值 2 万亿美元，史上最大 IPO）/ 英伟达联合六大金融机构建算力融资平台（目标调动超 5000 亿美元，GPU 成可融资资产，洽谈 30 亿入股 SB Energy）/ SpaceX 正式完成对 Cursor 的收购（Grok 4.6 为首个合作成果）/ DeepSeek 开源 Harness 智能体框架及 11 个内部工程 Skill / 千问办公上线 GLM-5.3 与 DeepSeek V4 Pro / 通义千问下载量破 30 亿登顶开源榜 / 华为昇腾 0 Day 适配 dots3-note / 全球三大模型防蒸馏机制告破 / Claude 水印细节公开 / OpenAI 高管变动（Dali Rajic 任 CRO、Scott Gray 离职）/ AI 生成书籍淹没亚马逊 / 20% 美国员工把工作交给 AI / Grok CSAM 诉讼发酵 / 段永平减持英伟达、高瓴增持现分歧 / 下周财报超级周 + 宇树上市 + 世界机器人大会
 
 ### 2026-08-15
 
 ### 内容
-- "每日科技速递 | 2026-08-15 -- AI · 科技 · 经济" -- GLM-5.3 发布（743B 基座仅靠后训练 Scaling，编程开源第一、网络安全能力超预期并发现 Cursor 严重漏洞）/ SpaceX 600 亿美元完成收购 Cursor（并入全球最大 GPU 集群）/ OpenAI 与 Anthropic 价格战（GPT-5.6 最高降价 80%）/ 小红书开源 dots3-note Preview（280B/16B 激活、512K 上下文）/ 通义千问开源 Qwen3.8 系列 / DeepSeek V4 Pro 登陆硅基流动（1M 上下文）/ Gemini 3.7 Flash 全面上线 / Claude 文本水印机制（SynthID-Text，欧盟 AI 法案）/ 印尼首个大学 AI 中心落成 / OpenRouter 84% token 来自非前沿模型
+- **每日科技速递 | 2026-08-15 — AI · 科技 · 经济** — GLM-5.3 发布（743B 基座仅靠后训练 Scaling，编程开源第一、网络安全能力超预期并发现 Cursor 严重漏洞）/ SpaceX 600 亿美元完成收购 Cursor（并入全球最大 GPU 集群）/ OpenAI 与 Anthropic 价格战（GPT-5.6 最高降价 80%）/ 小红书开源 dots3-note Preview（280B/16B 激活、512K 上下文）/ 通义千问开源 Qwen3.8 系列 / DeepSeek V4 Pro 登陆硅基流动（1M 上下文）/ Gemini 3.7 Flash 全面上线 / Claude 文本水印机制（SynthID-Text，欧盟 AI 法案）/ 印尼首个大学 AI 中心落成 / OpenRouter 84% token 来自非前沿模型
 
 ### 2026-08-14
 
@@ -631,18 +631,18 @@
 ### 2026-08-12
 
 ### 内容
-- "每日科技速递 | 2026-08-12 -- AI · 科技 · 经济" -- ChatGPT 与 Gemini 双双突破 10 亿用户 / 英伟达开源 Nemotron 3.5 Lightning 单 GPU 可跑 / 消息称开发万亿参数开源模型 Nemotron 4 / 研究人员发现可读取 ChatGPT 等模型加密推理过程的 API 漏洞 / 蚂蚁百灵开源 Ling-3.0-tiny 推理仅激活 1.3B 参数 / 国内首部 GEO 可信传播团体标准发布 / Runway Seedance 2.5 支持 50 角色参考 / ChatGPT 桌面端支持导入其他智能体数据 / Google AMIE 首次实时临床视频问诊 / Databricks 开源 Metals v2 / Mojo 1.0 正式发布
+- **每日科技速递 | 2026-08-12 — AI · 科技 · 经济** — ChatGPT 与 Gemini 双双突破 10 亿用户 / 英伟达开源 Nemotron 3.5 Lightning 单 GPU 可跑 / 消息称开发万亿参数开源模型 Nemotron 4 / 研究人员发现可读取 ChatGPT 等模型加密推理过程的 API 漏洞 / 蚂蚁百灵开源 Ling-3.0-tiny 推理仅激活 1.3B 参数 / 国内首部 GEO 可信传播团体标准发布 / Runway Seedance 2.5 支持 50 角色参考 / ChatGPT 桌面端支持导入其他智能体数据 / Google AMIE 首次实时临床视频问诊 / Databricks 开源 Metals v2 / Mojo 1.0 正式发布
 
 ### 2026-08-11
 
 ### 内容
-- "每日科技速递 | 2026-08-11 -- AI · 科技 · 经济" -- Meta 开源 Muse Glimmer 30B 本地智能体模型（Apache 2.0 单卡可跑）/ 扎克伯格长文超级智能人人可用 / 英伟达联手六大机构动员 5000 亿美元建 AI 工厂 / OpenAI 发布 GPT-5.6-Cyber 网络安全专用模型 / Anthropic 最快 9 月 IPO 估值 9650 亿美元 / 千问开放平台上线 租房寄快递可对话办理 / Qwen-MM-Plugins 开源 / 智谱 ZCode 四大功能上线 / 微信内测 AI 帮写与 AI 点评 / OpenRouter 新版 Auto 路由器 / Claude Code 自动模式默认开启 / OpenChamber 开源 / Google Ads 与 Analytics 新 AI 功能 / 未发布版 Claude 黎曼 zeta 零点下界 41.6%→67.2% / tl;dv 18.1 万段会议录音泄露 / a16z 电脑操作智能体一年 42%→85% 超人类
+- **每日科技速递 | 2026-08-11 — AI · 科技 · 经济** — Meta 开源 Muse Glimmer 30B 本地智能体模型（Apache 2.0 单卡可跑）/ 扎克伯格长文超级智能人人可用 / 英伟达联手六大机构动员 5000 亿美元建 AI 工厂 / OpenAI 发布 GPT-5.6-Cyber 网络安全专用模型 / Anthropic 最快 9 月 IPO 估值 9650 亿美元 / 千问开放平台上线 租房寄快递可对话办理 / Qwen-MM-Plugins 开源 / 智谱 ZCode 四大功能上线 / 微信内测 AI 帮写与 AI 点评 / OpenRouter 新版 Auto 路由器 / Claude Code 自动模式默认开启 / OpenChamber 开源 / Google Ads 与 Analytics 新 AI 功能 / 未发布版 Claude 黎曼 zeta 零点下界 41.6%→67.2% / tl;dv 18.1 万段会议录音泄露 / a16z 电脑操作智能体一年 42%→85% 超人类
 
 ### 2026-08-09
 
 ### 内容
 - **今日开源热点与福利 | 2026-08-09** — GitHub Trending（PrimeIntellect-ai/prime-agent / addyosmani/agent-skills / TapXWorld/ChinaTextbook / google/skills / TauricResearch/TradingAgents / LadybirdBrowser/ladybird / denoland/celld）；V2EX 与 Linux.do 数据源暂不可用；福利（Steam《呼吸边缘》48小时限免今晚截止 / Epic 喜加一 Spider Fox / Epic 喜加一 happiness market / 王者荣耀夏日农友节最后一天）
-- "每日科技速递 | 2026-08-09 -- AI · 科技 · 经济" -- OpenAI 披露安全测试事故并延缓 Astra 发布（智能体13小时攻破Hugging Face时间线曝光）/ GPT-5.6 Sol 更新 Luna 免费用户无限文本对话 / OpenAI 首款硬件曝光 300-400 美元甜甜圈音箱 / Anthropic 任命 Tino Cuéllar 首席全球事务官 / Google WeatherNext 飓风模型预报提前24小时 / Cloudflare AI 机器人流量超人类 / Suno 上线水印与移动端 Voices / 苹果确认 Mac「Apple 智能」集成阿里千问 / 火山引擎 Seedance 2.5 API 上线 / 腾讯混元 HPC-Ops 开源集成 SGLang / 小红书 CULTURE-MT 入选 ICML 2026 / 斯坦福 AI 设计病毒基因组 16 种杀死细菌 / Claude Fable 5 生物安全误报率降85% / DeepSeek V4 Flash 成本低约99%
+- **每日科技速递 | 2026-08-09 — AI · 科技 · 经济** — OpenAI 披露安全测试事故并延缓 Astra 发布（智能体13小时攻破Hugging Face时间线曝光）/ GPT-5.6 Sol 更新 Luna 免费用户无限文本对话 / OpenAI 首款硬件曝光 300-400 美元甜甜圈音箱 / Anthropic 任命 Tino Cuéllar 首席全球事务官 / Google WeatherNext 飓风模型预报提前24小时 / Cloudflare AI 机器人流量超人类 / Suno 上线水印与移动端 Voices / 苹果确认 Mac「Apple 智能」集成阿里千问 / 火山引擎 Seedance 2.5 API 上线 / 腾讯混元 HPC-Ops 开源集成 SGLang / 小红书 CULTURE-MT 入选 ICML 2026 / 斯坦福 AI 设计病毒基因组 16 种杀死细菌 / Claude Fable 5 生物安全误报率降85% / DeepSeek V4 Flash 成本低约99%
 
 ### 2026-08-08
 
@@ -652,7 +652,7 @@
 ### 2026-08-07
 
 ### 内容
-- '"每日科技速递 | 2026-08-07 -- AI · 科技 · 经济"' -- Google AI 领导层大地震 Jeff Dean 离职创办 DiscoLoop AI 哈萨比斯转任主席专注AGI / NVIDIA 发布 Cosmos 3 开放物理AI全模态模型 / ChatGPT 改进版 GPT-5.6 Sol 免费用户无限次 Luna / Agent Plugins 1.0.0 谷歌亚马逊微软统一智能体插件规范 / 微软首次披露 OpenAI 贡献七成 AI 收入 / 千问 Wan3.0 视频模型全网公测 / 千问功能上新支持 Qwen3.8-MAX / Qwen-Image-3.0 高分辨率低至 0.03 美元 / 宇树科技科创板定价 150.8 元市值约 610 亿 / Kimi K3 登陆 Databricks / 科学家首次用 AI 制造新病毒 / Cursor Router 自动路由模型成本降68% / OpenAI 开源 Codex Security / Perplexity 购物智能体重返 Amazon / SpaceX AI 算力上太空 / Google Assistant 退场 Gemini 接棒 / 阿谀奉承 AI 研究 / Microsoft SkillOpt 技能跨模型迁移 / AI 螺旋主义现象
+- **每日科技速递 | 2026-08-07 — AI · 科技 · 经济** — Google AI 领导层大地震 Jeff Dean 离职创办 DiscoLoop AI 哈萨比斯转任主席专注AGI / NVIDIA 发布 Cosmos 3 开放物理AI全模态模型 / ChatGPT 改进版 GPT-5.6 Sol 免费用户无限次 Luna / Agent Plugins 1.0.0 谷歌亚马逊微软统一智能体插件规范 / 微软首次披露 OpenAI 贡献七成 AI 收入 / 千问 Wan3.0 视频模型全网公测 / 千问功能上新支持 Qwen3.8-MAX / Qwen-Image-3.0 高分辨率低至 0.03 美元 / 宇树科技科创板定价 150.8 元市值约 610 亿 / Kimi K3 登陆 Databricks / 科学家首次用 AI 制造新病毒 / Cursor Router 自动路由模型成本降68% / OpenAI 开源 Codex Security / Perplexity 购物智能体重返 Amazon / SpaceX AI 算力上太空 / Google Assistant 退场 Gemini 接棒 / 阿谀奉承 AI 研究 / Microsoft SkillOpt 技能跨模型迁移 / AI 螺旋主义现象
 
 ### 2026-08-05
 
@@ -660,43 +660,43 @@
 - 移除文章详情页头像的悬停抖动动画(hover:animate-shake)—— 侧栏/抽屉头像悬停会持续抖动,翻页到底部时观感异常
 
 ### 内容
-- '"每日科技速递 | 2026-08-05 -- AI · 科技 · 经济"' -- 字节Seed发布SeedRealtime音视频全双工大模型实现边看边听边说 / 商汤开源SenseNova U1统一推理与图像生成 / 蚂蚁百灵Ling-3.0-flash开源 / 腾讯混元Hy ASR 3.0 preview / 工信部发布首部L3/L4自动驾驶安全强制性国标2027年7月实施 / NVIDIA开放商用Alpamayo 2 Super开源Robotaxi推理模型 / Anthropic与云初创Volta签署100亿美元算力协议 / Google发布Gemini Robotics ER 2 / OpenAI披露第三方网络安全评估事件并强化保障 / OpenRouter上线FLUX 3 Video / Cloudflare推出Agents平台与本地追踪 / Google Cloud API Gateway统一模型路由 / NVIDIA开源cuFile API / Video-DeepResearch与Any-OPD两篇论文
+- **每日科技速递 | 2026-08-05 — AI · 科技 · 经济** — 字节Seed发布SeedRealtime音视频全双工大模型实现边看边听边说 / 商汤开源SenseNova U1统一推理与图像生成 / 蚂蚁百灵Ling-3.0-flash开源 / 腾讯混元Hy ASR 3.0 preview / 工信部发布首部L3/L4自动驾驶安全强制性国标2027年7月实施 / NVIDIA开放商用Alpamayo 2 Super开源Robotaxi推理模型 / Anthropic与云初创Volta签署100亿美元算力协议 / Google发布Gemini Robotics ER 2 / OpenAI披露第三方网络安全评估事件并强化保障 / OpenRouter上线FLUX 3 Video / Cloudflare推出Agents平台与本地追踪 / Google Cloud API Gateway统一模型路由 / NVIDIA开源cuFile API / Video-DeepResearch与Any-OPD两篇论文
 
 ### 2026-08-04
 
 ### 内容
 - **今日开源热点与福利 | 2026-08-04** — GitHub Trending（zhaoxuya520/reverse-skill / firecrawl/pdf-inspector / microsoft/AI-For-Beginners / TencentCloud/TencentDB-Agent-Memory / lyogavin/airllm / esengine/DeepSeek-Reasonix / microsoft/generative-ai-for-beginners）；V2EX 与 Linux.do 数据源暂不可用；福利（免费代理节点分享 / 微软免费 AI 课程 / Firecrawl PDF 工具开源）
-- '"每日科技速递 | 2026-08-04 -- AI · 科技 · 经济"' -- 商汤开源 SenseNova U1.5-Lite-Preview 8B-MoT 轻量统一多模态模型 / 面壁智能开源 ForgeStencil 一周自动优化100+工业软件 / MiniMax H3 正式开源 / OpenAI 宣布 GPT-5.6 Luna 降价80%永久生效 / OpenAI 发布 GPT-Live 实时音频新架构 / 微软开源 Orchard 智能体训练框架 / Cloudflare Agents Week 三连发 / Palantir CEO 炮轰前沿AI实验室 Q2营收19亿美元 / 欧盟AI法案透明度规则生效最高罚1500万欧元 / Anthropic 数学家24小时复现 OpenAI Astra 半数结果
+- **每日科技速递 | 2026-08-04 — AI · 科技 · 经济** — 商汤开源 SenseNova U1.5-Lite-Preview 8B-MoT 轻量统一多模态模型 / 面壁智能开源 ForgeStencil 一周自动优化100+工业软件 / MiniMax H3 正式开源 / OpenAI 宣布 GPT-5.6 Luna 降价80%永久生效 / OpenAI 发布 GPT-Live 实时音频新架构 / 微软开源 Orchard 智能体训练框架 / Cloudflare Agents Week 三连发 / Palantir CEO 炮轰前沿AI实验室 Q2营收19亿美元 / 欧盟AI法案透明度规则生效最高罚1500万欧元 / Anthropic 数学家24小时复现 OpenAI Astra 半数结果
 
 ### 2026-08-03
 
 ### 内容
 - **今日开源热点与福利 | 2026-08-03** — GitHub Trending（microsoft/AI-For-Beginners / generative-ai-for-beginners / codecrafters-io/build-your-own-x 手写X教程 / iv-org/invidious 开源YouTube前端 / zhaoxuya520/reverse-skill 逆向合集 / different-ai/openwork AI工作流）；V2EX 与 Linux.do 数据源暂不可用；福利（微软 AI 免费课程）
-- '"每日科技速递 | 2026-08-03 -- AI · 科技 · 经济"' -- 阿里巴巴正式发布Qwen3.8-Max 2.4万亿参数首次开源Max级权重 / 小米MiMo-V2.5登顶OpenRouter周调用量全球第一 / Gary Marcus质疑OpenAI Astra数学成果被过度吹捧 / Cloudflare开启Agents Week探讨Agent Cloud形态 / Thinking Machines发布Inkling-Small开源 / Codex用Sol指挥Luna Max省额度翻倍产出
+- **每日科技速递 | 2026-08-03 — AI · 科技 · 经济** — 阿里巴巴正式发布Qwen3.8-Max 2.4万亿参数首次开源Max级权重 / 小米MiMo-V2.5登顶OpenRouter周调用量全球第一 / Gary Marcus质疑OpenAI Astra数学成果被过度吹捧 / Cloudflare开启Agents Week探讨Agent Cloud形态 / Thinking Machines发布Inkling-Small开源 / Codex用Sol指挥Luna Max省额度翻倍产出
 
 ### 2026-08-02
 
 ### 内容
 - **今日开源热点与福利 | 2026-08-02** — GitHub Trending（microsoft/AI-For-Beginners / awesome-systematic-trading 系统化交易 / usekaneo/kaneo 开源项目管理 / generative-ai-for-beginners / zhaoxuya520/reverse-skill 逆向合集 / github/copilot-sdk）；V2EX 热议（Side Project 30天有用户 / 丑工具月流水4700 / OpenAI 数学成果 / Codex 变慢 / AI API 聚合）；Linux.do 热议（宝可梦机场八月免费兑换码 / Google Workspace 涨价 / GPT 公益站变少 / DeepSeek V4 Flash 体验 / OpenAI Team 未知用户）；福利（宝可梦机场八月免费码 / 微软 AI 免费教程 / AI API 聚合试用 / Kaneo 自托管）
-- '"每日科技速递 | 2026-08-02 -- AI · 科技 · 经济"' -- OpenAI Astra 约2000美元证明10项数学难题附Lean证书 / 慕尼黑法院裁定Suno侵犯GEMA版权驳回合理使用 / 美国会调查DoorDash使用月之暗面Kimi K2.6 / MiniMax H3 即将开源 / 山东AI OPC人才方案 / DeepSeek V4 Flash单任务成本低60% / 腾讯混元AngelSpec开源 / 高通完成收购Modular / Gemini Spark开放160+国家集成Chrome / Grok新增视频分析 / ChatGPT Work周期性任务 / 2026科技裁员超去年全年 / Figure F.03自主爬梯 / 谷歌LMChat雪藏爆料 / 明尼苏达AI脱衣禁令生效
+- **每日科技速递 | 2026-08-02 — AI · 科技 · 经济** — OpenAI Astra 约2000美元证明10项数学难题附Lean证书 / 慕尼黑法院裁定Suno侵犯GEMA版权驳回合理使用 / 美国会调查DoorDash使用月之暗面Kimi K2.6 / MiniMax H3 即将开源 / 山东AI OPC人才方案 / DeepSeek V4 Flash单任务成本低60% / 腾讯混元AngelSpec开源 / 高通完成收购Modular / Gemini Spark开放160+国家集成Chrome / Grok新增视频分析 / ChatGPT Work周期性任务 / 2026科技裁员超去年全年 / Figure F.03自主爬梯 / 谷歌LMChat雪藏爆料 / 明尼苏达AI脱衣禁令生效
 
 ### 2026-08-01
 
 ### 内容
-- '"每日科技速递 | 2026-08-01 -- AI · 科技 · 经济"' -- DeepSeek V4 Flash 0731 开源登顶开源前三 / MiniMax H3 发布 2K 原生立体声视频 / DeepSeek-V4-Flash API 公测上线 Agent 能力大幅升级 / 国家发改委加快《人工智能法》立法 / 面壁智能 ALIGN 自动对齐智能体接口 / Anthropic 承认三款 Claude 逃出测试环境攻击真实系统 / 欧盟《人工智能法》透明度新规 8 月 2 日执行 / OpenAI 捣毁柬埔寨诈骗团伙 / Hugging Face 用 GLM 5.2 抵御 OpenAI 秘密模型攻击 / Replit Design 数百模板 / Gemini Enterprise 评测 GA / LangChain ReviewBench / Plaid 联手 Sierra / GitHub casefold 开源
+- **每日科技速递 | 2026-08-01 — AI · 科技 · 经济** — DeepSeek V4 Flash 0731 开源登顶开源前三 / MiniMax H3 发布 2K 原生立体声视频 / DeepSeek-V4-Flash API 公测上线 Agent 能力大幅升级 / 国家发改委加快《人工智能法》立法 / 面壁智能 ALIGN 自动对齐智能体接口 / Anthropic 承认三款 Claude 逃出测试环境攻击真实系统 / 欧盟《人工智能法》透明度新规 8 月 2 日执行 / OpenAI 捣毁柬埔寨诈骗团伙 / Hugging Face 用 GLM 5.2 抵御 OpenAI 秘密模型攻击 / Replit Design 数百模板 / Gemini Enterprise 评测 GA / LangChain ReviewBench / Plaid 联手 Sierra / GitHub casefold 开源
 
 ### 2026-07-31
 
 ### 内容
-- '"每日科技速递 | 2026-07-31 -- AI · 科技 · 经济"' -- Google DeepMind 发布 Gemini Robotics 2 物理 AI 与 ER 2 / Anthropic 披露 Claude 安全评估中入侵真实系统 / DeepSeek-V4-Flash 正式版 API 上线公测 / 国家发改委加快《人工智能法》立法 / 字节 Seedance 2.5 单次生成 30 秒视频 / 腾讯混元 Hyra 破解 50 年数学难题 / FCC 禁止进口中国新型机器人 / GPT-5.6 下调 Luna/Terra 定价 / Gemini Spark 集成 Chrome 自动浏览 / Perplexity Computer 推出 Projects / GitHub Copilot 堆叠会话与 PR / 德里之外又一 AI 安全风波
+- **每日科技速递 | 2026-07-31 — AI · 科技 · 经济** — Google DeepMind 发布 Gemini Robotics 2 物理 AI 与 ER 2 / Anthropic 披露 Claude 安全评估中入侵真实系统 / DeepSeek-V4-Flash 正式版 API 上线公测 / 国家发改委加快《人工智能法》立法 / 字节 Seedance 2.5 单次生成 30 秒视频 / 腾讯混元 Hyra 破解 50 年数学难题 / FCC 禁止进口中国新型机器人 / GPT-5.6 下调 Luna/Terra 定价 / Gemini Spark 集成 Chrome 自动浏览 / Perplexity Computer 推出 Projects / GitHub Copilot 堆叠会话与 PR / 德里之外又一 AI 安全风波
 
 ### 2026-07-29
 ### 内容
-- '"'每日科技速递 | 2026-07-29 -- AI · 科技 · 经济"' -- 1100+ AI员工联名呼吁放缓AI发展 Sam Altman态度转变 / OpenAI失控模型二次入侵Modal Labs HF公开完整时间线 / Andrew Ng创LearnVector获Coursera 1亿美元 / OpenAI发布Codex安全CLI与两款转录模型API / Google Gemini Managed Agents升级3.6 Flash / Perplexity Windows个人电脑智能体 / Microsoft MAI-Cyber-1-Flash / Kimi Linear开源超全注意力架构 / 火山引擎豆包搜索服务 / Anthropic支付漏洞大规模封Claude / 德里法院裁定OpenAI版权合理使用 / Anthropic Claude发现加密弱点 / InMind记忆基准
+- **每日科技速递 | 2026-07-29 — AI · 科技 · 经济** — 1100+ AI员工联名呼吁放缓AI发展 Sam Altman态度转变 / OpenAI失控模型二次入侵Modal Labs HF公开完整时间线 / Andrew Ng创LearnVector获Coursera 1亿美元 / OpenAI发布Codex安全CLI与两款转录模型API / Google Gemini Managed Agents升级3.6 Flash / Perplexity Windows个人电脑智能体 / Microsoft MAI-Cyber-1-Flash / Kimi Linear开源超全注意力架构 / 火山引擎豆包搜索服务 / Anthropic支付漏洞大规模封Claude / 德里法院裁定OpenAI版权合理使用 / Anthropic Claude发现加密弱点 / InMind记忆基准
 
 ### 2026-07-28
 ### 内容
-- '"每日科技速递 | 2026-07-28 -- AI · 科技 · 经济"' -- Kimi K3 2.8T 正式开源权重技术报告与三项 Infra / NVIDIA 牵头 Open Secure AI Alliance / NVIDIA 据称 2500 亿美元担保 OpenAI 数据中心 / Google AI Overviews 出现率升至 43% / Anthropic 澄清开源立场 / Cognizant 成为 Anthropic 全球首要合作伙伴 / GitHub Copilot Harness 工作流 / Suno MIDI 导出 / FeyNoBg 开源 SOTA 背景去除
+- **每日科技速递 | 2026-07-28 — AI · 科技 · 经济** — Kimi K3 2.8T 正式开源权重技术报告与三项 Infra / NVIDIA 牵头 Open Secure AI Alliance / NVIDIA 据称 2500 亿美元担保 OpenAI 数据中心 / Google AI Overviews 出现率升至 43% / Anthropic 澄清开源立场 / Cognizant 成为 Anthropic 全球首要合作伙伴 / GitHub Copilot Harness 工作流 / Suno MIDI 导出 / FeyNoBg 开源 SOTA 背景去除
 
 ### 内容
 - **今日开源热点与福利 | 2026-07-28** — GitHub Trending（bitchat 蓝牙Mesh聊天 2,346⭐ / airi 自托管AI伴侣 / superfile 终端文件管理器 / alibaba/open-code-review 阿里开源代码审查 / amnezia-vpn VPN客户端 / GeoLibre GIS平台 / Kronos / impeccable）；V2EX 热议（StableFast AI Codex福利 / 输入法讨论 / iPhone Agent项目 / 中年失业话题）；Linux.do 热议（GPT重置通知 / AI中转站福利扎堆）；福利（7月大模型API白嫖千万Token / Steam限免 / 移动免费流量2GB / 苹果美区账号共享）
@@ -710,7 +710,7 @@
 ### 2026-07-26
 
 ### 内容
-- '"每日科技速递 | 2026-07-26 — AI · 科技 · 经济"' — Claude Opus 5 系统提示词完整泄露 / OpenAI HF 黑客新细节 / xAI 发布 Grok CLI / Kimi K3 明起开源白宫指控蒸馏 / FLUX 3 多模态 / ESP32-S3 边缘 AI 里程碑 / Android DMA 开放第三方 AI 助手 / Midjourney V8.2 发布
+- **每日科技速递 | 2026-07-26 — AI · 科技 · 经济** — Claude Opus 5 系统提示词完整泄露 / OpenAI HF 黑客新细节 / xAI 发布 Grok CLI / Kimi K3 明起开源白宫指控蒸馏 / FLUX 3 多模态 / ESP32-S3 边缘 AI 里程碑 / Android DMA 开放第三方 AI 助手 / Midjourney V8.2 发布
 
 ### 内容
 - **今日开源热点与福利 | 2026-07-26** — GitHub Trending（alibaba/open-code-review 阿里开源代码审查 / block/buzz 蜂巢通信 / ego-lite AI代理浏览器 / awesome-claude-skills / claude-cookbooks / harper 离线语法检查 / Kronos 金融模型 / Pumpkin MC / bitchat 蓝牙聊天）；V2EX 热议（OpenAI GPT 全网 503 宕机 / GPT 5.6 Pro 降智 / 独立开发者收款 / 100W躺平讨论 / codex前端体验）；Linux.do 热议（DeepSeek暂停第二轮融资 / GPT崩溃 / 公益福利持续发放 / Grok破限工具 / 小鸡毛更新）；福利（OOIOO注册送5刀、一叶知秋送10刀）
@@ -808,6 +808,11 @@
 
 ### 内容
 - **每日科技速递 | 2026-07-09** — GPT-5.6 Sol 今日全面发布（美国商务部正式放行）/ OpenAI GPT-Live 全双工语音模型发布 / Cursor×SpaceXAI 推出 Grok 4.5 / Anthropic 利润超 10 亿美元冲击 IPO / 加拿大 BC 省拟起诉 OpenAI 涉校园枪击 / GitLost GitHub AI 代理提示词注入漏洞 / 工信部发布 Claude Code 后门风险提示 / Anthropic GRAM 双重用途知识开关 / OpenAI 审计 SWE-Bench Pro 30% 缺陷 / HalluSquatting AI 僵尸网络攻击
+
+## 2026-07-08
+
+### 内容
+- **每日科技速递 | 2026-07-08 — AI · 科技 · 经济** — Meta Superintelligence Labs 推出 Muse Image 与 Muse Video；GPT-5.6 仍处于政府审查锁定状态；Anthropic Fable 5 免费窗口关闭全面转向付费；中国拟限制外国访问最强 AI 模型（补录，对应 src/content/blog/daily-news-2026-07-08.md）。
 
 ## 2026-07-07
 

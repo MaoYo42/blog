@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-12-08 — AI · 科技 · 经济"
 description: "GitHub Copilot Fusion 登顶编码智能体榜且成本约为 Claude Code 三分之一；蚂蚁开源 560B 多模态 MoE 百灵 Ling-3.2-flash；黄仁勋承认与中方监管存在非公开协议，被指助推中国 AI 实验室追赶。"
 date: 2026-12-08T07:15:00+08:00
 categories:
-  - 科技
+  - 资讯
 tags:
   - AI
   - 科技

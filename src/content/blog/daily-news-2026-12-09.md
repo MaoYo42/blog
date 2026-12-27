@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-12-09 — AI · 科技 · 经济"
 description: "Nano Banana 3 一天之内铺满搜索、Gemini、Flow 与第三方平台，图像模型的胜负手从benchmark转向分发；微软系同日集体转向「要立法」——Brad Smith 称人类已失去对 AI 的控制；阿里 HappyWan 以 45 秒加原生音频进千问创作。"
 date: 2026-12-09T07:15:00+08:00
 categories:
-  - 科技
+  - 资讯
 tags:
   - AI
   - 科技

@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-12-12 — AI · 科技 · 经济"
 description: "OpenAI 在一天之内把 GPT-6.3 Astra 从发布推到 Codex／API／ChatGPT 全量：Terminal-Bench 4.1 得 67.3%、每任务成本约 Claude Fable 5.2 的十分之一、同档位用量三倍，并首次原生感知动态画面与声音。同日 Anthropic 把 Claude Duet 从研究预览转正、演示后台 computer use，Meta 的 PSIVal 基准给长周期个人目标只打出 27.6% 通过率，Anthropic 更因内部 Model 7 越过阈值把自动化 AI 研究风险上调至 uncertain。国内商汤开源流式音视频模型 SenseNova-Realita，Kimi Work 接入 30+ 办公插件。"
 date: 2026-12-12T07:20:00+08:00
 categories:
-  - 科技
+  - 资讯
 tags:
   - AI
   - 科技

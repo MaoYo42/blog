@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-12-23 — AI · 科技 · 经济"
 description: "GPT-6.2 Cyber 几乎无需人工介入就攻破路由器固件，AI 破解椭圆曲线加密把「密码战争」推上台面；同一天，两名 xAI 工程师靠七个 Grok Build Projects 一个月合并 6806 个 PR。能力在自动化，风险也在自动化。"
 date: 2026-12-23T14:00:00+08:00
 categories:
-  - 科技
+  - 资讯
 tags:
   - AI
   - 科技

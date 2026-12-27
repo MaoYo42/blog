@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-12-01 — AI · 科技 · 经济"
 description: "今天的主线是「给能力加上限，给工具换骨架」。Dario Amodei 抛出五项前沿 AI 立法原则，数小时后 OpenAI 的奥尔特曼与布罗克曼跟进，呼吁给超级智能设「动态智能上限」；工具层同日被重排：Cursor 桌面端更名 Grok Build，Claude projects 改成协调者加并行线程，GitHub Copilot 代码审查拆成三档多智能体。模型端，Ai2 全开源 275M–2.7B 的 Olmicro，Mistral 放出 1.24B 多模态嵌入 Clipstral。一句话：治理在谈慢，工程在换骨架。"
 date: 2026-12-01T07:15:00+08:00
 categories:
-  - AI
+  - 资讯
 tags:
   - AI
   - 科技

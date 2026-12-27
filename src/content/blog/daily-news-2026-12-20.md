@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-12-20 — AI · 科技 · 经济"
 description: Google Gemini Helium 全球推送并接管 Gemini agent 默认位，OpenAI GPT-Live-1.2 让语音模型原生「听、说、看」，Meta 用 Apache 2.0 开源 30B 多模态 Muse Glimmer 1.5；另一条线索是 Anthropic 主动给 Claude 的研究能力上锁，以及可解释性负责人从 Google 辞职。
 date: 2026-12-20T14:00:00+08:00
 categories:
-  - 科技
+  - 资讯
 tags:
   - AI
   - 科技

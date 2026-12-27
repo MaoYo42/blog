@@ -10,6 +10,7 @@ tags:
   - Gaming
   - D3DMetal
   - 汉化
+cover: https://maoyo42.github.io/blog/img/cover/4.webp
 ---
 
 # 在 Mac 上玩《尼尔：机械纪元》完美指南

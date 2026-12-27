@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-12-22 — AI · 科技 · 经济"
 description: Anthropic 的 Claude Opus 5.6 登顶第三方智能指数、在 97 个「搜不到答案」的未公开研究问题上拿 76.6%，OpenAI 却推出 Voyager 计划，把前沿模型 GPT-Ada 先给 AMD、Shopify 等少数伙伴；同一天美国国会通过法案，把 AI 芯片管制延伸到云端租用。能力在涨，门槛也在涨。
 date: 2026-12-22T14:00:00+08:00
 categories:
-  - 科技
+  - 资讯
 tags:
   - AI
   - 科技

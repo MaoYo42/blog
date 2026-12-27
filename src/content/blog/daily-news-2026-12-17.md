@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-12-17 — AI · 科技 · 经济"
 description: "Google 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1，实时音视频对话进入双工时代；Meta 推出 Muse Video 2 与 Muse Image 2，视频低至 $0.08/秒；GPT-6.3 Astra 在 ARC-AGI-3 Verified 拿到 100%；四州总检察长起诉 OpenAI、Anthropic、Meta 及阿里、DeepSeek、Moonshot、Z.ai；DeepSeek V4.1 Flash 1214 以 $0.13/任务并列编码基准第 4。"
 date: 2026-12-17T07:15:00+08:00
 categories:
-  - 科技
+  - 资讯
 tags:
   - AI
   - 科技

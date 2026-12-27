@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-11-27 — AI · 科技 · 经济"
 description: "美国的算力管制从「芯片出境」扩到「算力租用」：Nvidia 已停发东南亚四国服务器，BIS 新规把 760 块 H100 等效设成许可门槛。同日 Google 宣布 2027 年起 Agent 必须走 Workspace MCP 服务器，直接调 REST API 将被限流——入口之争从模型转向协议。研究侧两记重锤：矩阵乘法指数被证明精确为 9/4，MIT 与 Microsoft 的论文估出 Copilot 使初级软件工程师招聘下降约 40%。"
 date: 2026-11-27T07:00:00+08:00
 categories:
-  - AI
+  - 资讯
 tags:
   - AI
   - 科技

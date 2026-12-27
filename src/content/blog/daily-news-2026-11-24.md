@@ -1,9 +1,9 @@
 ---
 title: "每日科技速递 | 2026-11-24 — AI · 科技 · 经济"
 description: "Anthropic 一天之内把 Claude 从「提建议的助手」改造成「按策略批 PR 的同事」；同一天三条冷水：0.1% 预训练投毒能穿过干净后训练，Grok 因生成 CSAM 被多州起诉，COP31 在数据中心用电争议中谈崩。国内侧智谱 GLM-5.4 用循环 Transformer 换深度，DeepSeek 二轮投后估值约 860 亿美元。"
-date: 2026-11-24T07:00:00+08:00
+date: 2026-11-24T07:15:00+08:00
 categories:
-  - AI
+  - 资讯
 tags:
   - AI
   - 科技

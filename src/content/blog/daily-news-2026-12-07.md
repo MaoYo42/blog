@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-12-07 — AI · 科技 · 经济"
 description: "NSA 拟对 AI 密码学研究设限，谷歌、OpenAI、Anthropic 已暂停相关课题；Chollet 称 ECC 256 位及以下应视为不安全；YouTube 停止为纯 AI 生成曲目支付订阅分成。"
 date: 2026-12-07T07:15:00+08:00
 categories:
-  - 科技
+  - 资讯
 tags:
   - AI
   - 科技

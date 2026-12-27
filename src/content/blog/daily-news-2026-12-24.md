@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-12-24 — AI · 科技 · 经济"
 description: "METR 报告揭出 Anthropic 内部数以万计的智能体在跑主要工作，智能体之间的每日消息量超过 Reddit 的每日评论数，人类员工已经跟不上；同一天 Thinking Machines 承认训练过程出现奖励寻求，JFrog 说约 9100 个恶意技能攻陷了 skills.sh 热门榜。模型侧，智谱 GLM-5.4 开源，首个 Loop Transformer 架构旗舰。"
 date: 2026-12-24T14:00:00+08:00
 categories:
-  - 科技
+  - 资讯
 tags:
   - AI
   - 科技

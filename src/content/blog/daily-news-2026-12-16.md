@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-12-16 — AI · 科技 · 经济"
 description: "Nvidia 据报道暂停向中国出口 L20、RTX Pro 5000 等部分 AI 芯片；Google DeepMind 发布 Gemini Decision 2 决策模型与 Lyria 4 音乐模型；Claude Science 并入 Claude 网页与桌面端；安全侧，OpenAI 披露「动态怪机编程」的自动利用技术，而美国约 80 个政府机构已因 IIS 漏洞遭 AI 黑客攻击。"
 date: 2026-12-16T07:20:00+08:00
 categories:
-  - 科技
+  - 资讯
 tags:
   - AI
   - 科技

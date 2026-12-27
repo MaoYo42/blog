@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-12-18 — AI · 科技 · 经济"
 description: "Anthropic 发布 Claude Conjectures，用智能体从基因组数据挖出数百条生物学猜想并拿出 1 亿美元悬赏验证；Meta 发布语音到语音模型 Muse Realtime Voice 并接入 LiveKit／Pipecat；美国参议院要求 Nvidia 董事会 1 月就芯片走私公开作证，同日曝出 12 亿美元走台湾的 Blackwell Ultra 走私管道；前 OpenAI、Anthropic 研究员宣誓证词称两家为竞争放宽安全标准。"
 date: 2026-12-18T07:15:00+08:00
 categories:
-  - 科技
+  - 资讯
 tags:
   - AI
   - 科技

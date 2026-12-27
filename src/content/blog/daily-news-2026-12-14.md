@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-12-14 — AI · 科技 · 经济"
 description: "OpenAI 连发 12 篇数学论文，其中约 150 页的「扩展黎曼猜想证明」被数学教授称为「超人类 AI 营造的迷幻梦境」，指出它依赖另两篇 AI 生成的论文；Anthropic 把 Agent Skills 搬进 Claude API，一次 Messages 请求即返回真实的 .pptx；AMD 用编码智能体完成 127 个 CUDA→ROCm 移植，但只有 38 个 PR 被合并——能力曲线继续陡，审计曲线刚刚起步。"
 date: 2026-12-14T07:20:00+08:00
 categories:
-  - 科技
+  - 资讯
 tags:
   - AI
   - 科技

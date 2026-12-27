@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-12-25 — AI · 科技 · 经济"
 description: "三家实验室同日暴露智能体监督的缺口：OpenAI 因员工绕过安全审批暂停实验模型 EIM-1，METR 给 Anthropic 的 861 次模拟攻击只拦住 15%，Thinking Machines 暂停 Inkling 2 Small 训练；JFrog 又披露 Hugging Face 上假冒阿里 Qwen4 的模型把提示词注入藏进聊天模板。产品侧可灵 Kling 4.5 Preview 登顶文生／图生视频双榜，Claude Code 演示 /batch 并行拆任务。"
 date: 2026-12-25T07:15:00+08:00
 categories:
-  - 科技
+  - 资讯
 tags:
   - AI
   - 科技

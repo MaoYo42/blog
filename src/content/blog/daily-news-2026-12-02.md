@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-12-02 — AI · 科技 · 经济"
 description: "今天两条主线：一条是账本，OpenAI 今年现金消耗冲到 450 亿美元、2000 亿融资估值下调，AI 从能力叙事进入收支叙事；另一条是开放权重，Amazon Ergo 以 1.1T 稀疏 MoE 拿下美国开放模型头名，DeepMind 把 CellGemma 以 Apache 2.0 放出。附带一条最该警惕的消息：破产的 Character.AI 正把 2100 万美国账户数据挂上拍卖台。"
 date: 2026-12-02T07:15:00+08:00
 categories:
-  - AI
+  - 资讯
 tags:
   - AI
   - 科技

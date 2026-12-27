@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-11-28 — AI · 科技 · 经济"
 description: "信任在变贵，算力在变便宜。Dragos 指控 MiniMax 在用户明确要求不存储的情况下仍打开了提示词里的私有链接；同日 Anthropic 复盘把 Messages API 从 Python 迁到 Rust，每请求 CPU 降约 70%；Mantic 与 Thinking Machines 把预测智能体的单次成本压到 1/15。Dario Amodei 发长文澄清「从未主张向 AI 交出自由意志」，Ed Zitron 则直言英伟达的循环融资问题一个都没解决。"
 date: 2026-11-28T07:15:00+08:00
 categories:
-  - AI
+  - 资讯
 tags:
   - AI
   - 科技

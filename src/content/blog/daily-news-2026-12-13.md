@@ -3,7 +3,7 @@ title: "每日科技速递 | 2026-12-13 — AI · 科技 · 经济"
 description: "GPT-6.3 Astra 上线第二天拿到第三方成绩单：Agent Arena Index 列为第 2（前代第 13）、Artificial Analysis 智能指数 64 分居次、每任务成本约为 Claude Fable 5.2 的十分之一。同一天 WSJ 披露 OpenAI 11 月几乎全部季度目标未达成、企业业务缺口 42%，仍瞄准 2027 上半年 IPO。另有 Claude Code 新增 Learn by Doing 输出风格，以及 PostHog 被链式入侵泄露 329 个 AI 供应商推理密钥。"
 date: 2026-12-13T07:20:00+08:00
 categories:
-  - 科技
+  - 资讯
 tags:
   - AI
   - 科技
