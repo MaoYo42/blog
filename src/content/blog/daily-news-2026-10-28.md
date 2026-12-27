@@ -105,4 +105,4 @@ LangChain 详解自家设计 agent Content Studio 如何在 Slack 里根据一�
 
 ---
 
-📎 数据源：AIHOT `items` 的 `mode=selected`（50 条）与 `mode=all`（since=2026-10-27，100 条）＋`daily`（2026-10-28，窗口 10-27T00:00Z 至 10-28T00:00Z，lead 为 Anthropic 招股书 11 个细节），均经代理 127.0.0.1:7890 实测取得；已剔除 10-27 期覆盖条目（Anthropic S-1 首轮解读、GPT-6.1 Terra、Meta 950 亿募资、OpenAI 三项科学成果、Cohere Qwen 沙箱、Epoch AI 65% 评测、Gamma 5、Krea Premiere 插件等）。注：AIHOT 旧版 `/api/public/*` 将于 2026-10-31 停用，后续需迁移至 `https://aihot.news/api/v1`。
+📎 数据源：AIHOT `items` 的 `mode=selected`（50 条）与 `mode=all`（since=2026-10-27，100 条）＋`daily`（2026-10-28，窗口 10-27T00:00Z 至 10-28T00:00Z，lead 为 Anthropic 招股书 11 个细节），均经代理实测取得；已剔除 10-27 期覆盖条目（Anthropic S-1 首轮解读、GPT-6.1 Terra、Meta 950 亿募资、OpenAI 三项科学成果、Cohere Qwen 沙箱、Epoch AI 65% 评测、Gamma 5、Krea Premiere 插件等）。注：AIHOT 旧版 `/api/public/*` 将于 2026-10-31 停用，后续需迁移至 `https://aihot.news/api/v1`。

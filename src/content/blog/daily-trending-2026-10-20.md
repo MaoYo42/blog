@@ -51,7 +51,7 @@ cover: https://maoyo42.github.io/blog/img/cover/21.webp
 
 ### 💬 社区热议
 
-本期 V2EX 热门 API 与 Linux.do latest 接口直连、走代理 `127.0.0.1:7890` 均超时（V2EX `/api/v2/topics/hot.json` 与 `/api/topics/hot.json` 两版都无响应，Linux.do 侧被 Cloudflare 拦截），社区板块今日缺数据，不做臆测填充。
+本期 V2EX 热门 API 与 Linux.do latest 接口直连、走代理均超时（V2EX `/api/v2/topics/hot.json` 与 `/api/topics/hot.json` 两版都无响应，Linux.do 侧被 Cloudflare 拦截），社区板块今日缺数据，不做臆测填充。
 
 ### 🎁 今日福利羊毛
 

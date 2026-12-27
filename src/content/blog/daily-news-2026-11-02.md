@@ -195,4 +195,4 @@ Google 论文介绍部署在内部 CI 的 FlowAgent：测试失败后由 Agent �
 2. **能力评估的重心从「答对题」转向「干完活」**——GDPx 上最强模型 12%，这个数字比任何 SOTA 都更能说明当前的位置。
 3. **成本结构在重写**——ChatGPT 取消无限额度、赛迪的推理量超训练量、韩国股市的万亿蒸发，说的其实是同一件事：AI 从「投入期」进入「计费期」。
 
-数据来源：AIHOT（aihot.news）items `mode=all&window=24h` 共 50 条，经代理 127.0.0.1:7890 于 20 秒内取得；与 11-01 期已覆盖条目（商汤 Loop-9B、DeepSeek 架构论文、OpenAI 统一额度池、微软裁员等）逐条比对后未重复叙述。Apple Intelligence 中国区 12 月上线一事 10-31 期已详述，本期不再展开。
+数据来源：AIHOT（aihot.news）items `mode=all&window=24h` 共 50 条，经代理于 20 秒内取得；与 11-01 期已覆盖条目（商汤 Loop-9B、DeepSeek 架构论文、OpenAI 统一额度池、微软裁员等）逐条比对后未重复叙述。Apple Intelligence 中国区 12 月上线一事 10-31 期已详述，本期不再展开。

@@ -63,7 +63,7 @@ cover: https://maoyo42.github.io/blog/img/cover/15.webp
 
 情绪线大致是「AI 很热但质量在滑坡」＋「年末的职位与体检焦虑」。
 
-**Linux.do 热门**：`/latest.json` 直连与经代理 127.0.0.1:7890 均未返回 JSON（超时／反爬），今日缺数据，不作臆测。
+**Linux.do 热门**：`/latest.json` 直连与经代理均未返回 JSON（超时／反爬），今日缺数据，不作臆测。
 
 ### 🎁 今日福利羊毛
 

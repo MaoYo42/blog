@@ -54,4 +54,4 @@ cover: https://maoyo42.github.io/blog/img/cover/20.webp
 
 ---
 
-*数据源：GitHub Trending 页面（经代理 127.0.0.1:7890，2026-11-30 采集）日增 star；福利条目为社区／媒体聚合口径。V2EX 与 Linux.do 本轮多次尝试均失败，缺数据未臆测。配图 cover/20.webp（第 334 天 % 21 + 1）。*
+*数据源：GitHub Trending 页面（经代理，2026-11-30 采集）日增 star；福利条目为社区／媒体聚合口径。V2EX 与 Linux.do 本轮多次尝试均失败，缺数据未臆测。配图 cover/20.webp（第 334 天 % 21 + 1）。*

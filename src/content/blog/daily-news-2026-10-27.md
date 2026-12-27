@@ -90,4 +90,4 @@ Gamma 发布 Gamma 5，宣称重建了思考、设计与编辑方式，支持输
 
 ---
 
-📎 数据来源：AIHOT（aihot.virxact.com）items 接口 mode=selected（since=2026-10-24，29 条）与当日 /api/public/daily（2026-10-27，窗口 10-26T00:00Z 至 10-27T00:00Z，lead 为 Anthropic 提交 S-1），经代理 127.0.0.1:7890 实测取得。本期按 10-26 至 10-27 时间窗筛选，剔除 10-24 至 10-26 各期已覆盖的 Kimi K3.1 Pro 首发与限流致歉、Kling 4.0 各平台铺开、Nanbeige4.3-33B、Carbon-X、OpenAI 训练环境 CPU 缓存侧信道红队、PHP2Shell、Claude auto mode 等条目；配图 cover/7.webp（第 300 天 % 21 + 1）。注：AIHOT 旧版 /api/public/* 将于 2026-10-31 停用，后续需迁移至 https://aihot.news/api/v1。
+📎 数据来源：AIHOT（aihot.virxact.com）items 接口 mode=selected（since=2026-10-24，29 条）与当日 /api/public/daily（2026-10-27，窗口 10-26T00:00Z 至 10-27T00:00Z，lead 为 Anthropic 提交 S-1），经代理实测取得。本期按 10-26 至 10-27 时间窗筛选，剔除 10-24 至 10-26 各期已覆盖的 Kimi K3.1 Pro 首发与限流致歉、Kling 4.0 各平台铺开、Nanbeige4.3-33B、Carbon-X、OpenAI 训练环境 CPU 缓存侧信道红队、PHP2Shell、Claude auto mode 等条目；配图 cover/7.webp（第 300 天 % 21 + 1）。注：AIHOT 旧版 /api/public/* 将于 2026-10-31 停用，后续需迁移至 https://aihot.news/api/v1。

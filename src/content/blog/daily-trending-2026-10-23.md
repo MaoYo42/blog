@@ -57,7 +57,7 @@ cover: https://maoyo42.github.io/blog/img/cover/3.webp
 
 一句话概括今天的 V 站：**情感、健康、失业焦虑占了七成，技术帖只有两个**——一个截图工具、一个小丑牌逆向。
 
-**Linux.do 热门**：`latest.json` 直连与走 127.0.0.1:7890 代理均被 Cloudflare 人机校验拦截（返回 Just a moment... 页面），本期无数据，不臆测填充。
+**Linux.do 热门**：`latest.json` 直连与走代理均被 Cloudflare 人机校验拦截（返回 Just a moment... 页面），本期无数据，不臆测填充。
 
 ### 🎁 今日福利羊毛
 

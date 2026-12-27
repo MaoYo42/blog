@@ -59,4 +59,4 @@ cover: https://maoyo42.github.io/blog/img/cover/14.webp
 
 ---
 
-数据源与核实说明：GitHub Trending 走代理 `127.0.0.1:7890` 抓取 HTML（589,906 字节）后本地解析；V2EX 用旧版 `/api/topics/hot.json` 经代理取到 10 条（`/api/v2` 仍返回非 JSON）；Linux.do 直连与代理均被 Cloudflare 拦截，本期缺数据；福利以 Epic 官方 `freeGamesPromotions` 接口（zh-CN／CN）实测为准；`ds-search.sh` 本次执行仍为零输出（exit 0、无内容），未用第二路 web_search；配图 cover/14.webp。
+数据源与核实说明：GitHub Trending 走代理抓取 HTML（589,906 字节）后本地解析；V2EX 用旧版 `/api/topics/hot.json` 经代理取到 10 条（`/api/v2` 仍返回非 JSON）；Linux.do 直连与代理均被 Cloudflare 拦截，本期缺数据；福利以 Epic 官方 `freeGamesPromotions` 接口（zh-CN／CN）实测为准；`ds-search.sh` 本次执行仍为零输出（exit 0、无内容），未用第二路 web_search；配图 cover/14.webp。

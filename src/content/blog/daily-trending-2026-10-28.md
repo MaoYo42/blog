@@ -40,7 +40,7 @@ cover: https://maoyo42.github.io/blog/img/cover/8.webp
 
 本期 V2EX 与 Linux.do 均未取到数据，如实说明：
 
-- **V2EX**：`/api/v2/topics/hot.json` 直连与走代理 `127.0.0.1:7890` 均返回 HTML 挑战页而非 JSON，解析失败。
+- **V2EX**：`/api/v2/topics/hot.json` 直连与走代理均返回 HTML 挑战页而非 JSON，解析失败。
 - **Linux.do**：`/latest.json` 直连与代理均被 Cloudflare 人机校验拦截（Just a moment...）。
 
 两站今日不臆测填充，缺数据就是缺数据。

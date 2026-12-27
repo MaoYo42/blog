@@ -69,5 +69,5 @@ Ed Zitron 撰文分析 NVIDIA 董事会恢复黄仁勋 CEO 职位一事，认为
 
 ---
 
-**数据源**：AIHOT `aihot.news/api/v1`（`items?limit=50`，窗口 2026-11-23 至 2026-11-27，经代理 127.0.0.1:7890 实测）；旧域名 `aihot.virxact.com/api/public/*` 已 301 至新域并停服（2026-10-31）。
+**数据源**：AIHOT `aihot.news/api/v1`（`items?limit=50`，窗口 2026-11-23 至 2026-11-27，经代理实测）；旧域名 `aihot.virxact.com/api/public/*` 已 301 至新域并停服（2026-10-31）。
 **核实说明**：MiniMax 相关指控为 Dragos 单方调查结论，MiniMax 侧回应未在本期信源中出现；Anthropic 的 70%／20%／1800 倍为官方博客口径，未第三方复测；Mantic 与 Thinking Machines 的 15 倍成本与「接近 Fable 5.2 medium」为官方口径；Sage-Interaction、Ming-Image-0.2-Design 规格为发布方口径；支付宝 SkillPay 定价区间为作者实测所得，平台规则可能调整；Anthropic 股价数字为本周盘中／收盘数据，随行情变动。配图 `cover/18.webp`（第 332 天 % 21 + 1）。

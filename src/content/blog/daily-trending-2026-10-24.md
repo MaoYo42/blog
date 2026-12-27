@@ -47,7 +47,7 @@ cover: https://maoyo42.github.io/blog/img/cover/4.webp
 
 结构依旧是「焦虑 + 生活流」压倒技术流：开源当天被裁的那条排第一，很能说明当下从业者的心态；技术相关只有 DeepSeek 融资、双十一手机推荐和那个盯 Agent 额度的小工具三条。
 
-**Linux.do 热门**：`/latest.json` 与 `/top.json?period=weekly` 直连、走代理 127.0.0.1:7890 均被 Cloudflare 人机校验拦截，本期缺数据，不做填充。
+**Linux.do 热门**：`/latest.json` 与 `/top.json?period=weekly` 直连、走代理均被 Cloudflare 人机校验拦截，本期缺数据，不做填充。
 
 ### 🎁 今日福利羊毛
 

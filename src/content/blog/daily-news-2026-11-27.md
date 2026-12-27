@@ -86,5 +86,5 @@ Karpathy 分享用 Claude Code 桌面版加 Opus 5.5（开启 ultracode）构建
 
 ---
 
-**数据源**：AIHOT `aihot.news/api/v1`（`items?limit=50`，窗口 2026-11-22 至 11-26，经代理 127.0.0.1:7890 实测）；旧域名 `aihot.virxact.com/api/public/*` 已 301 至新域并停服（2026-10-31）。
+**数据源**：AIHOT `aihot.news/api/v1`（`items?limit=50`，窗口 2026-11-22 至 11-26，经代理实测）；旧域名 `aihot.virxact.com/api/public/*` 已 301 至新域并停服（2026-10-31）。
 **核实说明**：Nvidia 停发与新加坡 1040 亿美元营收为 FT 报道口径；BIS「760 块 H100 等效」为 ChinaTalk 对临时最终规则的测算，非官方条文原文；Google Workspace MCP 条款日期（2027-02-01）来自 Google API 条款；MiniMax、蚂蚁、腾讯 Hy4 Flash、Sand.ai 的规格与价格均为官方口径，未第三方复测；MIT／Microsoft 的 40% 为局部平均处理效应估计，非全行业结论；METR 的 7 倍基于 OpenAI 公布的 13 个模型在固定保留集上的 log-perplexity，非独立复现；矩阵乘法 9/4 的紧性由 Bubeck 转述，尚待论文正式发表。配图 `cover/17.webp`（第 331 天 % 21 + 1）。

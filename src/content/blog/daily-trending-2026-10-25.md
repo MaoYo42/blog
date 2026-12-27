@@ -63,7 +63,7 @@ Claude Code 实战指南，图文并茂，适合刚上手的人照着抄。
 
 ### Linux.do 热门
 
-本期**缺数据**。latest 与 top（period=weekly）直连和走代理 127.0.0.1:7890 均被 Cloudflare 人机校验（Just a moment...）拦截，未取得内容，不臆测填充。
+本期**缺数据**。latest 与 top（period=weekly）直连和走代理均被 Cloudflare 人机校验（Just a moment...）拦截，未取得内容，不臆测填充。
 
 ## 🎁 今日福利羊毛
 

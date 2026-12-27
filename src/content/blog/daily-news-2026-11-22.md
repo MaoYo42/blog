@@ -94,4 +94,4 @@ Nasdaq 100 周五下跌 5.6%，全周累计下跌 10.4%，为疫情以来最差�
 
 ---
 
-数据源：AIHOT 公开接口 `aihot.news/api/v1`（`items?mode=all&window=24h` 50 条，经代理 127.0.0.1:7890 实测取得），条目含 IT之家、The Verge、TechCrunch、The Decoder、MarkTechPost、Simon Willison、OpenRouter 公告与一线从业者 X 帖。核实说明：黎曼猜想一条严格按"社区认证形式化证明 + AI 参与细节未公开"表述，未升级为"AI 独立证明"；人类数学家同日提交的证明仍在第三方核验，未当作已定论；Inkling 2 Mini 与群联 SSD 的规格来自官方口径，未做第三方复测；美股与收购数据来自报道口径。本期为按既有管线规程人工补发（当日 07:00 例行前的当日稿）。
+数据源：AIHOT 公开接口 `aihot.news/api/v1`（`items?mode=all&window=24h` 50 条，经代理实测取得），条目含 IT之家、The Verge、TechCrunch、The Decoder、MarkTechPost、Simon Willison、OpenRouter 公告与一线从业者 X 帖。核实说明：黎曼猜想一条严格按"社区认证形式化证明 + AI 参与细节未公开"表述，未升级为"AI 独立证明"；人类数学家同日提交的证明仍在第三方核验，未当作已定论；Inkling 2 Mini 与群联 SSD 的规格来自官方口径，未做第三方复测；美股与收购数据来自报道口径。本期为按既有管线规程人工补发（当日 07:00 例行前的当日稿）。

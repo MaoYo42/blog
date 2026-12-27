@@ -173,4 +173,4 @@ OpenAI 公布社区安全报告计划，同时加强对未成年用户获取武�
 
 ---
 
-**数据源说明**：本期事实取自 AIHOT 精选条目 50 条（`mode=selected`，经代理 127.0.0.1:7890 实测取得）与 AIHOT 日报 2026-10-31 口径（窗口自 10-30T00:00Z 起），两源交叉核对；已剔除 10-30 期覆盖过的条目（Mistral Large 4、Unsloth 1-bit GGUF、腾讯 Hy-Nomas、Pika H3 Flex、Kimi 3D 教程、Alphabet Q3、Reddit 财报口径、AWS capex、S-1 首次解读、Gemini 文档生成、Codex 限额翻倍、Factory Droid 1.0、Figma 画布模型、OpenRouter 三档实测、Wiz 七大指纹、OpenAI 失准监测、Trakkr、Proton、黄仁勋报道等），未重复叙述。配图 `cover/11.webp`（第 304 天 % 21 + 1）。
+**数据源说明**：本期事实取自 AIHOT 精选条目 50 条（`mode=selected`，经代理实测取得）与 AIHOT 日报 2026-10-31 口径（窗口自 10-30T00:00Z 起），两源交叉核对；已剔除 10-30 期覆盖过的条目（Mistral Large 4、Unsloth 1-bit GGUF、腾讯 Hy-Nomas、Pika H3 Flex、Kimi 3D 教程、Alphabet Q3、Reddit 财报口径、AWS capex、S-1 首次解读、Gemini 文档生成、Codex 限额翻倍、Factory Droid 1.0、Figma 画布模型、OpenRouter 三档实测、Wiz 七大指纹、OpenAI 失准监测、Trakkr、Proton、黄仁勋报道等），未重复叙述。配图 `cover/11.webp`（第 304 天 % 21 + 1）。

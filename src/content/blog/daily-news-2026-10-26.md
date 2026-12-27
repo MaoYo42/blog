@@ -124,4 +124,4 @@ Greg Brockman 引用 PDE 专家 Scott Armstrong 的分析，评价 OpenAI 一篇
 
 ---
 
-📎 数据来源：AIHOT（aihot.virxact.com）items 接口 mode=selected（50 条）与 mode=all（since=2026-10-25，60 条），经代理 127.0.0.1:7890 实测取得；当日 /api/public/daily 窗口为 10-25T00:00Z 至 10-26T00:00Z，lead 明确为「今日安静，无大事发生」、sections 为空，故本期以 items 按时间戳筛选 10-25 至 10-26 窗口条目撰写，并剔除 10-22 至 10-25 各期已覆盖的 Kimi K3.1 Pro 首发、Kling 4.0 各平台上架、PHP2Shell、OpenAI 训练环境红队、Claude auto mode 等条目。
+📎 数据来源：AIHOT（aihot.virxact.com）items 接口 mode=selected（50 条）与 mode=all（since=2026-10-25，60 条），经代理实测取得；当日 /api/public/daily 窗口为 10-25T00:00Z 至 10-26T00:00Z，lead 明确为「今日安静，无大事发生」、sections 为空，故本期以 items 按时间戳筛选 10-25 至 10-26 窗口条目撰写，并剔除 10-22 至 10-25 各期已覆盖的 Kimi K3.1 Pro 首发、Kling 4.0 各平台上架、PHP2Shell、OpenAI 训练环境红队、Claude auto mode 等条目。

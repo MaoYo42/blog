@@ -107,5 +107,5 @@ Anthropic 科学家在病毒 DNA 中识别出一段与 CRISPR 相似的重复模
 
 **三件事放在一起看**：交付权下移（Claude Ship、Claude 插件、Canva MCP）是本周最实质的变化，它把效率问题转成了治理问题；而投毒论文、Grok 诉讼、COP31 谈崩分别从供应链、内容、能源三个方向给出同一句提醒——agent 拿到权限的速度，快过我们为它准备审计与追责框架的速度。国内这一侧的动作则更务实：用循环 Transformer 换算力，用端侧小模型换市场，两条都是在约束下找可行解的路子。
 
-📎 数据源：AIHOT `https://aihot.news/api/v1`（items mode=selected 50 条 + mode=all window=24h 40 条 + dailies/latest），经代理 127.0.0.1:7890 实测取得。旧接口 `aihot.virxact.com/api/public/*` 已于 2026-10-31 下线，返回 301 至 aihot.news 并给出迁移说明。
+📎 数据源：AIHOT `https://aihot.news/api/v1`（items mode=selected 50 条 + mode=all window=24h 40 条 + dailies/latest），经代理实测取得。旧接口 `aihot.virxact.com/api/public/*` 已于 2026-10-31 下线，返回 301 至 aihot.news 并给出迁移说明。
 ⚠️ 核实说明：GLM-5.4「达到 2–3T 级效果」为官方口径，未做第三方复测；DeepSeek 融资数据来自 @X.PIN 汇总帖，未见一手文件；Grok 诉讼与 Megaspeed 实体清单为进行中的法律／行政程序，结论未定；COP31 用电数据引自 IEA 与 The Verge 报道。

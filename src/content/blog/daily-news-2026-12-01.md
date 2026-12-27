@@ -89,6 +89,6 @@ Anthropic 的 Dario Amodei 发布《We Must Pace the Frontier, Part 2》，提�
 
 把今天的三条线并起来看：模型端在往小、往专、往开放权重走（Olmicro、Clipstral），工具端在往并行、往多智能体走（projects beta、Copilot 三档、/swarm），治理端则在给这条加速曲线装刹车（Amodei 五项原则、OpenAI 动态上限）。三者并不矛盾——正因为工具层已经能把多个模型拼成流水线，「单模型能力阈值」这种监管抓手可能会失效，这大概是两家实验室同一天急着立法的隐含前提。
 
-**数据源**：AIHOT `aihot.news/api/v1` items?limit=50（覆盖 11-29 至 11-30 窗口），经代理 127.0.0.1:7890 实测；接口当前强制压缩传输，`curl` 需加 `--compressed`，否则返回 406 compression-required。`dailies/latest` 当日返回空报告（窗口 11-29 08:00 至 11-30 08:00 无大事），故本期以 items 为主源，未做 web_search 补充。
+**数据源**：AIHOT `aihot.news/api/v1` items?limit=50（覆盖 11-29 至 11-30 窗口），经代理实测；接口当前强制压缩传输，`curl` 需加 `--compressed`，否则返回 406 compression-required。`dailies/latest` 当日返回空报告（窗口 11-29 08:00 至 11-30 08:00 无大事），故本期以 items 为主源，未做 web_search 补充。
 
 **核实说明**：Amodei 博客与 OpenAI 博客均为发布方口径；19%、24% 配额节省为 Google 访谈自述、Terminal-Bench 4.0 为厂商选定基准；96%、85%、1.55 GiB 为字节与 Ai2 官方口径，未独立复测；METR 结论为 17 人单一任务的小样本试点，不构成行业普适结论；Cursor 更名以官方 X 账号公告为准，产品内实际行为未逐一验证；Copilot 三档的成本与时延数字来自 GitHub 官方博客。配图 cover/21.webp（第 335 天 % 21 + 1）。

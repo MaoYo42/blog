@@ -46,7 +46,7 @@ cover: https://maoyo42.github.io/blog/img/cover/6.webp
 
 技术流与生活流大约各半，AI 编码工具的口碑比较（Codex vs Claude）和「Mac mini 价格崩盘」是今天最有信息量的两条；硬件售后与消费维权类话题（长虹电视锁 ADB、药店）延续了 V 站一贯的实用主义倾向。
 
-**Linux.do 热门**：`latest.json` 与 `top.json` 直连及经代理 127.0.0.1:7890 均被 Cloudflare 人机校验拦截（返回 Just a moment...），本期缺数据，不臆测填充。
+**Linux.do 热门**：`latest.json` 与 `top.json` 直连及经代理均被 Cloudflare 人机校验拦截（返回 Just a moment...），本期缺数据，不臆测填充。
 
 ## 🎁 今日福利羊毛
 

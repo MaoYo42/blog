@@ -47,7 +47,7 @@ cover: https://maoyo42.github.io/blog/img/cover/10.webp
 
 情绪线挺清楚：一边是**长周期预付的信任焦虑**（18 年 VIP 到底是不是赌平台不跑路），一边是**对 AI 工具的疲劳**（"我开始讨厌 AI"、卸载别人推荐的 agent 套件）。
 
-**Linux.do 热门**：`/latest.json` 直连与经代理 127.0.0.1:7890 均未返回 JSON（反爬挑战页），按流程跳过，不臆测内容。
+**Linux.do 热门**：`/latest.json` 直连与经代理均未返回 JSON（反爬挑战页），按流程跳过，不臆测内容。
 
 ### 🎁 今日福利羊毛
 

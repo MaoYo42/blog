@@ -81,5 +81,5 @@ Lean 与 Mathlib 社区发表声明，确认斯坦福数学家 Levent Alpöge �
 
 ---
 
-**数据源**：AIHOT `aihot.news/api/v1`（`dailies/latest` + `items?limit=40`，窗口 2026-11-23T00:00Z–11-24T00:00Z），经代理 127.0.0.1:7890 实测；旧域名 `aihot.virxact.com/api/public/*` 已 301 至新域并返回 2026-10-31 停服迁移说明。
+**数据源**：AIHOT `aihot.news/api/v1`（`dailies/latest` + `items?limit=40`，窗口 2026-11-23T00:00Z–11-24T00:00Z），经代理实测；旧域名 `aihot.virxact.com/api/public/*` 已 301 至新域并返回 2026-10-31 停服迁移说明。
 **核实说明**：Anthropic 破发与英伟达跌幅来自 TechCrunch 报道，盘中价为当日数据；Siren、ShellBench、AISI、Goodfire 的数字均为各自官方口径，未第三方复测；BIS 规则的「约六个月领先」是 ChinaTalk 作者自建模型的估算而非官方结论；Cognition SWE-2.1 基准分为厂商自评。配图 `cover/15.webp`（第 329 天 % 21 + 1）。

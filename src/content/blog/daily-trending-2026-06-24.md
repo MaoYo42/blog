@@ -20,7 +20,7 @@ cover: https://maoyo42.github.io/blog/img/cover/1.webp
 以下是系统状态说明：
 
 - **数据采集时间**：2026-06-24 10:00 CST
-- **网络状态**：代理服务器（127.0.0.1:7890）连接建立但数据传输超时
+- **网络状态**：代理服务器连接建立但数据传输超时
 - **数据源**：GitHub Trending / V2EX 热门 / Linux.do 全部不可达
 - **博客引擎**：Astro 静态站点正常运行
 - **部署流程**：Git → GitHub → GitHub Actions → GitHub Pages

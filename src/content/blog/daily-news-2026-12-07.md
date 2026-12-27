@@ -80,4 +80,4 @@ Advent of Claude 2026 第 5 天的演示里，一个 Artifact 生成的页面可
 
 ---
 
-数据源：AIHOT（aihot.news/api/v1 items?limit=50 与 dailies/latest，日报 date 2026-12-06、窗口 12-05T00:00Z–12-06T00:00Z），经代理 127.0.0.1:7890 实测 50 条，最新条目发布于 12-06T22:56Z；接口强制压缩，curl 须加 `--compressed`。核实说明：NSA 限制与三家暂停为路透社报道经 IT 之家转述，未见官方文件；Chollet 的 ECC 结论为个人判断、无技术细节，正文已标明不等同于两家公司官方措辞；YouTube 规则为 CEO 公告经 Suleyman 转述，判定细则未公布；Hugging Face 被收购表述仅见单条转述，未经双方公告确认；/goal 与 Artifacts 演示为 Anthropic 员工自述与自测。配图 cover/6.webp（第 341 天 % 21 + 1）。
+数据源：AIHOT（aihot.news/api/v1 items?limit=50 与 dailies/latest，日报 date 2026-12-06、窗口 12-05T00:00Z–12-06T00:00Z），经代理实测 50 条，最新条目发布于 12-06T22:56Z；接口强制压缩，curl 须加 `--compressed`。核实说明：NSA 限制与三家暂停为路透社报道经 IT 之家转述，未见官方文件；Chollet 的 ECC 结论为个人判断、无技术细节，正文已标明不等同于两家公司官方措辞；YouTube 规则为 CEO 公告经 Suleyman 转述，判定细则未公布；Hugging Face 被收购表述仅见单条转述，未经双方公告确认；/goal 与 Artifacts 演示为 Anthropic 员工自述与自测。配图 cover/6.webp（第 341 天 % 21 + 1）。

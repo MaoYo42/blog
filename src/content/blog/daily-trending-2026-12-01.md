@@ -58,4 +58,4 @@ cover: https://maoyo42.github.io/blog/img/cover/21.webp
 
 ---
 
-**数据源与核实说明**：GitHub Trending 页面经代理 127.0.0.1:7890 实测，仅取「今日新增 star」，总星数为客户端渲染不可得，故不混用；V2EX 旧版 `/api/topics/hot.json` 直连实测取到 8 条（`/api/v2` 直连与代理均返非 JSON）；Linux.do `/latest.json` 直连与代理均被人机校验拦截，缺数据未臆测；Epic 两条为官方 `freeGamesPromotions`（zh-CN/CN）接口实测并按 UTC→CST 换算；Lokey／中转站额度为帖内自述未实领；Google AI Pro 与无问 AI 兑换码为社区与媒体聚合口径、条款可能随时变动，领取前请以官方页面为准。
+**数据源与核实说明**：GitHub Trending 页面经代理实测，仅取「今日新增 star」，总星数为客户端渲染不可得，故不混用；V2EX 旧版 `/api/topics/hot.json` 直连实测取到 8 条（`/api/v2` 直连与代理均返非 JSON）；Linux.do `/latest.json` 直连与代理均被人机校验拦截，缺数据未臆测；Epic 两条为官方 `freeGamesPromotions`（zh-CN/CN）接口实测并按 UTC→CST 换算；Lokey／中转站额度为帖内自述未实领；Google AI Pro 与无问 AI 兑换码为社区与媒体聚合口径、条款可能随时变动，领取前请以官方页面为准。

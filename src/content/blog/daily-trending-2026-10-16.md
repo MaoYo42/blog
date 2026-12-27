@@ -67,4 +67,4 @@ cover: https://maoyo42.github.io/blog/img/cover/1.webp
 
 今日开源榜单的主题是**"给 Agent 装上工程化的骨架，同时给它省下账单"**——框架层卷性能与技能沉淀，工具层卷 token 与本地化；而 V2EX 的头版则提醒我们，在技术之外，大家真正关心的是怎么把日子过得便宜一点。
 
-> 数据来源：GitHub Trending（经代理 127.0.0.1:7890 抓取）、V2EX 热门 API（经代理）。Linux.do 与福利外部源今日不可用。
+> 数据来源：GitHub Trending（经代理抓取）、V2EX 热门 API（经代理）。Linux.do 与福利外部源今日不可用。

@@ -13,7 +13,7 @@ tags:
 cover: https://maoyo42.github.io/blog/img/cover/1.webp
 ---
 
-> 数据采集说明：本机代理（127.0.0.1:7890）今日不可用，GitHub 与 V2EX 均已改为直连裸取（成功）；Linux.do 仍被 Cloudflare 人机校验拦截（403），DeepSeek 服务端搜索脚本亦无返回，故对应小节跳过。
+> 数据采集说明：本机代理今日不可用，GitHub 与 V2EX 均已改为直连裸取（成功）；Linux.do 仍被 Cloudflare 人机校验拦截（403），DeepSeek 服务端搜索脚本亦无返回，故对应小节跳过。
 
 ### 🚀 GitHub 热门项目
 

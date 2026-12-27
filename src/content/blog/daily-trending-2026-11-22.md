@@ -82,4 +82,4 @@ cover: https://maoyo42.github.io/blog/img/cover/12.webp
 
 ---
 
-数据源：GitHub Trending 当日 HTML（经代理 127.0.0.1:7890 抓取，只用「stars today」，总星数为客户端渲染不取）、V2EX `/api/topics/hot.json`（10 条）、Epic 官方 `freeGamesPromotions`（zh-CN／CN，实测价格与窗口）、AIHOT 公开接口 `aihot.news/api/v1`（折扣与产品条目）。Linux.do `/latest.json` 本期返 Cloudflare 校验页，缺数据未臆测。本期为人工按既有管线规程补发（2026-11-22 早 07:00 例行前的当日稿），未走 `ds-search.sh` 兜底。
+数据源：GitHub Trending 当日 HTML（经代理抓取，只用「stars today」，总星数为客户端渲染不取）、V2EX `/api/topics/hot.json`（10 条）、Epic 官方 `freeGamesPromotions`（zh-CN／CN，实测价格与窗口）、AIHOT 公开接口 `aihot.news/api/v1`（折扣与产品条目）。Linux.do `/latest.json` 本期返 Cloudflare 校验页，缺数据未臆测。本期为人工按既有管线规程补发（2026-11-22 早 07:00 例行前的当日稿），未走 `ds-search.sh` 兜底。

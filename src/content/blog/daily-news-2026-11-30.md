@@ -161,6 +161,6 @@ Anthropic 工程师 Steve Weis 分享了一个链接：由 Stanford、MIT、John
 
 今天的四条主线——合并、下单、立法、被劫持——其实是同一件事的四个切面：**AI 已经承接了真实世界的责任，而承接责任的制度还没写完**。合并决定谁能内部结算算力，下单决定钱怎么流出去，立法决定出了事罚谁，1.3 秒劫持决定防线是不是纸糊的。能力继续进步是确定的；不确定的是，这张账单最后由谁签。
 
-> **数据源**：AIHOT `aihot.news/api/v1` items?mode=selected&limit=50 与 items?mode=all&limit=60、dailies/latest（窗口 2026-11-28 至 11-29），经代理 127.0.0.1:7890 实测。
+> **数据源**：AIHOT `aihot.news/api/v1` items?mode=selected&limit=50 与 items?mode=all&limit=60、dailies/latest（窗口 2026-11-28 至 11-29），经代理实测。
 >
 > **核实说明**：SpaceX/Tesla 合并为 WSJ 报道、尚未签署；Stripe 数据为 Stripe/Link 平台口径，非全市场；Anthropic 回应为官方口径，"过度谨慎"结论未经第三方复现；恶意 GGUF 与 1.3 秒劫持分别来自 Malspark 与荷兰 VDII 单方报告；哈佛 AI 评审研究由 LLM 参与盲评、存在同源偏好；密码学突破目前仅有 CIRG 预备声明，无任何技术细节公开；蚂蚁 AA 排名为自动评测榜；SALP 信中量化数字不可核实。配图 cover/20.webp（第 334 天 % 21 + 1）。

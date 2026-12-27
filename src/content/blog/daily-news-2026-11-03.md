@@ -228,4 +228,4 @@ Anthropic 的账本告诉我们，算力是硬成本且期限极长；VeriCUA �
 
 ---
 
-*数据来源：[AIHOT](https://aihot.news/daily/2026-11-03)（`items mode=all` 24 小时窗口 50 条 + 当日日报），经 127.0.0.1:7890 代理实测取得。与 11-01／11-02 两期已覆盖条目（LongCat-2.5、dsh-superagent、SemiAnalysis GDPx、Waymo×丰田、Kimi K3.1 Pro 等）逐条比对后剔除，未重复叙述。配图 cover/14.webp（第 307 天 % 21 + 1）。*
+*数据来源：[AIHOT](https://aihot.news/daily/2026-11-03)（`items mode=all` 24 小时窗口 50 条 + 当日日报），经代理实测取得。与 11-01／11-02 两期已覆盖条目（LongCat-2.5、dsh-superagent、SemiAnalysis GDPx、Waymo×丰田、Kimi K3.1 Pro 等）逐条比对后剔除，未重复叙述。配图 cover/14.webp（第 307 天 % 21 + 1）。*

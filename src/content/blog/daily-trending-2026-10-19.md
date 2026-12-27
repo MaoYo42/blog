@@ -59,7 +59,7 @@ cover: https://maoyo42.github.io/blog/img/cover/20.webp
 
 今天的 V2EX 很有意思地分成两半：一半在聊 AI 工具的实际体感（Gemini vs GPT、Claude 升级、出图 skill、第三方客户端），一半是纯生活流。技术社区的「去技术化」在加速——大家更愿意讨论工具用起来爽不爽，而不是怎么实现。
 
-**Linux.do 热门**：本次直连与走代理（127.0.0.1:7890）均被 Cloudflare 人机校验拦下，无数据，本期跳过。
+**Linux.do 热门**：本次直连与走代理均被 Cloudflare 人机校验拦下，无数据，本期跳过。
 
 ### 🎁 今日福利羊毛
 

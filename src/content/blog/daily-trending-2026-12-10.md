@@ -68,4 +68,4 @@ cover: https://maoyo42.github.io/blog/img/cover/9.webp
 
 ---
 
-*数据源：GitHub Trending（页面实测）、V2EX 热门接口（经 127.0.0.1:7890 代理）、web_search 兜底一次。Linux.do 被反爬拦截，未采集到数据。项目 star 数均为"今日新增"，未做总星交叉核对；福利信息为聚合站与社区帖转述，具体规则请以各官方活动页为准。*
+*数据源：GitHub Trending（页面实测）、V2EX 热门接口（经代理）、web_search 兜底一次。Linux.do 被反爬拦截，未采集到数据。项目 star 数均为"今日新增"，未做总星交叉核对；福利信息为聚合站与社区帖转述，具体规则请以各官方活动页为准。*

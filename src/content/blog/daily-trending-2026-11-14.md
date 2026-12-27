@@ -71,4 +71,4 @@ cover: https://maoyo42.github.io/blog/img/cover/1.webp
 
 ---
 
-数据源：GitHub Trending（经代理 127.0.0.1:7890 抓取当日 HTML）、V2EX `/api/topics/hot.json`、web_search 兜底一次。Linux.do 接口本期超时缺数据；`ds-search.sh` 本次返回空内容（exit 0、无输出），福利条目改由一次 web_search 取得并标注口径，未逐项实测。
+数据源：GitHub Trending（经代理抓取当日 HTML）、V2EX `/api/topics/hot.json`、web_search 兜底一次。Linux.do 接口本期超时缺数据；`ds-search.sh` 本次返回空内容（exit 0、无输出），福利条目改由一次 web_search 取得并标注口径，未逐项实测。
