@@ -17,7 +17,7 @@ cover: https://maoyo42.github.io/blog/img/cover/5.webp
 ## 🤖 AI 大模型动态
 
 **Anthropic 发布 Claude Fable 5 与 Claude Mythos 5**
-Anthropic 今日正式推出 Claude Fable 5（通用安全版）和 Claude Mythos 5（受限安全版）。Fable 5 在软件工程、知识工作、视觉、科研等几乎所有测试基准上达到 SOTA，Stripe 称其将数月工程压缩至数天，FrontierCode 评分居前沿模型之首，可仅凭截图重建网页应用源码。Mythos 5 在药物设计中实现约 10 倍加速，其分子生物学假说盲测获科学家偏好的概率约 80%。两模型定价均为 $10/百万输入 tokens、$50/百万输出 tokens，较 Mythos Preview 降价过半。
+Anthropic 今日正式推出 Claude Fable 5（通用安全版）和 Claude Mythos 5（受限安全版）。Fable 5 在软件工程、知识工作、视觉、科研等几乎所有测试基准上达到 SOTA，Stripe 称其将数月工程压缩至数天，FrontierCode 评分居前沿模型之首，可仅凭截图重建网页应用源码。Mythos 5 在药物设计中实现约 10 倍加速，其分子生物学假说盲测获科学家偏好的概率约 80%。两模型定价均为 \$10/百万输入 tokens、\$50/百万输出 tokens，较 Mythos Preview 降价过半。
 
 **Google DeepMind 发布 Gemma 4 12B**
 全新中等规模多模态模型，采用无编码器统一架构，原生支持音频输入。基准测试性能接近 26B MoE 模型但内存占用不到一半，仅需 16GB 显存即可在消费级笔记本本地运行。基于 Apache 2.0 开源发布，累计下载超 1.5 亿次。

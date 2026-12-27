@@ -48,7 +48,7 @@ cover: https://maoyo42.github.io/blog/img/cover/1.webp
 1. **Steam《德波尼亚》（Deponia）限时免费** — 2012 年经典点击解谜冒险游戏，Steam「特别好评」87%，支持简体中文，原价 ¥59，8 月 21 日凌晨 1:00 截止，搜索即可永久入库。
 2. **Epic《漫漫长路：沙巫之旅》（Caravan SandWitch）喜加一** — 无战斗、无死亡的科幻探索公路旅行游戏，8 月 20 日 23:00 截止；另有《Targeted - 10 Days》免费至 8 月 31 日。
 3. **Amazon Prime Gaming 八月第二批免费游戏** — 含《钢铁崛起》（Steelrising，类魂动作 RPG）等，GOG / Epic 平台兑换，9 月 17 日截止（需 Prime 会员）。
-4. **iOS《AI 演講教練》（Speech AI Coach）终身版限免** — 原价 US$79.99 的终身高级功能现显示 $0，适合练演讲、面试、汇报口才。注意：若 Lifetime 价格不是 $0 说明限免已结束，别误付。
+4. **iOS《AI 演講教練》（Speech AI Coach）终身版限免** — 原价 US\$79.99 的终身高级功能现显示 \$0，适合练演讲、面试、汇报口才。注意：若 Lifetime 价格不是 \$0 说明限免已结束，别误付。
 5. **NVIDIA 定制版 RTX 5080 抽奖** — 官方 X 账号 @NVIDIAGeForce 庆祝《战争机器：E-Day》公测，评论带话题 **#RTXPowersPlay** 即可参与。
 
 ## 📝 一句话总结

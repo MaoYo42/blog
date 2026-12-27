@@ -43,7 +43,7 @@ cover: https://maoyo42.github.io/blog/img/cover/20.webp
 - **Epic 本周周免（至 12-03 23:00 CST 前领取）**：《面包和年糕（Bread and Fred）》双人合作解谜 + 《Firestone – Idle Clicker Online RPG》放置点击 RPG，领取后永久入库。下周预告《奇异古物（Strange Antiquities）》。
 - **GOG 黑五真免**：《尸变纪元 2（Dead Age 2）》限时免费领取并永久保留，无需订阅，DRM-free。
 - **Fanatical 地区限量**：《Vertical Drop Heroes HD》限量免费，先到先得，需账号且看地区资格。
-- **itch.io 限时**：今日有两款原价 $9.99 的独立游戏降到 $0，页面需自行确认结束时间。
+- **itch.io 限时**：今日有两款原价 \$9.99 的独立游戏降到 \$0，页面需自行确认结束时间。
 - **Steam 侧**：indiedb 完成任务抽 100 份《Hellward Pilgrimage》；Opquests 等级任务送《Battle vs Chess》1,500 份，均为抽奖／任务型而非直接领取。
 
 本期只收官方渠道、无需破解、不绕过付费墙的条目；第三方中转交号、逆向结算接口一类一律不列。以上均为聚合口径，未逐项实领，领取前请以商店页面当期说明为准（限免窗口、地区限制、结束时间都可能临时调整）。

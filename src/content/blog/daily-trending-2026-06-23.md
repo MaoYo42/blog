@@ -89,7 +89,7 @@ cover: https://maoyo42.github.io/blog/img/cover/1.webp
 
 - **Gemini 2.0 Flash 免费层级** — Google 慷慨免费层，每分钟 60 次请求，支持文本+图像+音频多模态理解。
 
-- **Modal 每月 $30 免费 GPU** — Serverless GPU 平台，每月免费 $30 算力额度，支持 T4 到 B200 全系列 NVIDIA GPU。
+- **Modal 每月 \$30 免费 GPU** — Serverless GPU 平台，每月免费 \$30 算力额度，支持 T4 到 B200 全系列 NVIDIA GPU。
 
 - **腾讯 WorkBuddy 5000 Credits 免费领** — 腾讯版「小龙虾」公测福利，与 CodeBuddy 账号通用。
 

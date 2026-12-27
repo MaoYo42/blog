@@ -79,7 +79,7 @@ cover: https://maoyo42.github.io/blog/img/cover/1.webp
 
 - **DigitalOcean 学分提醒** — 通过 GitHub Student Developer Pack 获得的 DigitalOcean $200 学分将于 **2026 年 7 月 31 日到期**，抓紧使用或迁移服务。
 
-- **$1 美元美国实体手机号** — V2EX 用户分享渠道，仅需 $1 即可获得美国实体手机号，注册各类海外服务利器。
+- **\$1 美元美国实体手机号** — V2EX 用户分享渠道，仅需 \$1 即可获得美国实体手机号，注册各类海外服务利器。
 
 - **24 Best Free AI Tools 2026** ([ToolChase](https://toolchase.com/blog/free-ai-tools/)) — 整理 24 个真正免费的 AI 工具，无需信用卡，涵盖聊天、写作、设计、视频、编码等领域。
 

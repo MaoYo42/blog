@@ -44,7 +44,7 @@ cover: https://maoyo42.github.io/blog/img/cover/15.webp
 
 ### 💡 国产模型成本线继续下探：Step 5 Preview 单任务成本仅为同级 1/2.8
 
-Artificial Analysis 评测阶跃星辰 Step 5 Preview：Intelligence Index 得 **44 分**，与 Kimi K3（max）持平，略低于 GLM-5.3（max）与 Qwen3.8 Max 的 45 分；而每任务成本约 **$0.72**，约为同分数段模型（约 $2.00）的 1/2.8。叠加小米 MiMo-V2.6-Pro 以 46 分登顶开放权重榜，国产模型这一周在「同分更低成本」这条线上持续加码。
+Artificial Analysis 评测阶跃星辰 Step 5 Preview：Intelligence Index 得 **44 分**，与 Kimi K3（max）持平，略低于 GLM-5.3（max）与 Qwen3.8 Max 的 45 分；而每任务成本约 **\$0.72**，约为同分数段模型（约 \$2.00）的 1/2.8。叠加小米 MiMo-V2.6-Pro 以 46 分登顶开放权重榜，国产模型这一周在「同分更低成本」这条线上持续加码。
 
 为什么重要：当分数进入同一区间，每任务成本就成了 Agent 架构设计的实际约束。对长链条、高频调用的场景，1/2.8 的差距直接决定项目能否跑正。
 
@@ -54,7 +54,7 @@ Artificial Analysis 评测阶跃星辰 Step 5 Preview：Intelligence Index 得 *
 
 ### 🧠 OpenAI 发布 GPT-6 Sol 与 Luna：价格比 GPT-5.6 促销价再低 50%
 
-OpenAI 发布 GPT-6 系列两款新模型。**GPT-6 Sol** 定价每百万 token 输入 $2、输出 $10，**GPT-6 Luna** 为输入 $0.10、输出 $0.50，均为 GPT-5.6 促销定价的一半（Sol 由 $4/$20 降至 $2/$10，Luna 由 $0.20/$1.20 降至 $0.10/$0.50）。两款模型基于 GPT-6 Astra 的训练方法，官方称通过提升缓存与推理效率降低成本，把大部分能力带进更快、更便宜、能承担大规模工作负载的形态。即日起向 Plus、Pro、Business、Enterprise、Edu 用户推送，可在 ChatGPT Work 与 Codex 使用，并已上线 OpenRouter。
+OpenAI 发布 GPT-6 系列两款新模型。**GPT-6 Sol** 定价每百万 token 输入 \$2、输出 \$10，**GPT-6 Luna** 为输入 \$0.10、输出 \$0.50，均为 GPT-5.6 促销定价的一半（Sol 由 \$4/\$20 降至 \$2/\$10，Luna 由 \$0.20/\$1.20 降至 \$0.10/\$0.50）。两款模型基于 GPT-6 Astra 的训练方法，官方称通过提升缓存与推理效率降低成本，把大部分能力带进更快、更便宜、能承担大规模工作负载的形态。即日起向 Plus、Pro、Business、Enterprise、Edu 用户推送，可在 ChatGPT Work 与 Codex 使用，并已上线 OpenRouter。
 
 Artificial Analysis 的评测结论是「成本减半、智能指数与 GPT-5.6 持平，但各细分评测有升有降」——不是能力跃迁，而是同一能力带的成本重置。Sam Altman 则称以按任务定价衡量，Sol 与 Luna 在市场上没有可竞争的对手。
 
@@ -64,7 +64,7 @@ Artificial Analysis 的评测结论是「成本减半、智能指数与 GPT-5.6 
 
 ### 🧠 Anthropic 发布 Claude Opus 5.5：登顶智能指数 58 分，成本比 Opus 5 低 40%
 
-Anthropic 发布 Claude 5.5 系列首个模型 **Claude Opus 5.5**，官方称在多数任务上达到 Claude Fable 5.1 的水平，典型负载成本比 Opus 5 低 40%，提供 1M 上下文窗口。定价为每百万 token 输入 $4、输出 $20（比 Opus 5 低 20%），缓存读取降 60% 至 $0.20，输出速度提升超 30%；Fast mode 最高 2.5 倍速但 token 价格翻倍。
+Anthropic 发布 Claude 5.5 系列首个模型 **Claude Opus 5.5**，官方称在多数任务上达到 Claude Fable 5.1 的水平，典型负载成本比 Opus 5 低 40%，提供 1M 上下文窗口。定价为每百万 token 输入 \$4、输出 \$20（比 Opus 5 低 20%），缓存读取降 60% 至 \$0.20，输出速度提升超 30%；Fast mode 最高 2.5 倍速但 token 价格翻倍。
 
 Artificial Analysis 给出 **58 分**，是其测得的最高分，Terminal-Bench 4.0 上与 GPT-6 Astra 持平（59.6%）。Claude Code v2.1.280 同步把 claude-opus-5-5 设为默认 Opus 模型，并将 Pro 与 Team Standard 计划的默认模型从 Sonnet 改为 Opus。
 
@@ -124,7 +124,7 @@ Epoch AI 发布研究报告《The Plunging Price of Thought》，估算过去三
 
 ### 💡 顺带一提：Jev 1.13 在分类任务上以 1/13 延迟对标 Claude Opus 5
 
-OpenRouter 用 Banking77 测试集的 3,080 条客服语料对比 Jev 1.13 与 Claude Opus 5 的意图分类表现：Jev 准确率 81.0%，比 Opus 的 84.4% 低 3.3 个百分点，但中位延迟 175 ms 仅为 Opus（2,266 ms）的约 1/13，每千次请求成本 $0.11 对 $2.42（启用提示词缓存）。另一侧，OpenRouter 的 2026 嵌入模型选型指南核实目录共 37 个条目，覆盖 19 个模型的批量行为检查。
+OpenRouter 用 Banking77 测试集的 3,080 条客服语料对比 Jev 1.13 与 Claude Opus 5 的意图分类表现：Jev 准确率 81.0%，比 Opus 的 84.4% 低 3.3 个百分点，但中位延迟 175 ms 仅为 Opus（2,266 ms）的约 1/13，每千次请求成本 \$0.11 对 \$2.42（启用提示词缓存）。另一侧，OpenRouter 的 2026 嵌入模型选型指南核实目录共 37 个条目，覆盖 19 个模型的批量行为检查。
 
 为什么重要：3.3 个百分点的准确率差换 13 倍的延迟和 22 倍的成本，这类权衡在客服、路由、审核这类高频分类场景里几乎没有悬念。标题里的「前沿模型」并不总是对的答案。
 

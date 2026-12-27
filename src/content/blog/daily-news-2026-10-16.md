@@ -26,7 +26,7 @@ cover: https://maoyo42.github.io/blog/img/cover/17.webp
 
 ## 🧠 模型发布
 
-**Meta 开源 Muse Spark Open：816B 总参数、1M 上下文、原生多模态** — Meta Superintelligence Labs 发布开放权重模型 Muse Spark Open，总参数 816B、每 token 激活 42B，上下文窗口 1M token，支持图像、音频、文档输入，面向编码与长程智能体工作流，采用 Muse Model License 在 Hugging Face 开放。相比 8 月的 Muse Spark，这一版补上了安全后训练。更关键的是生态响应速度：vLLM 与 SGLang 提供 Day-0 推理支持（NVFP4 与 BF16 双权重格式），OpenRouter 定价输入 $1.25/M、输出 $4.25/M，Modal、Together AI 同日上线托管端点，Arena 也已把它接入 Agent Arena 待评分。一个 816B 的开源模型能在发布当天拥有完整推理与托管链路，说明开放权重阵营的工程协同已经相当成熟。（来源：[PyTorch Blog](https://pytorch.org/blog/muse-spark-open/)、[vLLM](https://vllm.ai/blog/2026-10-15-muse-spark-open)、[SGLang](https://www.lmsys.org/blog/2026-10-15-meta-muse-spark-open)）
+**Meta 开源 Muse Spark Open：816B 总参数、1M 上下文、原生多模态** — Meta Superintelligence Labs 发布开放权重模型 Muse Spark Open，总参数 816B、每 token 激活 42B，上下文窗口 1M token，支持图像、音频、文档输入，面向编码与长程智能体工作流，采用 Muse Model License 在 Hugging Face 开放。相比 8 月的 Muse Spark，这一版补上了安全后训练。更关键的是生态响应速度：vLLM 与 SGLang 提供 Day-0 推理支持（NVFP4 与 BF16 双权重格式），OpenRouter 定价输入 \$1.25/M、输出 \$4.25/M，Modal、Together AI 同日上线托管端点，Arena 也已把它接入 Agent Arena 待评分。一个 816B 的开源模型能在发布当天拥有完整推理与托管链路，说明开放权重阵营的工程协同已经相当成熟。（来源：[PyTorch Blog](https://pytorch.org/blog/muse-spark-open/)、[vLLM](https://vllm.ai/blog/2026-10-15-muse-spark-open)、[SGLang](https://www.lmsys.org/blog/2026-10-15-meta-muse-spark-open)）
 
 **Apple 演示在 Mac Studio 集群本地跑 816B 模型** — Apple 机器学习团队公布用新版 MLX（v0.30.1 起）配合 macOS 26.2 的 RDMA over Thunderbolt 驱动，在 Mac Studio 集群上本地运行 Muse Spark Open 这类近万亿参数模型。这等于给开源大模型提供了一条不依赖数据中心的私有化推理路径，对隐私敏感的本地部署场景意义不小。（来源：[Apple ML Research](https://machinelearning.apple.com/research/mlx-distributed-inference)）
 
@@ -34,9 +34,9 @@ cover: https://maoyo42.github.io/blog/img/cover/17.webp
 
 **微软披露 MAI-Base-2 预训练：2.8T 参数 MoE，FLOPs 效率高出 DeepSeek-V4-Pro-Base 4.2–12.3 倍** — Microsoft AI 宣布完成 MAI-Base-2 的预训练，这是一个 80B 激活、2.8T 总参数的 MoE 基础模型，在 held-out 评测中 BPB 低于所测全部开源权重模型，预训练 FLOPs 效率比 DeepSeek-V4-Pro-Base 高 4.2 至 12.3 倍。拿效率而非单纯拿分数对标，说明大厂竞争的焦点已经转到「训练经济学」。（来源：[Microsoft AI](https://microsoft.ai/news/frontier-pre-training-at-microsoft-ai/)）
 
-**Black Forest Labs 开源 FLUX 3 Image Klein（5.6B）** — 5.6B 参数的开放权重文生图模型，支持文生图、图像编辑与最多 10 张参考图的多参考生成，采用 FLUX Kommunity License，单张消费级 GPU 即可运行，发布首日进入 Diffusers 并支持边界框布局控制。同时 FLUX Video Upscale 把价格从 $0.59/s 砍到 $0.28/s，FLUX 3 Video 支持直接生成 4K。（来源：[BFL](https://bfl.ai/blog/flux-3-image-klein)、[HF Blog](https://huggingface.co/blog/flux-3)）
+**Black Forest Labs 开源 FLUX 3 Image Klein（5.6B）** — 5.6B 参数的开放权重文生图模型，支持文生图、图像编辑与最多 10 张参考图的多参考生成，采用 FLUX Kommunity License，单张消费级 GPU 即可运行，发布首日进入 Diffusers 并支持边界框布局控制。同时 FLUX Video Upscale 把价格从 \$0.59/s 砍到 \$0.28/s，FLUX 3 Video 支持直接生成 4K。（来源：[BFL](https://bfl.ai/blog/flux-3-image-klein)、[HF Blog](https://huggingface.co/blog/flux-3)）
 
-**Gemini 4 Argon 公布 ARC-AGI 成绩并向 Pro/Ultra 订阅者开放** — ARC Prize 公布 Gemini 4 Argon 在 ARC-AGI (Verified) 的评测：ARC-AGI-3 用 provider adapter harness 得 97.5%（成本 $4.8K），标准 harness 仅 49.8%；ARC-AGI-2 得 91.3%（$0.32/任务），ARC-AGI-1 得 98.5%（$0.16/任务）。同一模型换 harness 就有近 48 个百分点的落差，评测脚手架本身正在成为变量。Google 同时宣布该模型面向全球 Google AI Pro 与 Ultra 订阅者开放。（来源：[ARC Prize](https://x.com/arcprize/status/2110768288523251762)、[Gemini](https://x.com/GeminiApp/status/2110491358498865638)）
+**Gemini 4 Argon 公布 ARC-AGI 成绩并向 Pro/Ultra 订阅者开放** — ARC Prize 公布 Gemini 4 Argon 在 ARC-AGI (Verified) 的评测：ARC-AGI-3 用 provider adapter harness 得 97.5%（成本 \$4.8K），标准 harness 仅 49.8%；ARC-AGI-2 得 91.3%（\$0.32/任务），ARC-AGI-1 得 98.5%（\$0.16/任务）。同一模型换 harness 就有近 48 个百分点的落差，评测脚手架本身正在成为变量。Google 同时宣布该模型面向全球 Google AI Pro 与 Ultra 订阅者开放。（来源：[ARC Prize](https://x.com/arcprize/status/2110768288523251762)、[Gemini](https://x.com/GeminiApp/status/2110491358498865638)）
 
 **Musk 称 Grok Voice 3.0 登顶语音模型评测** — Musk 引用 Artificial Analysis 数据称 Grok Voice 3.0 以 86.9 分登顶 Speech to Speech Index，领先 GPT-Live-1（Astra, medium）的 83.2 与 Gemini 3.8 Live 的 82.6，较 Grok Voice 2.0 提升 5.6 分。（来源：[Musk](https://x.com/elonmusk/status/2110483960312799675)）
 
@@ -58,7 +58,7 @@ cover: https://maoyo42.github.io/blog/img/cover/17.webp
 
 **ChatGPT 为 Chrome 用户加入标签页读取与控制能力** — OpenAI 把 computer use 能力装进 Chrome：聊天模式下 ChatGPT 可查看并汇总用户打开的标签页；工作模式下能直接控制标签页执行操作，包括发消息、填表单、下载文件、整理与分组标签页。浏览器是个人数据最密集的地方，这也是权限模型最需要被审视的一次扩张。（来源：[ChatGPT](https://x.com/ChatGPT/status/2110823738531037651)）
 
-**Claude Opus 5.5 fast mode 结束研究预览并移除等待名单** — 速度最高提升 2.5 倍，定价 $8 / $40 per million tokens，已登陆 Microsoft Foundry（Azure 托管），Google Cloud 即将支持；Claude Code 中的 fast mode 保持原样，消耗额外 usage credits。同日 Claude Code Review 也正式向 Team 与 Enterprise 组织开放。（来源：[Claude Devs](https://x.com/ClaudeDevs/status/2110825294655562048)、[Anthropic](https://claude.com/blog/code-review-is-now-generally-available)）
+**Claude Opus 5.5 fast mode 结束研究预览并移除等待名单** — 速度最高提升 2.5 倍，定价 \$8 / \$40 per million tokens，已登陆 Microsoft Foundry（Azure 托管），Google Cloud 即将支持；Claude Code 中的 fast mode 保持原样，消耗额外 usage credits。同日 Claude Code Review 也正式向 Team 与 Enterprise 组织开放。（来源：[Claude Devs](https://x.com/ClaudeDevs/status/2110825294655562048)、[Anthropic](https://claude.com/blog/code-review-is-now-generally-available)）
 
 **Perplexity 开源沙箱平台 SPACE** — CEO Aravind Srinivas 宣布开源为 Perplexity Computer 全部沙箱能力提供支撑的 SPACE，仓库已公开。他的说法很直接：沙箱本身是 commodity，但在生产流量下服务数百万沙箱、为企业与消费者扩展 Agent，细节极多，开源是为了把这块基础设施交回生态。（来源：[GitHub](https://github.com/perplexityai/space)）
 

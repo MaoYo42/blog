@@ -42,7 +42,7 @@ cover: https://maoyo42.github.io/blog/img/cover/15.webp
 
 ## 🌍 国际 AI 大模型动态
 
-**🧠 Google 发布 Gemini 3.6 Flash / 3.5 Flash-Lite / 3.5 Flash Cyber 三款新模型，开始预训练 Gemini 4** — Google DeepMind 发布三款新模型：Gemini 3.6 Flash 在编码和多模态性能上显著提升，token 用量降低 17%；3.5 Flash-Lite 主打极致成本效益（$0.30/$2.50 每 M tokens）；3.5 Flash Cyber 专为网络安全漏洞修复微调，仅限政府及可信合作伙伴使用。同时 Google 已开始预训练 Gemini 4。Harvey 和 Hebbia 已成为首批企业客户。**为什么重要**：Google 在 Gemini 3.5 Pro 一再延迟的情况下，通过细化产品层级（高性能/低成本/安全专用）巩固生态位，同时披露 Gemini 4 预训练以稳住市场信心。 [AI HOT](https://aihot.virxact.com/daily/2026-07-22) · [TechCrunch](https://techcrunch.com/2026/07/21/google-releases-three-new-gemini-models-but-no-3-5-pro) · [9to5Google](https://9to5google.com/2026/07/21/gemini-3-6-flash-launch/)
+**🧠 Google 发布 Gemini 3.6 Flash / 3.5 Flash-Lite / 3.5 Flash Cyber 三款新模型，开始预训练 Gemini 4** — Google DeepMind 发布三款新模型：Gemini 3.6 Flash 在编码和多模态性能上显著提升，token 用量降低 17%；3.5 Flash-Lite 主打极致成本效益（\$0.30/\$2.50 每 M tokens）；3.5 Flash Cyber 专为网络安全漏洞修复微调，仅限政府及可信合作伙伴使用。同时 Google 已开始预训练 Gemini 4。Harvey 和 Hebbia 已成为首批企业客户。**为什么重要**：Google 在 Gemini 3.5 Pro 一再延迟的情况下，通过细化产品层级（高性能/低成本/安全专用）巩固生态位，同时披露 Gemini 4 预训练以稳住市场信心。 [AI HOT](https://aihot.virxact.com/daily/2026-07-22) · [TechCrunch](https://techcrunch.com/2026/07/21/google-releases-three-new-gemini-models-but-no-3-5-pro) · [9to5Google](https://9to5google.com/2026/07/21/gemini-3-6-flash-launch/)
 
 **🧠 Microsoft 与 Mistral 签署数十亿欧元 EU AI 数据中心协议** — Microsoft 与 Mistral 宣布扩大战略合作伙伴关系，联合投资数十亿欧元，在欧洲部署基于 Nvidia Vera Rubin 系统的 GPU 数据中心。Mistral Medium 3.5 和 Mistral OCR 4 将被添加到 Microsoft Foundry 平台。**为什么重要**：这是目前最大规模的 AI 跨国基础设施合作之一，Mistral 借助微软的算力和渠道获得对抗 OpenAI/Anthropic 的弹药，而微软则在国内监管趋严的背景下增加了非 OpenAI 的第二供应商。 [AI Weekly](https://aiweekly.co/alerts/microsoft-expands-mistral-deal-eu-gpus-and-foundry-models)
 

@@ -92,7 +92,7 @@ cover: https://maoyo42.github.io/blog/img/cover/1.webp
 
 - **Google Gemini 免费层级** — Gemini 2.0 Flash 每分钟 60 次请求，支持文本+图像+音频理解，个人项目免费使用。
 
-- **AWS $200 免费额度** — Claude Code + AWS 新用户注册即送 $200，可用 Opus 4.6 等顶级模型。
+- **AWS \$200 免费额度** — Claude Code + AWS 新用户注册即送 \$200，可用 Opus 4.6 等顶级模型。
 
 - **腾讯云免费试用 3 个月** — 轻量 2 核 2G 云服务器，新用户可免费试用 3 个月，适合建站和开发。
 

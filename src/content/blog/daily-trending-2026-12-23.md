@@ -50,7 +50,7 @@ cover: https://maoyo42.github.io/blog/img/cover/1.webp
 
 - **Epic 假日神秘游戏**：北京时间 12 月 24 日 00:00（Epic 口径 12-23 10:00 AM CT）解锁下一款神秘游戏，24 小时一轮，活动持续到 2027 年 1 月 7 日。领取需登录账号，入库永久保留。
 - **《Dungeon Clawler》**：Epic 限免，截至北京时间 12 月 24 日 00:00 —— 也就是今天之内必须领掉。
-- **《Bunnyhop》**（原价 $4.99）、**《Courier of the Dead》**（原价 $6.99）、**《Wondering Heart》**（原价 $4.99）：Epic 免费中，分别到 12 月 31 日、1 月 3 日、1 月 8 日。
+- **《Bunnyhop》**（原价 \$4.99）、**《Courier of the Dead》**（原价 \$6.99）、**《Wondering Heart》**（原价 \$4.99）：Epic 免费中，分别到 12 月 31 日、1 月 3 日、1 月 8 日。
 - **Epic 假日大促 Epic Extras**（12-10 至 1-07）：Discord Nitro 一个月（新用户及回归用户）、Arknights: Endfield 礼包、Fall Guys 冰淇淋装扮等，在各游戏商店页内领取。
 
 昨天在 0 元档的《我在地府打麻将》已于今日 00:00 截止，这个窗口换成了《Dungeon Clawler》。

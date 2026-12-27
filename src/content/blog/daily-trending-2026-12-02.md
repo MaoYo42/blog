@@ -49,9 +49,9 @@ cover: https://maoyo42.github.io/blog/img/cover/1.webp
 
 ## 🎁 今日福利羊毛
 
-- **Epic《Bread and Fred（面包和年糕）》** — 原价 $14.99，免费保留至 **12 月 3 日 16:00 UTC**（即 12 月 4 日 00:00 CST）。双人合作平台跳跃，一根绳子拴住两只企鹅爬山，支持中文。今晚就是最后窗口。
-- **Epic《Strange Antiquities》** — 原价 $17.99，《Strange Horticulture》续作，识别神秘器物解谜。**12 月 3 日 16:00 UTC 起**免费，至 12 月 10 日 16:00 UTC，领取后永久保留。
-- **Epic《Firestone – Idle Clicker》礼包** — 游戏本体免费，活动期内登录可领标称价值 $100 的礼包（皮肤／宝箱／200 宝石），需新号打到第 15 关，同样 12 月 3 日 16:00 UTC 截止。
+- **Epic《Bread and Fred（面包和年糕）》** — 原价 \$14.99，免费保留至 **12 月 3 日 16:00 UTC**（即 12 月 4 日 00:00 CST）。双人合作平台跳跃，一根绳子拴住两只企鹅爬山，支持中文。今晚就是最后窗口。
+- **Epic《Strange Antiquities》** — 原价 \$17.99，《Strange Horticulture》续作，识别神秘器物解谜。**12 月 3 日 16:00 UTC 起**免费，至 12 月 10 日 16:00 UTC，领取后永久保留。
+- **Epic《Firestone – Idle Clicker》礼包** — 游戏本体免费，活动期内登录可领标称价值 \$100 的礼包（皮肤／宝箱／200 宝石），需新号打到第 15 关，同样 12 月 3 日 16:00 UTC 截止。
 - **《A Tiny Sticker Tale》手机端** — Epic 移动端限免，Android／iOS 均可领。
 
 ## 📝 一句话总结

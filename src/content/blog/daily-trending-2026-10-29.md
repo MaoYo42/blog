@@ -43,7 +43,7 @@ cover: https://maoyo42.github.io/blog/img/cover/9.webp
 **Linux.do 今日热门**
 
 - 【OPUS 公益站】OPUS5 & 5.5 又放出 400 个注册码，签到给额度（234 帖 / 233 赞）
-- 【富可敌国】InitAPI 开业：注册回帖送 $10、加群再送 $5，DeepSeek-V4.1-Flash 破甲 0.4x（839 帖）
+- 【富可敌国】InitAPI 开业：注册回帖送 \$10、加群再送 \$5，DeepSeek-V4.1-Flash 破甲 0.4x（839 帖）
 - 铁公鸡拔毛！OpenAI 发福利了（34 帖 / 39 赞）
 - Gemini Carbon AA 已出分，谷歌再次拿到 SOTA（13 帖）
 - Cursor 里面能用 deepseek1017 了（10 帖）
@@ -66,7 +66,7 @@ cover: https://maoyo42.github.io/blog/img/cover/9.webp
 **社区羊毛**
 
 - **OPUS5/5.5 公益站**：400 个注册码限量放送，签到即给额度，手快有手慢无（来源：Linux.do 热门帖）。
-- **InitAPI 开业活动**：注册回帖送 $10、加群再送 $5，主打 DeepSeek-V4.1-Flash 低倍率（0.4x / 低价版 0.1x）。
+- **InitAPI 开业活动**：注册回帖送 \$10、加群再送 \$5，主打 DeepSeek-V4.1-Flash 低倍率（0.4x / 低价版 0.1x）。
 - **OpenAI 官方福利帖**：Linux.do 有"铁公鸡拔毛"讨论帖，具体额度与领取方式以官方页面为准，未逐项实测。
 
 > 提醒：第三方公益站的注册码与 API 额度属于社区自发分享，稳定性与数据安全均无保证，别在上面绑支付方式或跑敏感数据。

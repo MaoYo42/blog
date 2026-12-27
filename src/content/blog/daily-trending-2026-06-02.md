@@ -65,10 +65,10 @@ cover: https://maoyo42.github.io/blog/img/cover/1.webp
 
 ### 🎁 今日福利羊毛
 
-- **Claude for Open Source 计划** — Anthropic 面向开源维护者提供 6 个月免费 Claude Max 20x（价值 $1,200），共 10,000 个名额。符合条件的开源项目维护者可直接申请。
-- **Google Cloud 免费层** — 新用户 $300 美金赠金（90 天有效），外加多项 AI API、Compute Engine 月度免费额度。
+- **Claude for Open Source 计划** — Anthropic 面向开源维护者提供 6 个月免费 Claude Max 20x（价值 \$1,200），共 10,000 个名额。符合条件的开源项目维护者可直接申请。
+- **Google Cloud 免费层** — 新用户 \$300 美金赠金（90 天有效），外加多项 AI API、Compute Engine 月度免费额度。
 - **BazaarLink 免费 LLM API** — 无需信用卡注册即可使用的 OpenAI 兼容 API，auto:free 模型自动路由到当前可用的免费模型。
-- **IBM Cloud 免费层** — $2,500 赠金，可试用 PowerVS 和支持服务 90 天。
+- **IBM Cloud 免费层** — \$2,500 赠金，可试用 PowerVS 和支持服务 90 天。
 - **AI WhatsApp 自动化免费方案** — 结合 Meta 免费对话层 + Google Cloud 免费额度 + 免费 AI 模型，可搭建零成本的 WhatsApp 自动回复系统，免费用到 2026 年 6 月之后。
 
 ### 📝 一句话总结

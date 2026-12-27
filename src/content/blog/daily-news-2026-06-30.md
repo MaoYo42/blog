@@ -20,7 +20,7 @@ cover: https://maoyo42.github.io/blog/img/cover/5.webp
 
 - **美团 Owl Alpha 成为 OpenRouter 最流行模型** — 1.6 万亿参数 MoE 模型 Owl Alpha 累计消耗 10 万亿 tokens，性能达 Gemini/Opus 4.6 级别。该模型完全在 5 万块国产 ASIC 上训练，上线后每日调用量全球 Top 3，在 Hermes Agent 排名第一。该模型即将退役，后续版本待公布。
 
-- **X（Twitter）推出 hosted X MCP** — X 官方发布 hosted X MCP 服务，AI 智能体可通过 MCP 协议直接调用 X API 获取实时信息，支持 Grok、Cursor 等工具。定价低至每次调用 $0.01，拉取近三天书签仅花 $0.1。
+- **X（Twitter）推出 hosted X MCP** — X 官方发布 hosted X MCP 服务，AI 智能体可通过 MCP 协议直接调用 X API 获取实时信息，支持 Grok、Cursor 等工具。定价低至每次调用 \$0.01，拉取近三天书签仅花 \$0.1。
 
 - **Claude 在 Microsoft Foundry 正式可用** — Claude 模型现已在 Azure 环境的 Microsoft Foundry 上可用，首批提供 Claude Opus 4.8 和 Claude Haiku 4.5，运行在 NVIDIA GB300 GPU 上，支持提示缓存和扩展思考。Azure Enterprise Agreement 客户可将 Claude 用量计入承诺消费。
 

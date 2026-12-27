@@ -24,7 +24,7 @@ cover: https://maoyo42.github.io/blog/img/cover/5.webp
 
 - **Grok 4.5 进入私人 Beta 测试** — xAI 宣布 Grok 4.5 在 SpaceX 和 Tesla 内部进入私人测试阶段，基于 1.5T 参数 V9 基础模型，融入了 Cursor 编码数据进行补充训练。早期评测显示性能接近甚至超越 Claude Opus。
 
-- **Fable 5 免费窗口即将关闭** — Anthropic 的 Fable 5 免费使用窗口将于 7 月 8 日结束，之后将转为按 credit 计费（$10/$50 每百万 token）。
+- **Fable 5 免费窗口即将关闭** — Anthropic 的 Fable 5 免费使用窗口将于 7 月 8 日结束，之后将转为按 credit 计费（\$10/\$50 每百万 token）。
 
 ### 🔧 科技产品与行业
 

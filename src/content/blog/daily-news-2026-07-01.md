@@ -20,11 +20,11 @@ cover: https://maoyo42.github.io/blog/img/cover/5.webp
 
 ### 🤖 AI 大模型动态
 
-- **Claude Sonnet 5 正式发布** — Anthropic 推出最新 Sonnet 模型，具备计划、浏览器和终端工具使用能力，可自主运行。性能接近 Opus 4.8，定价更低：截至 8 月 31 日优惠价输入 $2/百万 token、输出 $10/百万 token。相比 Sonnet 4.6，在推理、工具使用、编程和知识工作方面大幅提升。安全评估显示不良行为率更低，幻觉和谄媚减少。即日起已上线所有套餐及 Claude Code、Claude Desktop。
+- **Claude Sonnet 5 正式发布** — Anthropic 推出最新 Sonnet 模型，具备计划、浏览器和终端工具使用能力，可自主运行。性能接近 Opus 4.8，定价更低：截至 8 月 31 日优惠价输入 \$2/百万 token、输出 \$10/百万 token。相比 Sonnet 4.6，在推理、工具使用、编程和知识工作方面大幅提升。安全评估显示不良行为率更低，幻觉和谄媚减少。即日起已上线所有套餐及 Claude Code、Claude Desktop。
 
-- **Google DeepMind 发布 Nano Banana 2 Lite 和 Gemini Omni Flash** — Nano Banana 2 Lite（gemini-3.1-flash-lite-image）是该系列速度最快、成本最低的图像模型，文本到图像输出仅需 4 秒，每 1K 分辨率图像成本 $0.034。同步推出的 Gemini Omni Flash 支持高画质视频生成与对话式编辑，视频输出定价 $0.10/秒，面向开发者开放 API。
+- **Google DeepMind 发布 Nano Banana 2 Lite 和 Gemini Omni Flash** — Nano Banana 2 Lite（gemini-3.1-flash-lite-image）是该系列速度最快、成本最低的图像模型，文本到图像输出仅需 4 秒，每 1K 分辨率图像成本 \$0.034。同步推出的 Gemini Omni Flash 支持高画质视频生成与对话式编辑，视频输出定价 \$0.10/秒，面向开发者开放 API。
 
-- **美团 LongCat-2.0 发布** — 美团 LongCat 推出旗舰模型 LongCat-2.0，采用 1.6T 参数 MoE 架构（约 48B 活跃参数），原生支持 1M 上下文窗口。定价：Input Cache $0.015/1M tokens、Input $0.75/1M tokens、Output $2.95/1M tokens。专为 Agentic Coding 设计，包含 LSA 稀疏注意力、Zero-Compute Experts 动态激活和 MOPD 三组任务门控路由等创新技术。
+- **美团 LongCat-2.0 发布** — 美团 LongCat 推出旗舰模型 LongCat-2.0，采用 1.6T 参数 MoE 架构（约 48B 活跃参数），原生支持 1M 上下文窗口。定价：Input Cache \$0.015/1M tokens、Input \$0.75/1M tokens、Output \$2.95/1M tokens。专为 Agentic Coding 设计，包含 LSA 稀疏注意力、Zero-Compute Experts 动态激活和 MOPD 三组任务门控路由等创新技术。
 
 - **Claude Fable 5 全球恢复上线** — Anthropic 宣布 Claude Fable 5 于 7 月 1 日全球恢复上线，同时联合 Amazon、Microsoft、Google 等 Glasswing 合作伙伴推出行业级越狱严重性评分框架。
 
@@ -34,7 +34,7 @@ cover: https://maoyo42.github.io/blog/img/cover/5.webp
 
 ### 🔧 科技产品与行业
 
-- **X（Twitter）推出 hosted X MCP** — X 官方推出 hosted X MCP，AI 智能体可通过 MCP 协议直接调用 X API 获取实时信息，支持 Grok、Cursor 等工具。用户注册 X API 后按量付费，个人优惠价每次调用 $0.01，已有用户实测拉取近三天书签仅花 $0.1。
+- **X（Twitter）推出 hosted X MCP** — X 官方推出 hosted X MCP，AI 智能体可通过 MCP 协议直接调用 X API 获取实时信息，支持 Grok、Cursor 等工具。用户注册 X API 后按量付费，个人优惠价每次调用 \$0.01，已有用户实测拉取近三天书签仅花 \$0.1。
 
 - **Acti 将 AI 智能体直接放入手机键盘** — 新加坡初创公司 Acti 发布基于 Google Gemini 的智能体键盘，代替用户执行应用内操作。核心功能 Skills 允许自然语言创建快捷方式。获 530 万美元种子轮融资，已开放下载。
 

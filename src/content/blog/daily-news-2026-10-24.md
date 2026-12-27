@@ -27,7 +27,7 @@ cover: https://maoyo42.github.io/blog/img/cover/4.webp
 
 ### 🧠 Kimi K3.1 Pro：3T 级开放权重，价格对半砍
 
-月之暗面发布 Kimi K3.1 系列首个模型 Kimi K3.1 Pro，参数规模 2.8T 至 3T（口径因来源而异），上下文窗口 100 万 token，完整模型权重预计 11 月 4 日前开放。同步推出 Kimi K3.1 Pro Highspeed 版本，输出速度约 2 到 3 倍，价格翻倍。API 定价为输入每百万 token 13 元、输出 68 元，相比 K3 基本砍半。第三方评测机构 Artificial Analysis 给出的智能指数为 55 分、全球第 4，较 Kimi K3 提升 11 分，仅次于 Claude Opus 5.5、Claude Sonnet 5.5 和 Muse Wonder Full。同一天，Kimi K3.1 Pro 上线 OpenRouter，定价 $2/M 输入、$10/M 输出，定位为面向长程编码和智能体任务的 1M 上下文多模态开源权重模型。
+月之暗面发布 Kimi K3.1 系列首个模型 Kimi K3.1 Pro，参数规模 2.8T 至 3T（口径因来源而异），上下文窗口 100 万 token，完整模型权重预计 11 月 4 日前开放。同步推出 Kimi K3.1 Pro Highspeed 版本，输出速度约 2 到 3 倍，价格翻倍。API 定价为输入每百万 token 13 元、输出 68 元，相比 K3 基本砍半。第三方评测机构 Artificial Analysis 给出的智能指数为 55 分、全球第 4，较 Kimi K3 提升 11 分，仅次于 Claude Opus 5.5、Claude Sonnet 5.5 和 Muse Wonder Full。同一天，Kimi K3.1 Pro 上线 OpenRouter，定价 \$2/M 输入、\$10/M 输出，定位为面向长程编码和智能体任务的 1M 上下文多模态开源权重模型。
 
 这条消息的分量不在跑分，在于三个数字同时成立：**3T 级参数、100 万上下文、开放权重**。参数决定能力上限，上下文决定它能吃下多长的代码库或文档，而「开放权重」决定别人能不能在自己的机房里跑它、量化它、改它。三者叠在一起，等于把「国产旗舰只能通过 API 用」这条默认前提掀了。
 

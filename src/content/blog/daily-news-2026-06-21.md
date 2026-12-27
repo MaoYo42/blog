@@ -26,7 +26,7 @@ cover: https://maoyo42.github.io/blog/img/cover/5.webp
 
 - **微软成全球最大 AI 中间商：双向转售 GPT 与 DeepSeek** — 彭博社报道，微软既将 ChatGPT 卖给中国企业，也反向将 DeepSeek 模型（R1 和 V4）提供给西方客户，构建起跨中美 AI 模型的双向贸易网络。此前消息称微软考虑用 DeepSeek V4 替代部分 OpenAI/Anthropic 模型以降低成本。
 
-- **Google Gemini 3.5 Pro 距 6 月截止日仅剩 9 天** — Sundar Pichai 在 Google I/O 承诺 6 月全面上线，但 Gemini 3.5 Pro 目前仍仅限 Vertex AI 企业预览，未进入公众版、AI Studio 或通用 API。规格包括 2M token 上下文、Deep Think 推理模式、前沿多模态能力。定价传闻约 $15/M 输入 token、$60/M 输出 token。
+- **Google Gemini 3.5 Pro 距 6 月截止日仅剩 9 天** — Sundar Pichai 在 Google I/O 承诺 6 月全面上线，但 Gemini 3.5 Pro 目前仍仅限 Vertex AI 企业预览，未进入公众版、AI Studio 或通用 API。规格包括 2M token 上下文、Deep Think 推理模式、前沿多模态能力。定价传闻约 \$15/M 输入 token、\$60/M 输出 token。
 
 - **OpenAI 通过强化学习实现持久的对齐泛化** — OpenAI 发布新成果，通过 RL 在真实对话场景训练模型展现诚实、元认知透明与可纠正性。训练后在数十项独立对齐评测上均表现提升，且难以被对抗性提示导向有害行为。
 

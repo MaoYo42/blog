@@ -20,7 +20,7 @@ cover: https://maoyo42.github.io/blog/img/cover/5.webp
 
 - **GitHub 开源 Spec Kit 工具包** — 旨在解决"vibe coding"最大弱点的开源项目正式发布。Spec Kit 将流程从"让 AI 直接构建"改为"先写产品规范，再让 AI 根据规范实现"，通过定义产品功能、澄清差距、制订技术计划、分解任务，最终让 agent 执行。规范成为可执行的开发合约，已支持 Copilot、Claude Code、Codex、Gemini、Cursor、Qwen 等 30+ agent 集成，项目上线即获 109K+ 星标。
 
-- **MiniMax M3 代码审计能力亮眼** — 对 Claude Opus 4.8 和 MiniMax M3 进行相同代码审计测试：同一代码库、同一提示词，预先植入 17 个已知 bug。结果 M3 以仅 $0.07 的成本抓到 13 个 bug，而最便宜的 Claude 运行同样抓到 13 个，花费 $1.30。MiniMax 在 X 上分享了这一对比结果，引发了业界对高性价比代码审计模型的热议。
+- **MiniMax M3 代码审计能力亮眼** — 对 Claude Opus 4.8 和 MiniMax M3 进行相同代码审计测试：同一代码库、同一提示词，预先植入 17 个已知 bug。结果 M3 以仅 \$0.07 的成本抓到 13 个 bug，而最便宜的 Claude 运行同样抓到 13 个，花费 \$1.30。MiniMax 在 X 上分享了这一对比结果，引发了业界对高性价比代码审计模型的热议。
 
 - **GPT-5.5 与 Opus 4.8 设计能力对比** — 开发者宝玉通过基于 Cursor 浏览器的 baoyu-design Skill 对比了两款模型的设计生成能力，认为 Opus 4.8 的设计效果明显优于 GPT-5.5。该工具通过描述屏幕需求即可生成精良 HTML，并支持点击预览元素直接修改，推荐搭配 Opus 4.8 使用。
 

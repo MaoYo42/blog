@@ -28,7 +28,7 @@ cover: https://maoyo42.github.io/blog/img/cover/5.webp
 
 ## 🧠 模型发布与开源
 
-**Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型** — 月之暗面上线了 Kimi K3.2 Flash，这是其首个 Flash 系列模型，主打快速与低成本，面向编码、推理和智能体任务。规格上支持 1M 上下文，原生接受图像与视频输入，定价为 $0.30/M input、$1.20/M output。对开发者来说，这意味着 Moonshot 的旗舰能力有了一个可以大量调用的便宜档位，长上下文的多模态 agent 任务成本被压到与开源托管模型同一量级（[OpenRouter](https://x.com/OpenRouter/status/2136474367517507698)）。
+**Kimi K3.2 Flash 上线 OpenRouter：Moonshot 首个 Flash 模型** — 月之暗面上线了 Kimi K3.2 Flash，这是其首个 Flash 系列模型，主打快速与低成本，面向编码、推理和智能体任务。规格上支持 1M 上下文，原生接受图像与视频输入，定价为 \$0.30/M input、\$1.20/M output。对开发者来说，这意味着 Moonshot 的旗舰能力有了一个可以大量调用的便宜档位，长上下文的多模态 agent 任务成本被压到与开源托管模型同一量级（[OpenRouter](https://x.com/OpenRouter/status/2136474367517507698)）。
 
 **蚂蚁百灵开源 Ling-3.3-flash：1M Token 上下文，智能指数 30 → 41** — 蚂蚁百灵正式发布并开源多模态模型 Ling-3.3-flash，支持原生 1M Token 上下文，总参数约 560B、激活参数约 25B。官方给出的智能指数从上一代的 30 提升到 41。MoE + 稀疏激活的路线让它在超长上下文下仍能保持可接受的推理成本，开源权重也让它成为国内私有化部署的一个现实选项（[蚂蚁百灵开发者博客](https://developer.ant-ling.com/zh-CN/blogs/ling-3.3-flash)）。
 

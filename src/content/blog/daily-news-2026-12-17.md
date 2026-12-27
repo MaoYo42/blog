@@ -34,17 +34,17 @@ cover: https://maoyo42.github.io/blog/img/cover/16.webp
 
 ## 🎬 Meta 发布 Muse Video 2 与 Muse Image 2
 
-**发生了什么**：Meta 于 12 月 16 日发布 Muse Video 2（视频）与 Muse Image 2（图像）生成模型，支持在 Muse 应用内、通过 Agent 或 API 调用。定价为 Muse Video 2 每秒钟输入与输出视频 $0.08，Muse Image 2 每张 $0.01（research.meta.ai/blog/muse-video2-and-image2）。
+**发生了什么**：Meta 于 12 月 16 日发布 Muse Video 2（视频）与 Muse Image 2（图像）生成模型，支持在 Muse 应用内、通过 Agent 或 API 调用。定价为 Muse Video 2 每秒钟输入与输出视频 \$0.08，Muse Image 2 每张 \$0.01（research.meta.ai/blog/muse-video2-and-image2）。
 
-**为什么重要**：$0.08/秒意味着 10 秒视频约 $0.8，1 分钟不到 $5。这已接近「批量生成、批量丢弃」的门槛，而不是按条精打细算的演示品。Meta 同时给 API 和 Agent 入口，说明它要的是开发者侧的调用量，不只是社交信息流里的生成按钮。
+**为什么重要**：\$0.08/秒意味着 10 秒视频约 \$0.8，1 分钟不到 \$5。这已接近「批量生成、批量丢弃」的门槛，而不是按条精打细算的演示品。Meta 同时给 API 和 Agent 入口，说明它要的是开发者侧的调用量，不只是社交信息流里的生成按钮。
 
 **影响**：视频生成的定价锚点被往下压。对做短视频批量生产、素材库和广告变体的团队，成本结构可能要重算；对国内视频模型（可灵、即梦等），海外的价格参照系又一次被拉低。参数与画质口径为 Meta 官方博客自述，未做第三方对比。
 
 ## 📈 GPT-6.3 Astra 在 ARC-AGI-3 Verified 上取得 100%
 
-**发生了什么**：ARC Prize 测试结果显示，GPT-6.3 Astra 在 ARC-AGI-3（Verified）的两个口径下分别为 100.0%（$12.9K，provider adapter）与 83.0%（$22.1K，standard）；ARC-AGI-2 为 95.8%（$0.66/任务），ARC-AGI-1 为 98.5%（$0.17/任务）。ARC Prize 称其以标准测试框架在 ARC-AGI-3 上取得 83.0% 的 SOTA 分数（X 转发 @arcprize）。
+**发生了什么**：ARC Prize 测试结果显示，GPT-6.3 Astra 在 ARC-AGI-3（Verified）的两个口径下分别为 100.0%（\$12.9K，provider adapter）与 83.0%（\$22.1K，standard）；ARC-AGI-2 为 95.8%（\$0.66/任务），ARC-AGI-1 为 98.5%（\$0.17/任务）。ARC Prize 称其以标准测试框架在 ARC-AGI-3 上取得 83.0% 的 SOTA 分数（X 转发 @arcprize）。
 
-**为什么重要**：ARC-AGI 一向被当作「样本效率与抽象推理」的试金石，从前代模型个位数到两位数分数是常态。这里真正值得看的是括号里的成本：100% 那一档 $12.9K、83% 那一档 $22.1K，同样一套题，不同 harness 的花费差出量级。分数与成本必须一起读。
+**为什么重要**：ARC-AGI 一向被当作「样本效率与抽象推理」的试金石，从前代模型个位数到两位数分数是常态。这里真正值得看的是括号里的成本：100% 那一档 \$12.9K、83% 那一档 \$22.1K，同样一套题，不同 harness 的花费差出量级。分数与成本必须一起读。
 
 **影响**：如果 83% 的 standard 口径站住，ARC-AGI-3 这一档基本被判为「已解决」，接下来可比的维度会转向单位任务成本与可靠性。注意这是第三方榜单与转发口径，具体 harness 配置、是否多次采样未披露，不要当作跨场景结论。
 

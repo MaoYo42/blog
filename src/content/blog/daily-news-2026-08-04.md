@@ -36,7 +36,7 @@ cover: https://maoyo42.github.io/blog/img/cover/7.webp
 
 ### 🔥 头条
 
-**💰 OpenAI 宣布 GPT-5.6 Luna 降价 80% 永久生效** — OpenAI 正式确认 GPT-5.6 系列最小模型 Luna 的 API 价格下调 80% 永久生效：输入降至 $0.20/百万 tokens、输出 $1.20/百万 tokens；Terra 同步降价 20%（$2/$12）；Sol 新增可选的 2.5 倍速 Fast 模式（成本 2 倍）。**为什么重要**：Luna 是当前调用量最大的轻量模型之一，降价 80% 意味着推理价格体系的"锚点"被大幅下移，同时确认降价不是促销而是长期策略，直接改变开发者的成本模型与选型逻辑。**影响**：Agent 类应用的单次调用成本显著下降，"模型编排 + 高频调用"的架构将更加经济；国产低价模型出海将面临 OpenAI 在轻量档的正面价格战。 [来源](https://x.com/thsottiaux/status/2084506501834829833) · [详解](https://explainx.ai/blog/openai-gpt-5-6-luna-terra-price-cuts-july-2026)
+**💰 OpenAI 宣布 GPT-5.6 Luna 降价 80% 永久生效** — OpenAI 正式确认 GPT-5.6 系列最小模型 Luna 的 API 价格下调 80% 永久生效：输入降至 \$0.20/百万 tokens、输出 \$1.20/百万 tokens；Terra 同步降价 20%（\$2/\$12）；Sol 新增可选的 2.5 倍速 Fast 模式（成本 2 倍）。**为什么重要**：Luna 是当前调用量最大的轻量模型之一，降价 80% 意味着推理价格体系的"锚点"被大幅下移，同时确认降价不是促销而是长期策略，直接改变开发者的成本模型与选型逻辑。**影响**：Agent 类应用的单次调用成本显著下降，"模型编排 + 高频调用"的架构将更加经济；国产低价模型出海将面临 OpenAI 在轻量档的正面价格战。 [来源](https://x.com/thsottiaux/status/2084506501834829833) · [详解](https://explainx.ai/blog/openai-gpt-5-6-luna-terra-price-cuts-july-2026)
 
 ### 🛠️ 产品与发布
 

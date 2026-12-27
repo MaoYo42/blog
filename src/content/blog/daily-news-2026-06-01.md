@@ -38,7 +38,7 @@ cover: https://maoyo42.github.io/blog/img/cover/5.webp
 
 - **OpenAI 发布生物防御 AI 工具 Rosalind** — 旨在帮助全球在生物防御领域抢占先机，利用 AI 技术加强生物威胁检测与应对能力。
 
-- **GitHub Copilot 改用 Token 计费，开发者强烈不满** — 6 月 1 日起，GitHub Copilot 所有套餐从固定订阅制转为 Token 计费。Copilot Pro 维持 $10/月但仅包含等值 $10 的 credits。开发者纷纷在 Reddit 和 X 上表达不满，称此举将大幅增加使用成本。
+- **GitHub Copilot 改用 Token 计费，开发者强烈不满** — 6 月 1 日起，GitHub Copilot 所有套餐从固定订阅制转为 Token 计费。Copilot Pro 维持 \$10/月但仅包含等值 \$10 的 credits。开发者纷纷在 Reddit 和 X 上表达不满，称此举将大幅增加使用成本。
 
 - **软银 750 亿欧元押注法国 AI 数据中心** — 软银集团宣布在法国投资高达 750 亿欧元（约 870 亿美元），建设 5GW 的 AI 数据中心容量。首期投入 450 亿欧元建设 3.1GW 容量，为欧洲最大的 AI 基础设施投资项目之一。
 

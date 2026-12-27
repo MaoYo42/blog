@@ -23,7 +23,7 @@ OpenAI 今日发布「Daybreak」系列工具，包括 GPT-5.5-Cyber 和 Codex S
 OpenAI 同时推出 GPT-5 Omni（此前已发布的旗舰模型），新增 Agentic API 使开发者能部署自主 AI 智能体，支持浏览网页、执行代码和控制应用程序。该模型在 GPQA 和 SWE-bench 上超越所有现有模型，强化了多模态（文本、图像、音频、视频推理）能力。
 
 ### Fable 5（Anthropic）信用窗口开放
-Anthropic Fable 5 今日起正式计费：输入 $10/百万 token，输出 $50/百万 token（约为 Opus 4.8 的两倍）。免费窗口已于 6 月 22 日关闭。与此同时，Anthropic 因美国出口管制指令暂停了 Fable 5 和 Mythos 5 的全球访问，正在与政府交涉恢复服务。
+Anthropic Fable 5 今日起正式计费：输入 \$10/百万 token，输出 \$50/百万 token（约为 Opus 4.8 的两倍）。免费窗口已于 6 月 22 日关闭。与此同时，Anthropic 因美国出口管制指令暂停了 Fable 5 和 Mythos 5 的全球访问，正在与政府交涉恢复服务。
 
 ### PP-OCRv6 发布
 PaddleOCR 发布 PP-OCRv6 通用 OCR 模型族，提供 tiny（1.5M）、small（7.7M）与 medium（34.5M）三级，支持 50 种语言。medium 版本检测 Hmean 达 86.2%，识别准确率 83.2%，较上一代显著提升。
@@ -36,7 +36,7 @@ Anthropic 发布 Claude Code 更新，新增 `claude mcp login/logout` CLI 认�
 ## 🔧 科技产品与行业
 
 ### SpaceX 签下 63 亿美元 Reflection AI 协议，Colossus 成全球最大 AI 云
-SpaceX 与 Nvidia 支持的 AI 公司 Reflection AI（估值 $250 亿，由前 DeepMind 研究员创立）签署协议，自 7 月起每月支付 $1.5 亿租用 GB300 芯片，直至 2029 年，总额达 $63 亿。SpaceX 因此累计承诺算力收入超 $800 亿（含 Anthropic 的 $525 亿和 Google 的 $386 亿）。不过 SPCX 股价今日大跌 10%，创 IPO 后最大单日跌幅，分析人士担心其算力合同中的 90 天退出条款使承诺收入实际仅为 $15 亿。
+SpaceX 与 Nvidia 支持的 AI 公司 Reflection AI（估值 \$250 亿，由前 DeepMind 研究员创立）签署协议，自 7 月起每月支付 \$1.5 亿租用 GB300 芯片，直至 2029 年，总额达 \$63 亿。SpaceX 因此累计承诺算力收入超 \$800 亿（含 Anthropic 的 \$525 亿和 Google 的 \$386 亿）。不过 SPCX 股价今日大跌 10%，创 IPO 后最大单日跌幅，分析人士担心其算力合同中的 90 天退出条款使承诺收入实际仅为 \$15 亿。
 
 ### Apple Vision Pro 2 定价 $1,999
 据报道 Apple 今日推出 Vision Pro 2，价格较初代减半。采用轻量化机身、专用空间计算芯片，并搭载名为「Pearl」的常开 AI 叠加层，可学习用户习惯提供主动上下文信息。（注：另有消息称可能推迟至 2028 年，信息待核实。）

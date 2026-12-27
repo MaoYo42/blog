@@ -47,7 +47,7 @@ Anthropic 的 Ado Kukic 介绍 Claude Code 新功能 advisor：用户指定一�
 为什么重要：这是把「复核」从人身上部分转移到另一个模型身上，且刻意限制在少数关键节点，避免每步都调用的成本爆炸。影响是智能体的自我纠错从单模型内省变成异构交叉验证；但两个模型共享同一段对话上下文，共同盲区依然存在，顾问并不是独立审计。来源：[Ado Kukic（X）](https://x.com/adocomplete/status/2129993310014222790) · [AIHOT 条目](https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh)
 
 **💰 OpenRouter 实测：同一批隐藏测试，DeepSeek 与 Claude 价差五十倍**
-OpenRouter 用 Claude Code 真实会话加一项账本编码任务做对比：10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。
+OpenRouter 用 Claude Code 真实会话加一项账本编码任务做对比：10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash \$0.027、Claude Haiku 5.5 \$0.043、Sonnet 5.5 \$0.53、Opus 5.5 \$1.33；五个模型均通过全部 10 个隐藏测试。
 
 为什么重要：这组数据把「贵模型更靠谱」的默认假设削掉一半——在测试集上，最便宜的一档与最贵的一档质量相当。影响上，成本优化应优先换模型而非换工具链；但要清醒：10 个隐藏测试只覆盖单一任务类型，长程、含糊需求、跨文件重构这类真正吃能力的场景没被采样，中位成本也不含失败重试的实际损耗。来源：[OpenRouter](https://openrouter.ai/blog/insights/deepseek-vs-claude/) · [AIHOT 条目](https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp)
 

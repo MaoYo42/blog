@@ -73,7 +73,7 @@ Artificial Analysis 测评显示，Claude Opus 5.5 在 Claude Code max effort �
 
 ### 🛠️ Claude Code 云会话正式 GA，Anthropic 同步上线 Claude Marketplace
 
-Claude Code 的 Cloud sessions 结束研究预览正式可用：会话运行在 Anthropic 托管的基础设施上，合上笔记本也能继续跑。现有订阅者可领一次性抵用金，Pro 为 $100、Max 为 $250，需在 10 月 7 日 23:59（PT）前领取、11 月 4 日前用完。团队同时澄清该功能与其他 Claude Code 能力一样运行在 Pro/Max 订阅计划内，抵用金只是可选的加速项，先被 Cloud sessions 消耗再回落正常用量。此外 Anthropic 上线了 **Claude Marketplace**，把插件与连接器、智能体与产品、服务伙伴集中到同一入口。
+Claude Code 的 Cloud sessions 结束研究预览正式可用：会话运行在 Anthropic 托管的基础设施上，合上笔记本也能继续跑。现有订阅者可领一次性抵用金，Pro 为 \$100、Max 为 \$250，需在 10 月 7 日 23:59（PT）前领取、11 月 4 日前用完。团队同时澄清该功能与其他 Claude Code 能力一样运行在 Pro/Max 订阅计划内，抵用金只是可选的加速项，先被 Cloud sessions 消耗再回落正常用量。此外 Anthropic 上线了 **Claude Marketplace**，把插件与连接器、智能体与产品、服务伙伴集中到同一入口。
 
 为什么重要：云会话把本地 CLI 工具变成托管执行环境，这是把编码 agent 从个人玩具推向团队基础设施的必要一步，但也意味着代码与凭证要离开本机。同时，Marketplace 标志着 Anthropic 开始经营分发渠道，而不只是卖模型。
 

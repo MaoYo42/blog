@@ -30,7 +30,7 @@ cover: https://maoyo42.github.io/blog/img/cover/14.webp
 DeepSeek 于 8 月 31 日在 Hugging Face 开源首个多模态模型 DeepSeek-V4-Flash-Vision-Exp，采用 MIT License，公开模型文件、Tokenizer、Prompt Encoding 参考实现及最小化 PyTorch 推理实现。作为 V4 系列的实验性视觉版本，它补齐了 DeepSeek 在多模态侧的空白，且 Agent 相关能力据评测接近 Claude Opus-4.8 水平。意义在于：DeepSeek 延续"开源 + 宽松许可"路线，把视觉理解与智能体能力开放给开发者，进一步压低多模态 Agent 的落地门槛。
 
 🧠 **通义千问开源 Qwen3.8-Flash-Next：Qwen4 架构早期预览**
-通义千问开源 Qwen3.8-Flash-Next，一款多模态 MoE 模型，也是 Qwen4 架构的早期预览。该模型采用 GDN + QSA 混合注意力等四项升级，总参数 125B、每 token 仅激活 6B，训练成本约为 Qwen3.7-Plus 的 1/9，编码与办公任务能力更强；生产版 API 定价 $0.16/1M 输入、$0.47/1M 输出，原生上下文 262K 可扩展至 1M。Qwen 系用"小激活 + 大总参"的 MoE 路线把成本打到极低，同时提前秀出 Qwen4 的架构方向，属于典型的"以开源换生态"打法。
+通义千问开源 Qwen3.8-Flash-Next，一款多模态 MoE 模型，也是 Qwen4 架构的早期预览。该模型采用 GDN + QSA 混合注意力等四项升级，总参数 125B、每 token 仅激活 6B，训练成本约为 Qwen3.7-Plus 的 1/9，编码与办公任务能力更强；生产版 API 定价 \$0.16/1M 输入、\$0.47/1M 输出，原生上下文 262K 可扩展至 1M。Qwen 系用"小激活 + 大总参"的 MoE 路线把成本打到极低，同时提前秀出 Qwen4 的架构方向，属于典型的"以开源换生态"打法。
 
 🛠️ **MiniMax H3 Max 接入开放平台，海外开发者搭出 24 小时"AI 电视台"**
 MiniMax 将 H3 Max 768P、480P 接入开放平台和 MiniMax Design，海外开发者已借此搭建出 Twitch 直播和 24 小时不间断的"AI 电视台"。视频生成模型从"按需出片"走向"持续流式输出"——H3 Max 的长时生成能力让 AI 内容可以像传统电视台一样 7×24 小时滚动播出。这既是模型能力的展示，也预示 AI 直播、AI 播客等"常驻型 AI 内容"会成为下一波产品形态。

@@ -28,7 +28,7 @@ cover: https://maoyo42.github.io/blog/img/cover/2.webp
 
 - **OpenAI 发布 GPT-Live 新一代全双工语音模型** — GPT-Live 基于全双工架构实现同时听与说，支持自然打断与实时反馈。该模型每秒多次判断是否说话、倾听、打断或调用工具，将搜索、推理等复杂任务委托给后台 GPT-5.5，保持对话流畅。即日起向全球 ChatGPT 用户提供 GPT-Live-1 和 GPT-Live-1 mini 两个版本。人类评估显示，在 5-10 分钟对话中，GPT-Live-1 系列在自然度、轮流、打断等方面显著优于 Advanced Voice Mode；在 GPQA、BrowseComp 和 τ³-Voice Telecom 基准测试中也表现更强，未来将开放 API。| [OpenAI](https://openai.com/index/introducing-gpt-live)
 
-- **Cursor 与 SpaceXAI 联合推出 Grok 4.5** — Cursor 与 SpaceXAI 联合训练了混合专家模型 Grok 4.5，在数万亿 tokens 的 Cursor 用户交互数据上训练，并通过强化学习解决软件工程、数据科学、金融、法律等领域的困难问题。基础版定价 $2/M 输入 tokens、$6/M 输出 tokens，快速版 $4/M 输入 tokens、$18/M 输出 tokens。在 Harvey's Legal Agent Benchmark 排名第一；SWE Bench Pro 解决率 64.7%，平均输出 token 仅 15,954。推理速度 80 TPS。即日起在 Cursor 桌面、网页、iOS、CLI 及 SDK 中可用。| [Cursor Blog](https://cursor.com/blog/grok-4-5)
+- **Cursor 与 SpaceXAI 联合推出 Grok 4.5** — Cursor 与 SpaceXAI 联合训练了混合专家模型 Grok 4.5，在数万亿 tokens 的 Cursor 用户交互数据上训练，并通过强化学习解决软件工程、数据科学、金融、法律等领域的困难问题。基础版定价 \$2/M 输入 tokens、\$6/M 输出 tokens，快速版 \$4/M 输入 tokens、\$18/M 输出 tokens。在 Harvey's Legal Agent Benchmark 排名第一；SWE Bench Pro 解决率 64.7%，平均输出 token 仅 15,954。推理速度 80 TPS。即日起在 Cursor 桌面、网页、iOS、CLI 及 SDK 中可用。| [Cursor Blog](https://cursor.com/blog/grok-4-5)
 
 - **Seedream 5.0 Pro 登陆 Runway，支持 14 种语言** — Seedream 5.0 Pro 现已登陆 Runway 平台。用户可通过提示词或参考图生成高细节图像，图像内文字清晰可读，支持多达 14 种语言。| [Runway](https://x.com/runwayml/status/2074982268175630814)
 

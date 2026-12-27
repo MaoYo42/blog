@@ -29,7 +29,7 @@ cover: https://maoyo42.github.io/blog/img/cover/4.webp
 
 **阿里千问发布 Qwen4-35B-A3B**，这是 Qwen4 家族首个开源的模型：原生多模态 MoE，35B 总参数、每 token 约 3.8B 激活，另有约 20.5B 的 PLE 参数，支持文本、图像、视频输入和 1M token 上下文，Apache-2.0 授权。工程侧的配套几乎当天铺满：vLLM 实现 Day-0 支持，覆盖 NVIDIA Blackwell／Hopper、AMD MI350X／MI355X 和阿里平头哥众武 PPU；Hugging Face 同步提供 Day-0；SGLang 实测在 RTX 5090 上解码 512.1 tok/s，配合 Paged Experts 后 16GB 显存的 Blackwell 卡也能跑到 102 tok/s；Unsloth 的动态 GGUF 让 18GB 内存就能本地起服务。
 
-指标上，Artificial Analysis 给它 Intelligence Index 25 分，称其为 150B 参数以下最智能的模型，领先同尺寸的 Inkling 2 Mini 五分；每任务成本 $0.55，约为 Qwen3.8 27B 的六分之一，官方定价 $0.06／$0.36 每百万输入／输出 token，缓存命中 $0.003。这条的意义不在于又拿了一个「同尺寸第一」，而在于 1M 上下文加多模态曾经是旗舰专属配置，现在落到了一张 16GB 显卡上——本地跑智能体的硬件门槛被削掉了一整代。
+指标上，Artificial Analysis 给它 Intelligence Index 25 分，称其为 150B 参数以下最智能的模型，领先同尺寸的 Inkling 2 Mini 五分；每任务成本 \$0.55，约为 Qwen3.8 27B 的六分之一，官方定价 \$0.06／\$0.36 每百万输入／输出 token，缓存命中 \$0.003。这条的意义不在于又拿了一个「同尺寸第一」，而在于 1M 上下文加多模态曾经是旗舰专属配置，现在落到了一张 16GB 显卡上——本地跑智能体的硬件门槛被削掉了一整代。
 
 - 来源：[千问官方公告（X）](https://x.com/Alibaba_Qwen/status/2128684188610261276)、[Qwen4 登陆 Hugging Face](https://huggingface.co/blog/qwen4)、[vLLM Day-0 支持](https://vllm.ai/blog/2026-12-04-qwen4-35b-a3b)
 

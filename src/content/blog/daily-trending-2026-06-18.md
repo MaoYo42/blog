@@ -43,8 +43,8 @@ cover: https://maoyo42.github.io/blog/img/cover/1.webp
 
 **V2EX 热门**
 
-- **[Brivionix（Codex Pro 池）内测 — GPT-5.5/5.4/5.3，送 $10](https://www.v2ex.com/t/1221053)**
-  新中转站内测，回帖留 ID 即可获得 $10 额度，支持 GPT-5 系列最新模型。
+- **[Brivionix（Codex Pro 池）内测 — GPT-5.5/5.4/5.3，送 \$10](https://www.v2ex.com/t/1221053)**
+  新中转站内测，回帖留 ID 即可获得 \$10 额度，支持 GPT-5 系列最新模型。
 
 - **[Codex 送了新的手动重置机会](https://www.v2ex.com/t/1221219)**
   Codex 用户获得免费重置机会，引发热议，多篇帖子讨论重置机制。

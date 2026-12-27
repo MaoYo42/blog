@@ -27,7 +27,7 @@ cover: https://maoyo42.github.io/blog/img/cover/1.webp
 
 - **GPT-5.6 依然锁定，白宫框架或在等待中** — Sol/Terra/Luna 三款模型发布第 12 天仍仅限约 20 家政府审查合作伙伴。白宫自愿 AI 标准框架的公布是最可能触发开放的事件。此前传言该框架已进入最后谈判，本周公布的可能性仍然存在。Terra 的定价（仅为 GPT-5.5 的一半）是目前等待开放中最具竞争力的变量。 | [The Guardian](https://www.theguardian.com/technology/2026/jun/26/openai-ai-model-release-trump-us-sam-altman-gpt-anthropic-mythos)
 
-- **Fable 5 免费窗口正式关闭，全面转向付费** — Anthropic 的 Fable 5 免费使用窗口于今日（7 月 8 日）结束后，所有订阅层级的用户均需按 credit 计费（$10/$50 每百万 token）。这一变动从 6 月末开始预告，标志着 AI 大模型免费试用时代的进一步收窄。 | [Build Fast with AI](https://www.buildfastwithai.com/blogs/ai-news-today-july-7-2026)
+- **Fable 5 免费窗口正式关闭，全面转向付费** — Anthropic 的 Fable 5 免费使用窗口于今日（7 月 8 日）结束后，所有订阅层级的用户均需按 credit 计费（\$10/\$50 每百万 token）。这一变动从 6 月末开始预告，标志着 AI 大模型免费试用时代的进一步收窄。 | [Build Fast with AI](https://www.buildfastwithai.com/blogs/ai-news-today-july-7-2026)
 
 ### 🛠️ 产品发布与更新
 

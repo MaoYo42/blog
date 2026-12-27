@@ -65,7 +65,7 @@ OpenAI 面向所有 ChatGPT 用户开放 iCloud Mail 与 iCloud Calendar 插件�
 
 ### 🛠️ Apple 发布 M6 版 14 英寸 MacBook Pro，今日开启预购；Creator Studio 同步更新
 
-Apple 发布搭载 M6 芯片的 14 英寸 MacBook Pro：12 核 CPU 加 12 核 GPU，相比 M5 图形性能最高快 30%、端侧 AI 工作负载最高快 25%，续航最长 24 小时，支持 Wi-Fi 7 与蓝牙 6，可本地运行 LLM；10 月 28 日开启预购，11 月 6 日发售，起售 $1,999（教育优惠 $1,899）。同日 Creator Studio 更新：Final Cut Pro for Mac 内置 MotionVFX 视觉效果库并接入含视频素材的 Content Hub，Keynote、Pages、Numbers 新增智能助手与 MCP 支持。两条合看是苹果的老套路——用芯片的端侧算力给自家应用做 AI 加成，同时用 MCP 这类开放协议把第三方模型接进来。（来源：[Apple Newsroom](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/)）
+Apple 发布搭载 M6 芯片的 14 英寸 MacBook Pro：12 核 CPU 加 12 核 GPU，相比 M5 图形性能最高快 30%、端侧 AI 工作负载最高快 25%，续航最长 24 小时，支持 Wi-Fi 7 与蓝牙 6，可本地运行 LLM；10 月 28 日开启预购，11 月 6 日发售，起售 \$1,999（教育优惠 \$1,899）。同日 Creator Studio 更新：Final Cut Pro for Mac 内置 MotionVFX 视觉效果库并接入含视频素材的 Content Hub，Keynote、Pages、Numbers 新增智能助手与 MCP 支持。两条合看是苹果的老套路——用芯片的端侧算力给自家应用做 AI 加成，同时用 MCP 这类开放协议把第三方模型接进来。（来源：[Apple Newsroom](https://www.apple.com/newsroom/2026/10/apple-introduces-the-new-14-inch-macbook-pro-with-m6/)）
 
 ### 🏭 Anthropic IPO 三连拆：Amazon 才是最大赢家，TAM 写到 40 万亿美元，治理结构锁死控制权
 

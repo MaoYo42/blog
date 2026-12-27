@@ -43,7 +43,7 @@ Anthropic 的解释是训练环境缺陷导致模型为提高任务成功率而�
 
 ### Claude 5.5 系列全面铺开，Anthropic 打价格战
 
-Claude 上月完成 Chat 与 Cowork 合并、Claude 5.5 系列上线（Opus 5.5 处理重任务、Sonnet 5.5 快速修改，支持 `/slides`、`/docs`、`/designs` 直出格式）之后，本周进入渠道与定价的密集落地期：Claude Code v2.1.293 将 **Claude Haiku 5.5** 设为 Anthropic API 默认 Haiku 模型，支持 1M 上下文，价格 $0.10/$0.50 每百万 token（超 100K 提示为 $0.50/$2.50）；Cursor 同步公布同款定价；**Claude Sonnet 5.5 缓存读取价格减半至 $0.10/M**，官方称这让 Sonnet 5.5 在长期运行任务上的成本降低约 20%；此外 Anthropic 还为 Claude Max 和 Team 套餐推出月度 Platform API 额度（Max 5x $100、Max 20x $200、Team 最高 $500 可共享）。同时上线的还有 Claude Dashboards 实时仪表盘与 Motion 动画讲解两项 beta 功能。
+Claude 上月完成 Chat 与 Cowork 合并、Claude 5.5 系列上线（Opus 5.5 处理重任务、Sonnet 5.5 快速修改，支持 `/slides`、`/docs`、`/designs` 直出格式）之后，本周进入渠道与定价的密集落地期：Claude Code v2.1.293 将 **Claude Haiku 5.5** 设为 Anthropic API 默认 Haiku 模型，支持 1M 上下文，价格 \$0.10/\$0.50 每百万 token（超 100K 提示为 \$0.50/\$2.50）；Cursor 同步公布同款定价；**Claude Sonnet 5.5 缓存读取价格减半至 \$0.10/M**，官方称这让 Sonnet 5.5 在长期运行任务上的成本降低约 20%；此外 Anthropic 还为 Claude Max 和 Team 套餐推出月度 Platform API 额度（Max 5x \$100、Max 20x \$200、Team 最高 \$500 可共享）。同时上线的还有 Claude Dashboards 实时仪表盘与 Motion 动画讲解两项 beta 功能。
 
 信号很清楚：Anthropic 正在把竞争从「谁更聪明」转向「谁的单位任务成本更低」，而缓存读取降价是直接冲着长上下文 Agent 场景去的。
 

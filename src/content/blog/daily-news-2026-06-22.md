@@ -26,7 +26,7 @@ cover: https://maoyo42.github.io/blog/img/cover/5.webp
 
 - **阿里开源向量数据库 Zvec** — 阿里将内部向量数据库 Zvec 开源，支持 pip install zvec 免费使用，对标 Pinecone 每月 70 美元的能力。支持十亿向量毫秒级检索，v0.5.0 新增原生全文混合搜索。
 
-- **Grok 4.3 登陆 Amazon Bedrock** — xAI 的 Grok 4.3 在 Amazon Bedrock 上架，定价 $1.25/$2.50 每百万输入/输出 token，支持 100 万上下文窗口和可配置推理深度。
+- **Grok 4.3 登陆 Amazon Bedrock** — xAI 的 Grok 4.3 在 Amazon Bedrock 上架，定价 \$1.25/\$2.50 每百万输入/输出 token，支持 100 万上下文窗口和可配置推理深度。
 
 - **DeepSeek 研究员开源 AutoResearch** — DeepSeek 研究员将 AutoResearch 协议开源，其 AI 智能体首次完全自主地在 DeepSeek 285B 模型上完成完整 RL 研究闭环，全程零人工干预。
 

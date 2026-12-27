@@ -51,7 +51,7 @@ cover: https://maoyo42.github.io/blog/img/cover/18.webp
 
 ## 🛠️ 产品动态
 
-**NVIDIA RTX Spark 笔记本开售：128GB 统一内存，起价 $2,599** — ASUS、Dell、HP、Lenovo、Microsoft、MSI 六家同日上架 RTX Spark 笔记本，主打 128GB 统一内存与本地 AI 负载，起价 $2,599。这条产品线的定位很清晰：不是给玩家换显卡，而是给「想在本地跑大模型和智能体」的人一个不用攒机、不用折腾驱动的整机方案。128GB 统一内存能装下的是 70B 级别的量化模型加长上下文，恰好是个人开发者和小团队最常用的档位。（来源：[NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs)）
+**NVIDIA RTX Spark 笔记本开售：128GB 统一内存，起价 \$2,599** — ASUS、Dell、HP、Lenovo、Microsoft、MSI 六家同日上架 RTX Spark 笔记本，主打 128GB 统一内存与本地 AI 负载，起价 \$2,599。这条产品线的定位很清晰：不是给玩家换显卡，而是给「想在本地跑大模型和智能体」的人一个不用攒机、不用折腾驱动的整机方案。128GB 统一内存能装下的是 70B 级别的量化模型加长上下文，恰好是个人开发者和小团队最常用的档位。（来源：[NVIDIA Newsroom](https://nvidianews.nvidia.com/news/nvidia-rtx-spark-pcs-available-today-a-new-beginning-for-windows-pcs)）
 
 **Step 5 Preview 上线 FeatherlessAI，FP8 精度对外服务** — 阶跃星辰转发的消息显示，Step 5 Preview 已上线 FeatherlessAI 并以 FP8 精度提供服务。该模型为 600B 稀疏 MoE、每 token 激活 27B，面向长程智能体，在软件工程与金融等专业知识工作上表现突出；按 Artificial Analysis 数据，其每任务成本约为 Claude Opus 5.5 的 1/6，智能水平与 Kimi K3 相当。开放权重模型正在通过第三方推理平台获得「不用自己部署」的分发渠道，这是权重之外的第二层竞争。（来源：[StepFun](https://x.com/StepFun_ai/status/2110755075845169428)）
 

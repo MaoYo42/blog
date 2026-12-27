@@ -65,8 +65,8 @@ cover: https://maoyo42.github.io/blog/img/cover/1.webp
 
 - **NVIDIA NIM 免费 API** — NVIDIA 提供 100+ AI 模型的免费 API 接入，覆盖 Llama、Mistral、Gemma 等热门模型，开发者无需付费即可使用企业级推理服务。
 - **智谱 GLM-4-Flash / GLM-Z1-Flash 永久免费** — 注册即送 2000 万 Token，且 Flash 系列永久免费无 Token 限制（仅限并发数），国内直连延迟低。
-- **Google Cloud 新用户 $300 免费额度** — 90 天有效，覆盖 Compute Engine、Cloud Storage 等 20+ 产品，体验 GCP 的最佳起点。
-- **AMD AI Developer Program $100 免费额度** — 注册 AMD 开发者计划赠送 $100 免费额度，大约可跑 50 小时的推理任务。
+- **Google Cloud 新用户 \$300 免费额度** — 90 天有效，覆盖 Compute Engine、Cloud Storage 等 20+ 产品，体验 GCP 的最佳起点。
+- **AMD AI Developer Program \$100 免费额度** — 注册 AMD 开发者计划赠送 \$100 免费额度，大约可跑 50 小时的推理任务。
 - **腾讯云轻量服务器 38 元/年起** — 新人专享 2 核 2G 配置，叠加免费试用可低至 38 元一年，博客建站首选。
 - **商汤免费 Coding Plan 含 GLM 5.2** — 商汤提供的免费编程助手方案，已集成最新的 GLM 5.2 模型，目前仍可注册使用。
 - **Puter.js 免费无限制 OpenAI API** — 通过 Puter.js 框架，开发者可以在自己的应用中免费集成 OpenAI API，无需 API Key。
