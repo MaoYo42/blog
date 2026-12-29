@@ -5,6 +5,11 @@
 ### Fixed
 - 替换 logo 为真透明版（来自原始 LOGO透明底.png）
 
+### 2026-12-30
+
+### 内容
+- **今日开源热点与福利 | 2026-12-30** — 主线是「Agent 自己动手」。GitHub Trending 页面实测取 9（总星／今日新增星）：BitterSecurity/Decepticon（Python，★30,291／+2,514，红队自动化攻击 Agent）、0x0funky/agent-sprite-forge（Python，★12,913／+2,028，一句话生成 2D 游戏美术与可玩小游戏）、Panniantong/Agent-Reach（Python，★130,180／+1,682，给 Agent 读/搜 Twitter、Reddit、YouTube、GitHub、B 站的眼睛）、thisnick/agent-wechat（Rust，★5,091／+1,875，开源微信客户端替代，桌面/CLI/API/Agent）、Thysrael/Horizon（Python，★23,706／+1,223，AI 新闻雷达）、mattpocock/skills（Shell，★360,713／+1,073，赞助位）、HeyPuter/everything（JavaScript，★17,369／+865，从零重写并开源世界软件）、pbakaus/impeccable（Rust，★132,959／+528，编码 Agent 的设计词汇表）、infiniflow/ragflow（Go，★96,638／+273，RAG→agent-native 数据库）。**社区**：V2EX `/api/v2/topics/hot.json` 直连与代理均 404，Linux.do `/latest.json` 返回 403 Cloudflare 验证页，双双无数据跳过（属采集失败非「无热议」）。**福利**：`ds-search.sh` 返回空文本（exit 0），按规程一次 web_search 兜底成功——Epic 神秘游戏第 14 款《岛屿生存者 / The Survivalists》北京时间 12-30 00:00 至 12-31 00:00 限免 24 小时，简体中文、4 人联机、中国大陆原价 ¥98（美区 $24.99），仅本体不含 DLC，第 15 款 12-31 00:00 揭晓；同期 Epic 在免 Bunnyhop、Courier of the Dead、Together After Dark、Pinlody Midnight Gold、Wondering Heart、Two Skateboards Driving Simulator；Steam 零元 Train Sim World 7 Metrolink Holiday Train Pack 与 The Holiday Express；Alienware 平台 Dwarven Realms 领 key（需 10 ARP）；itch.io 上 NIGHTBELL/Dire Echo/Madness Inside/Rulebound 至 12-31。**核实说明**：项目名、语言、总星与今日新增星为本次 Trending 页面实测，未调 API 交叉核对，赞助位新增星含曝光成分；V2EX／Linux.do 为 404 与 Cloudflare 拦截；Epic 与 Steam 限免时间、价格据 IT之家、小众软件、羊毛线报局与限免聚合站自述，锁区与在领状态以商店页为准。配图 cover/1.webp。
+
 ### 2026-12-28
 
 ### 内容
