@@ -5,6 +5,11 @@
 ### Fixed
 - 替换 logo 为真透明版（来自原始 LOGO透明底.png）
 
+### 2026-12-31
+
+### 内容
+- **今日开源热点与福利 | 2026-12-31** — 主线是「给 Agent 装技能与插件」。GitHub Trending 页面实测取 9（总星／今日新增星）：cursor/plugins（TypeScript，★32,871／+2,574，Cursor 插件规范与官方插件）、0x0funky/agent-sprite-forge（Python，★14,897／+2,326，一句话生成 2D 游戏美术与可玩小游戏）、mattpocock/skills（Shell，★362,525／+1,689，赞助位，写给真工程师的技能）、BitterSecurity/Decepticon（Python，★32,215／+2,052，红队自动化攻击 Agent）、pbakaus/impeccable（Rust，★134,084／+1,065，编码 Agent 的设计词汇表）、thisnick/agent-wechat（HTML，★5,778／+1,024，已标 Paused）、infiniflow/ragflow（Go，★97,252／+635，自称 RAG→agent-native 数据库）、OpenBMB/VoxCPM（Python，★46,787／+495，VoxCPM2 无 tokenizer 多语言 TTS）、opendatalab/MinerU（Python，★89,821／+403，复杂文档转 LLM 友好 markdown/JSON）。**社区**：V2EX `/api/v2/topics/hot.json` 与 Linux.do `/latest.json` 直连、经代理（127.0.0.1:7890）均超时，双双无数据跳过（属采集失败非「无热议」）。**福利**：`ds-search.sh` 返回空文本（exit 0），按规程一次 web_search 兜底成功——Epic 冬季假日神秘免费游戏 12 月每日 0 点（北京时间）解锁、24 小时限领的活动于 12-31 收官（具体游戏未逐条打开商店页核实）；多篇年底清单称国内多家大模型平台免费推理额度活动 12-30／12-31 截止（如七牛云 AI 推理 300 万全模型通用 Token 列 12-30 截止），多数需手动领取、部分要绑卡。**核实说明**：项目名、语言、总星与今日新增星为本次 Trending 页面实测，未调 GitHub API 交叉核对，赞助位新增星含曝光成分；V2EX／Linux.do 为超时；Epic 与 AI 额度据第三方汇总自述，锁区、截止与在领状态以官方页为准。配图 cover/9.webp（第 365 天 % 21 + 1）。
+
 ### 2026-12-30
 
 ### 内容
